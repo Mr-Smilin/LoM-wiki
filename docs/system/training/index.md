@@ -743,7 +743,7 @@ text: '六大派好感',
 		<td>-</td>
 		<td>基礎: 30</td>
 		<td>
-            • <MarkdownWrapper>[《玄燭心經》](/system/books/book_7011)</MarkdownWrapper>修練完畢<br>
+            • <MarkdownWrapper>[《玄燭心經》](/system/books/book_7011)</MarkdownWrapper>等級≥1<br>
             • 陰陽＜40<br>
             • 虞小梅在唐門(需🚩<MarkdownWrapper>[和虞小梅結緣](/event/pursuit/girl3)</MarkdownWrapper>)<br>
         </td>
