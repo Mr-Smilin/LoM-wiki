@@ -993,7 +993,7 @@ tags:
   <td colspan = 2 style="text-align: center">
     <MarkdownWrapper>
       [丐幫回音](/event/simple/4-01-2-丐幫回音)<br>
-      峨嵋回音<br>
+      [峨嵋回音](/event/simple/4-01-2-峨嵋回音)<br>
     </MarkdownWrapper>
   </td>
 </tr>
