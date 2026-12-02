@@ -141,7 +141,7 @@ tags:
             第三場被<MarkdownWrapper>[[樊嘯天|乞丐狂犬]]</MarkdownWrapper>之外的人打敗也可以獲得。
         </td>
         <td></td>
-        <td>崆峒大試大出風頭的男俠，<br>有望在玄功門媒合一位女弟子娶妻，<br>當然<MarkdownWrapper>[[趙活]]</MarkdownWrapper>沒人有意願。</td>
+        <td>崆峒大試大出風頭的男俠，<br>有望在玄功門媒合一位女弟子娶妻，<br>當然對象是<MarkdownWrapper>[[趙活]]</MarkdownWrapper>沒人有意願。</td>
     </tr>
     <tr>
         <td id="風雲史-No.10">10</td>
@@ -160,7 +160,7 @@ tags:
         <td>你曾經那麼受歡迎過，應該死而無憾了吧？</td>
         <td>與<Girl8Icon>龍湘</Girl8Icon>互稱姊弟且好感度4星、且<Girl3Icon>小梅</Girl3Icon>好感2星以上加入唐門後，嘴力>=40且體力＜60，在大師兄下山回程時骰到「兩人都不放手」。</td>
         <td></td>
-        <td>~~此名場面已被官方作成門簾周邊。~~</td>
+        <td>~~此名場面已被官方作成<MarkdownWrapper>[門簾周邊](#風雲史相關周邊)</MarkdownWrapper>MarkdownWrapper>。~~</td>
     </tr>
     <tr>
         <td id="風雲史-No.12">12</td>
@@ -211,7 +211,7 @@ tags:
     <tr>
         <td id="風雲史-No.17">17</td>
         <td><AchievementIcon :size="`medium`" :no="`17`"><br>飛俠歸來</AchievementIcon></td>
-        <td>他固有他的機緣，但若無你，飛俠歸來便遙遙無期。</td>
+        <td><MarkdownWrapper>[唐布衣|他]</MarkdownWrapper>固有他的機緣，但若無你，飛俠歸來便遙遙無期。</td>
         <td>在大師兄死後復活大師兄。<br>請參考<MarkdownWrapper>[[飛俠歸來]]</MarkdownWrapper>頁面。</td>
         <td>下旬+1</td>
         <td>下旬+1 = 每月下旬行動次數+1</td>
@@ -249,6 +249,11 @@ tags:
         <td>v1.0.6000.0版本後新增</td>
     </tr>
 </BTable>
+
+## 風雲史相關周邊
+<div>
+    <img src="/images/collab/20251226_comicbase/photo_42.webp" alt="台灣漫畫基地〈某人的傳說展〉分身門簾（感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉分身門簾（感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
+</div>
 
 ## 備註
 - 「惡人自有惡人磨」，指3位惡人：造謠的[[晁和]]、出謀反擊的[[葉雲裳]]、下殺手的[[釋明]]。
