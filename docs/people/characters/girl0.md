@@ -417,4 +417,7 @@ aside: false
     <div>
         <img src="/images/collab/mintty_candy/photo_01.webp" alt="台灣漫畫基地〈某人的傳說展〉設定圖（感謝薄荷糖果大俠提供）" title="台灣漫畫基地〈某人的傳說展〉設定圖（感謝薄荷糖果大俠提供）" style="width:200px; margin:5px"/>
     </div>
+    <div>
+        <img src="/images/collab/20251226_comicbase/photo_28.webp" alt="台灣漫畫基地〈某人的傳說展〉服裝展示（感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉服裝展示（感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
+    </div>
 </div>

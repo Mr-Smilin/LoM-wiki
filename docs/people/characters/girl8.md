@@ -544,6 +544,9 @@ borderless: false
     <div>
         <img src="/images/collab/mintty_candy/photo_02.webp" alt="台灣漫畫基地〈某人的傳說展〉設定圖（感謝薄荷糖果大俠提供）" title="台灣漫畫基地〈某人的傳說展〉設定圖（感謝薄荷糖果大俠提供）" style="width:200px; margin:5px"/>
     </div>
+    <div>
+        <img src="/images/collab/20251226_comicbase/photo_30.webp" alt="台灣漫畫基地〈某人的傳說展〉服裝展示（感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉服裝展示（感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
+    </div>
 </div>
 
 [^1]: PTT C 洽 - [\[活俠\] 龍湘就是哈士奇](https://www.ptt.cc/bbs/C_Chat/M.1722945563.A.D40.html)

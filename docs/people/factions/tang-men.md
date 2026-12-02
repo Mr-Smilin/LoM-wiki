@@ -319,6 +319,23 @@ tags:
     </div>
 </div>
 
+唐門大院模型（模型製作：KH model studio）
+
+<div style="display: flex; flex-wrap: wrap;">
+    <div>
+        <img src="/images/collab/20251226_comicbase/photo_10.webp" alt="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
+    </div>
+    <div>
+        <img src="/images/collab/20251226_comicbase/photo_11.webp" alt="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
+    </div>
+    <div>
+        <img src="/images/collab/20251226_comicbase/photo_15.webp" alt="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
+    </div>
+    <div>
+        <img src="/images/collab/20251226_comicbase/photo_14.webp" alt="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉唐門大院模型（模型製作：KH model studio，感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
+    </div>
+</div>
+
 ## 餘談：武俠文化中的唐門
 
 「唐門（蜀中唐門）」並非歷史上真實存在的武術流派，而是透過二十世紀武俠小說逐步定型的**虛構經典門派**。在華語武俠世界裡，只要提到「唐門」，讀者幾乎都會立刻聯想到四川、暗器與用毒，是極具代表性的共通符號，在近代武俠遊戲與網路小說中也屢見不鮮。
