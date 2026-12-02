@@ -67,7 +67,7 @@ tags:
         <td>你沒學會仙術，倒是越來越會吹牛。</td>
         <td>在崆峒派留學時去飛天殿修仙五次。</td>
         <td></td>
-        <td></td>
+        <td>名稱惡搞作家忘語連載的仙俠小說《凡人修仙傳》。</td>
     </tr>
     <tr>
         <td id="風雲史-No.03">03</td>
@@ -75,12 +75,12 @@ tags:
         <td>誰不想成為命運寵兒，出手掀翻天地，回家妻妾成群。但你還得活著，必須清醒。</td>
         <td>臥雲崗事件選擇下山，回程對戰金烏上人，戰鬥落敗或者獲勝後【🎲＜70 中招】，被金烏打暈自動觸發取得。</td>
         <td></td>
-        <td></td>
+        <td>名稱致敬周星馳旗下電影「破壞之王」主角拜師習武的雜貨店-懦夫救星。</td>
     </tr>
     <tr>
         <td id="風雲史-No.04">04</td>
         <td><AchievementIcon :size="`medium`" :no="`04`"><br>人間道</AchievementIcon></td>
-        <td>普天之下，唯有唐門敢與世俗成見為敵，所以溫夫人將未來託付予你。</td>
+        <td>普天之下，唯有唐門敢與世俗成見為敵，所以<MarkdownWrapper>[[溫夫人]]</MarkdownWrapper>將未來託付予你。</td>
         <td>
             錦香宮作客尾聲<MarkdownWrapper>[溫夫人託付](/event/simple/3-10-2-溫夫人託付#託付宮人)</MarkdownWrapper>時，溫夫人問答第二題不可選擇👉「狗屁不通」。接著再滿足錦香宮好感≥5，並天命擲骰使溫夫人讓你留步:<br>
             • 骰子🎲上限50，道德、性情補正，處世扣除<br>
@@ -126,9 +126,9 @@ tags:
     <tr>
         <td id="風雲史-No.08">08</td>
         <td><AchievementIcon :size="`medium`" :no="`08`"><br>揍我</AchievementIcon></td>
-        <td>武林盟主和千面人魔留在你身上的傷，就是你光榮的印記。</td>
+        <td><MarkdownWrapper>[[龍淵|武林盟主]]</MarkdownWrapper>和<MarkdownWrapper>[[楊玄奇|千面人魔]]</MarkdownWrapper>留在你身上的傷，就是你光榮的印記。</td>
         <td>第二年選擇不留學並入住客棧，<br>
-            在千面人魔與龍淵事件時選擇「老子要打死你們兩個」後獲得。</td>
+            在<MarkdownWrapper>[[楊玄奇|千面人魔]]</MarkdownWrapper>與龍淵事件時選擇「老子要打死你們兩個」後獲得。</td>
         <td></td>
         <td>~~像你這種要求，我這輩子從來沒有見過。~~</td>
     </tr>
@@ -148,7 +148,7 @@ tags:
         <td><AchievementIcon :size="`medium`" :no="`10`"><br>這是我家</AchievementIcon></td>
         <td>我哪裡都不去。</td>
         <td>
-            未達成西武林盟路線，<br>
+            未達成<MarkdownWrapper>[西武林盟](/event/simple/3-12-1-眾人的決策#２－１、成立西武林盟的決策)</MarkdownWrapper>路線，<br>
             且在第四年一月下旬第一場戰鬥戰敗(含三師兄陣亡)
         </td>
         <td></td>
@@ -158,9 +158,9 @@ tags:
         <td id="風雲史-No.11">11</td>
         <td><AchievementIcon :size="`medium`" :no="`11`"><br>分身</AchievementIcon></td>
         <td>你曾經那麼受歡迎過，應該死而無憾了吧？</td>
-        <td>與<Girl8Icon>龍湘</Girl8Icon>互稱姊弟且好感度4星、且<Girl3Icon>小梅</Girl3Icon>好感2星以上加入唐門後，嘴力>=40且體力＜60，在大師兄下山回程時骰到「兩人都不放手」。</td>
+        <td>與<Girl8Icon>龍湘</Girl8Icon>互稱姊弟且好感度4星、<br>且<Girl3Icon>小梅</Girl3Icon>好感2星以上加入唐門後，<br>嘴力>=40且體力＜60，<br>在大師兄下山回程時骰到「兩人都不放手」。</td>
         <td></td>
-        <td>~~此名場面已被官方作成<MarkdownWrapper>[門簾周邊](#風雲史相關周邊)</MarkdownWrapper>MarkdownWrapper>。~~</td>
+        <td>~~此名場面已被官方作成<MarkdownWrapper>[門簾周邊](#風雲史相關周邊)</MarkdownWrapper>。~~</td>
     </tr>
     <tr>
         <td id="風雲史-No.12">12</td>
@@ -194,8 +194,8 @@ tags:
         <td><AchievementIcon :size="`medium`" :no="`15`"><br>最後的暗器</AchievementIcon></td>
         <td>不可防禦，無法迴避，直撼心靈。</td>
         <td>
-            未組建西武林盟，第四年一月下旬第一場戰鬥勝利(不可三師兄陣亡)，<br>
-            且成功與武林盟主決鬥(無關勝負)，即可取得。
+            未組建<MarkdownWrapper>[西武林盟](/event/simple/3-12-1-眾人的決策#２－１、成立西武林盟的決策)</MarkdownWrapper>，第四年一月下旬第一場戰鬥勝利(不可三師兄陣亡)，<br>
+            且成功與<MarkdownWrapper>[[瑞笙|武林盟主]]</MarkdownWrapper>決鬥(無關勝負)，即可取得。
         </td>
         <td>中旬+1</td>
         <td>中旬+1 = 每月中旬行動次數+1</td>
@@ -204,15 +204,15 @@ tags:
         <td id="風雲史-No.16">16</td>
         <td><AchievementIcon :size="`medium`" :no="`16`"><br>武林傳奇</AchievementIcon></td>
         <td>你成遂了兒時夢想，證明天棄如你，努力不懈也能有出息。</td>
-        <td>組建西武林盟，且戰勝武林盟主。</td>
+        <td>組建<MarkdownWrapper>[西武林盟](/event/simple/3-12-1-眾人的決策#２－１、成立西武林盟的決策)</MarkdownWrapper>，且戰勝<MarkdownWrapper>[[瑞笙|武林盟主]]</MarkdownWrapper>。</td>
         <td>獲得「命運收束之力」</td>
         <td>「收束」可以選擇三種擲骰的範圍。</td>
     </tr>
     <tr>
         <td id="風雲史-No.17">17</td>
         <td><AchievementIcon :size="`medium`" :no="`17`"><br>飛俠歸來</AchievementIcon></td>
-        <td><MarkdownWrapper>[唐布衣|他]</MarkdownWrapper>固有他的機緣，但若無你，飛俠歸來便遙遙無期。</td>
-        <td>在大師兄死後復活大師兄。<br>請參考<MarkdownWrapper>[[飛俠歸來]]</MarkdownWrapper>頁面。</td>
+        <td><MarkdownWrapper>[[唐布衣|他]]</MarkdownWrapper>固有他的機緣，但若無你，飛俠歸來便遙遙無期。</td>
+        <td>在大師兄重傷，治療他或復活大師兄。<br>請參考<MarkdownWrapper>[[飛俠歸來]]</MarkdownWrapper>頁面。</td>
         <td>下旬+1</td>
         <td>下旬+1 = 每月下旬行動次數+1</td>
     </tr>
@@ -228,9 +228,9 @@ tags:
         <td id="風雲史-No.19">19</td>
         <td><AchievementIcon :size="`medium`" :no="`19`"><br>惡人自有惡人磨</AchievementIcon></td>
         <td>區區<MarkdownWrapper>[[晁和]]</MarkdownWrapper>，無恥無腦，哪裡惡得過<Girl2Icon>她</Girl2Icon>？</td>
-        <td><MarkdownWrapper>[和葉雲裳結緣](/event/pursuit/girl2)</MarkdownWrapper>並<MarkdownWrapper>[讓她同行武林大會](/event/simple/3-08-2-邀請葉雲舟)</MarkdownWrapper>，離開時<MarkdownWrapper>[各派投票結果](/event/simple/3-10-2-公審唐門#公審總結)</MarkdownWrapper>為唐門成為武林公敵，<MarkdownWrapper>[上前解釋](/event/simple/3-10-2-武林公敵)</MarkdownWrapper>時選擇「讓葉雲裳陪伴」。</td>
+        <td><MarkdownWrapper>[和葉雲裳結緣](/event/pursuit/girl2)</MarkdownWrapper>並<MarkdownWrapper>[讓她同行武林大會](/event/simple/3-08-2-邀請葉雲舟)</MarkdownWrapper>，離開時<MarkdownWrapper>[各派投票結果](/event/simple/3-10-2-公審唐門#公審總結)</MarkdownWrapper>為不支持唐門門派過半，<MarkdownWrapper>[上前解釋](/event/simple/3-10-2-武林公敵)</MarkdownWrapper>時選擇「讓葉雲裳陪伴」。</td>
         <td></td>
-        <td>v1.0.5000.0版本後新增</td>
+        <td>v1.0.5000.0版本後新增-<br>「惡人自有惡人磨」，指3位惡人：<br>造謠的<MarkdownWrapper>[[晁和]]</MarkdownWrapper>、<br>出謀反擊的<MarkdownWrapper>[[葉雲裳]]</MarkdownWrapper>、<br>下殺手的<MarkdownWrapper>[[釋明]]</MarkdownWrapper>。</td>
     </tr>
     <tr>
         <td id="風雲史-No.20">20</td>
@@ -238,7 +238,7 @@ tags:
         <td>曾經凌寒獨放，而又甘心為你摧折。</td>
         <td>武林傳奇通關時與<Girl3Icon>虞小梅</Girl3Icon>結緣，步驟請見<MarkdownWrapper>[〈虞小梅結緣攻略〉](/event/pursuit/girl3)</MarkdownWrapper>。</td>
         <td></td>
-        <td>v1.0.6000.0版本後新增</td>
+        <td>v1.0.6000.0版本後新增<br>「折梅手」名稱，致敬金庸的武俠小說《天龍八部》的絕學<br>「「天山折梅手」（亦稱六路折梅手）。</td>
     </tr>
     <tr>
         <td id="風雲史-No.21">21</td>
@@ -246,7 +246,7 @@ tags:
         <td>唐門外姓弟子，崆峒掌派人，竹城之主，<Girl6Icon>她</Girl6Icon>的歸宿。</td>
         <td>武林傳奇通關時與<Girl6Icon>郁竹</Girl6Icon>結緣，步驟請見<MarkdownWrapper>[〈郁竹結緣攻略〉](/event/pursuit/girl6)</MarkdownWrapper>。</td>
         <td></td>
-        <td>v1.0.6000.0版本後新增</td>
+        <td>v1.0.6000.0版本後新增<br>「竹城之主」指<MarkdownWrapper><EndIcon no="9">竹之城</EndIcon></MarkdownWrapper></td>
     </tr>
 </BTable>
 
@@ -254,8 +254,3 @@ tags:
 <div>
     <img src="/images/collab/20251226_comicbase/photo_42.webp" alt="台灣漫畫基地〈某人的傳說展〉分身門簾（感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉分身門簾（感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
 </div>
-
-## 備註
-- 「惡人自有惡人磨」，指3位惡人：造謠的[[晁和]]、出謀反擊的[[葉雲裳]]、下殺手的[[釋明]]。
-- 「折梅手」名稱，致敬金庸的武俠小說《天龍八部》的絕學「天山折梅手」（亦稱六路折梅手）。
-- 「竹城之主」指<EndIcon no="9">竹之城</EndIcon>。
