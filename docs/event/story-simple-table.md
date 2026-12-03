@@ -1005,7 +1005,7 @@ tags:
   <td colspan = 2 style="text-align: center">
       <MarkdownWrapper>
           [青城回音](/event/simple/4-01-3-青城回音)<br>
-          中小門派回音<br>
+          [中小門派回音](/event/simple/4-01-3-中小門派回音)<br>
           崆峒回音<br>
           [龍湘結緣](/event/simple/3-12-3-龍湘結緣)<br>
           [飛石來訪](/event/simple/3-12-3-飛石來訪)<br>
