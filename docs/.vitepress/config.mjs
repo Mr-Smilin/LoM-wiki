@@ -1439,17 +1439,20 @@ const baseConfig = {
 			// 註腳
 			md.use(footnote);
 
-			// 元件裡的註腳引用（例如 <ChTd> 格子裡的 [^7]）：
-			// 元件整塊是 HTML 區塊，markdown-it 不解析裡面的字，[^7] 會原樣顯示；
+			// 元件裡的註腳引用（例如 <ChTd> 格子裡的 [^7]、清單裡 <MarkdownWrapper> 的 [^1]）：
+			// 元件整塊是 HTML，markdown-it 不解析裡面的字，[^7] 會原樣顯示；
 			// 而且這條註腳若沒有別處引用，會被當成沒人用、從參考資料整條消失。
-			// 這裡把有定義的 [^x] 從 HTML 區塊切出來，變成獨立的 inline token，
-			// 交給 footnote 外掛照頁面順序編號、輸出上標連結，格子再照常把它顯示出來。
+			// 這裡把有定義的 [^x] 從 HTML 切出來，變成獨立的 inline token，
+			// 交給 footnote 外掛照頁面順序編號、輸出上標連結，元件再照常把它顯示出來。
+			// 元件在清單項目裡時，VitePress 給的 token 是 html_inline（不是 html_block），兩種都要處理；
+			// 這裡走的是頁面這一層的 token，不會碰到段落裡真正行內的 HTML（那些在 inline token 的 children 裡）。
 			md.core.ruler.after("block", "footnote_in_html_block", (state) => {
 				const refs = state.env.footnotes?.refs;
 				if (!refs) return;
 				const tokens = [];
 				for (const token of state.tokens) {
-					if (token.type !== "html_block" || !token.content.includes("[^")) {
+					const isHtml = token.type === "html_block" || token.type === "html_inline";
+					if (!isHtml || !token.content.includes("[^")) {
 						tokens.push(token);
 						continue;
 					}
@@ -1458,6 +1461,7 @@ const baseConfig = {
 						const piece = new state.Token(type, "", 0);
 						piece.content = content;
 						piece.map = token.map;
+						piece.level = token.level;
 						piece.block = true;
 						if (type === "inline") piece.children = [];
 						pieces.push(piece);
@@ -1468,7 +1472,7 @@ const baseConfig = {
 					while ((match = regex.exec(token.content))) {
 						// 沒有定義的不動（照 markdown 原本的行為顯示原文）
 						if (!(`:${match[1]}` in refs)) continue;
-						push("html_block", token.content.slice(last, match.index));
+						push(token.type, token.content.slice(last, match.index));
 						push("inline", match[0]);
 						last = regex.lastIndex;
 					}
@@ -1476,7 +1480,7 @@ const baseConfig = {
 						tokens.push(token);
 						continue;
 					}
-					push("html_block", token.content.slice(last));
+					push(token.type, token.content.slice(last));
 					tokens.push(...pieces);
 				}
 				state.tokens = tokens;
