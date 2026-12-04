@@ -1438,6 +1438,49 @@ const baseConfig = {
 
 			// 註腳
 			md.use(footnote);
+
+			// 元件裡的註腳引用（例如 <ChTd> 格子裡的 [^7]）：
+			// 元件整塊是 HTML 區塊，markdown-it 不解析裡面的字，[^7] 會原樣顯示；
+			// 而且這條註腳若沒有別處引用，會被當成沒人用、從參考資料整條消失。
+			// 這裡把有定義的 [^x] 從 HTML 區塊切出來，變成獨立的 inline token，
+			// 交給 footnote 外掛照頁面順序編號、輸出上標連結，格子再照常把它顯示出來。
+			md.core.ruler.after("block", "footnote_in_html_block", (state) => {
+				const refs = state.env.footnotes?.refs;
+				if (!refs) return;
+				const tokens = [];
+				for (const token of state.tokens) {
+					if (token.type !== "html_block" || !token.content.includes("[^")) {
+						tokens.push(token);
+						continue;
+					}
+					const pieces = [];
+					const push = (type, content) => {
+						const piece = new state.Token(type, "", 0);
+						piece.content = content;
+						piece.map = token.map;
+						piece.block = true;
+						if (type === "inline") piece.children = [];
+						pieces.push(piece);
+					};
+					const regex = /\[\^([^\]\s]+)\]/g;
+					let last = 0;
+					let match;
+					while ((match = regex.exec(token.content))) {
+						// 沒有定義的不動（照 markdown 原本的行為顯示原文）
+						if (!(`:${match[1]}` in refs)) continue;
+						push("html_block", token.content.slice(last, match.index));
+						push("inline", match[0]);
+						last = regex.lastIndex;
+					}
+					if (pieces.length === 0) {
+						tokens.push(token);
+						continue;
+					}
+					push("html_block", token.content.slice(last));
+					tokens.push(...pieces);
+				}
+				state.tokens = tokens;
+			});
 		},
 	},
 	vite: {
