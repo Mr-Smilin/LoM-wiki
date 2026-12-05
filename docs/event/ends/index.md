@@ -100,7 +100,8 @@ tags:
 <EndIcon no="4">唐門叛徒</EndIcon>
 </td>
 <td>
-<span style="color: Gray;">【離開唐門】</span><br>
+<span style="color: Gray;">【離開唐門】</span>
+<span style="color: #FF1493;">【破廟線】</span><br>
 完成「偷懶怪」系列事件。<br>
 <MarkdownWrapper>[破廟密謀](/event/simple/2-08-2-破廟密謀)</MarkdownWrapper>事件中，選擇攻打唐門獲勝。<br>
 </td>
@@ -303,8 +304,10 @@ tags:
 <EndIcon no="20">入無窮之門，遊無極之野</EndIcon>
 </td>
 <td>
-<span style="color: #bfdcb0;">【青城留學】</span><br>
-放棄成為大俠的夢想，遁入青城，千朝習道，忘棄紅塵。
+<span style="color: #bfdcb0;">【青城留學】</span>
+<span style="color: Gray;">【離開唐門】</span><br>
+放棄成為大俠的夢想，遁入青城，千朝習道，忘棄紅塵。<br>
+不留學，負氣離開唐門，送小師妹(或加上葉雲裳)回唐門後，依然選擇永遠離開唐門，改投別派而入青城。<br>
 </td>
 </tr>
 <tr>
@@ -315,7 +318,7 @@ tags:
 <EndIcon no="21">退隱江湖</EndIcon>
 </td>
 <td>
-<span style="color: Gray;">【離開唐門】</span><br>
+<span style="color: Gray;">【離開唐門】</span>
 <span style="color: #FF1493;">【破廟線】</span><br>
 不留學，負氣離開唐門，送小師妹(或加上葉雲裳)回唐門後，依然選擇永遠離開唐門，退隱江湖。<br>
 <MarkdownWrapper>[破廟密謀](/event/simple/2-08-2-破廟密謀)</MarkdownWrapper>事件中，選擇跑路、戰勝、道德≥40。<br>
