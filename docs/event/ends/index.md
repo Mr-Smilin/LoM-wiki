@@ -884,4 +884,4 @@ tags:
 ## 備註
 
 -   資料來源：巴哈姆特－[【攻略】v1.05 生死簿汗青書整理(有雷)](https://forum.gamer.com.tw/C.php?bsn=73317&snA=3647&tnum=3&subbsn=3)
--   滅門線結局，結緣優先度(v1.0.3201.1)：<Girl0Icon>唐默鈴</Girl0Icon>＞<Girl2Icon>葉雲裳</Girl2Icon>＞<Girl4Icon>上官螢</Girl4Icon>＞<Girl3Icon>虞小梅</Girl3Icon>＞<Girl6Icon>郁竹</Girl6Icon>＞<Girl7Icon>魏菊</Girl7Icon>＞<Girl5Icon>夏侯蘭</Girl5Icon>＞<Girl8Icon>龍湘</Girl8Icon>
+-   唐門覆滅（36～46）的結局條件與結緣優先順序見[〈唐門圍攻戰〉](/event/detailed_description/4-01-2-唐門圍攻戰#結局判斷)。
