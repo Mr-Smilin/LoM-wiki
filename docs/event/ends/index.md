@@ -373,7 +373,12 @@ tags:
 <EndIcon no="25">退隱江湖</EndIcon>
 </td>
 <td>
-<span style="color: #006F86;">【遣散唐門】</span><br>
+<span style="color: #006F86;">【遣散唐門】</span>
+<span style="color: #E34234;">【唐默鈴】</span>
+<span style="color: #B0DCD5;">【葉雲裳】</span>
+<span style="color: #00BFFF;">【夏侯蘭】</span>
+<span style="color: White;">【龍湘】</span>
+<span style="color: #FF1493;">【結緣】</span><br>
 <MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>，退隱江湖。
 </td>
 </tr>
@@ -385,7 +390,7 @@ tags:
         <span style="color: #006F86;">【遣散唐門】</span>
         <span style="color: #FF2D51;">【虞小梅】</span>
         <span style="color: #FF1493;">【結緣】</span><br>
-        與虞小梅結緣的低道德<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>結局。
+        與虞小梅結緣，<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>後不去崆峒的低道德結局。
     </td>
 </tr>
 
@@ -396,7 +401,7 @@ tags:
         <span style="color: #006F86;">【遣散唐門】</span>
         <span style="color: #FF2D51;">【虞小梅】</span>
         <span style="color: #FF1493;">【結緣】</span><br>
-        與虞小梅結緣的高道德<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>結局。
+        與虞小梅結緣，<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>後不去崆峒的高道德結局。
     </td>
 </tr>
 
@@ -407,7 +412,7 @@ tags:
         <span style="color: #006F86;">【遣散唐門】</span>
         <span style="color: #70AA39;">【郁竹】</span>
         <span style="color: #FF1493;">【結緣】</span><br>
-        與郁竹結緣的低道德<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>結局。
+        與郁竹結緣，<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>後不去崆峒的低道德結局。
     </td>
 </tr>
 
@@ -836,7 +841,7 @@ tags:
         <span style="color: #006F86;">【遣散唐門】</span>
         <span style="color: #70AA39;">【郁竹】</span>
         <span style="color: #FF1493;">【結緣】</span><br>
-        與郁竹結緣的高道德<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>結局。
+        與郁竹結緣，<MarkdownWrapper>[遣散唐門](/event/simple/3-12-1-告別唐門)</MarkdownWrapper>後不去崆峒的高道德結局。
     </td>
 </tr>
 
