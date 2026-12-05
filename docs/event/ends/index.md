@@ -42,6 +42,7 @@ tags:
 { text: '【隨四師兄行商】' },
 { text: '【崆峒爭奪戰】' },
 { text: '【離開唐門】' },
+{ text: '【背叛唐門】' },
 { text: '【戰死】' },
 { text: '【遣散唐門】' },
 { text: '【唐門覆滅】' },
@@ -100,7 +101,7 @@ tags:
 <EndIcon no="4">唐門叛徒</EndIcon>
 </td>
 <td>
-<span style="color: Gray;">【離開唐門】</span>
+<span style="color: #CD853F;">【背叛唐門】</span>
 <span style="color: #FF1493;">【破廟線】</span><br>
 完成「偷懶怪」系列事件。<br>
 <MarkdownWrapper>[破廟密謀](/event/simple/2-08-2-破廟密謀)</MarkdownWrapper>事件中，選擇攻打唐門獲勝。<br>
@@ -150,7 +151,7 @@ tags:
 <EndIcon no="8">被煮的狗</EndIcon>
 </td>
 <td>
-<span style="color: Gray;">【離開唐門】</span><br>
+<span style="color: #CD853F;">【背叛唐門】</span><br>
 廣州唐門襲擊唐門時，選擇背叛唐門。
 </td>
 </tr>
@@ -166,7 +167,7 @@ tags:
 <span style="color: #FF2D51;">【虞小梅】</span>
 <span style="color: #70AA39;">【郁竹】</span>
 <span style="color: #FF1493;">【結緣？】</span><br>
-在治療大師兄時被虞小梅威脅中途收功，後被虞小梅軟禁世外桃源，不敢跟郁竹告白僅能成為鄰居，在世外桃源度過餘生。
+被虞小梅軟禁世外桃源，不敢跟郁竹告白僅能成為鄰居，在世外桃源度過餘生。
 </td>
 </tr>
 <tr>
@@ -181,7 +182,7 @@ tags:
 <span style="color: #FF2D51;">【虞小梅】</span>
 <span style="color: #70AA39;">【郁竹】</span>
 <span style="color: #FF1493;">【結緣？】</span><br>
-在治療大師兄時被虞小梅威脅中途收功，後被虞小梅軟禁世外桃源，跟郁竹結為夫妻，在世外桃源共度一生。
+被虞小梅軟禁世外桃源，跟郁竹結為夫妻，在世外桃源共度一生。
 </td>
 </tr>
 <tr>
@@ -194,7 +195,7 @@ tags:
 <td>
 <span style="color: #B22222;">【小梅綁架】</span>
 <span style="color: #FF2D51;">【虞小梅】</span><br>
-在治療大師兄時被虞小梅威脅中途收功，後被虞小梅軟禁世外桃源，一生只想著再次回到唐門。
+被虞小梅軟禁世外桃源，一生只想著再次回到唐門。
 </td>
 </tr>
 <tr>
@@ -749,7 +750,7 @@ tags:
     <td>
         <span style="color: #EEE8AA;">【隨四師兄行商】</span>
         <span style="color: #70AA39;">【郁竹】</span><br>
-        曾🚩收留郁竹，且心上人為郁竹，選擇跟隨<MarkdownWrapper>[四師兄離去](/event/simple/3-03-2-四師兄離去)</MarkdownWrapper>
+        追上要回崆峒的郁竹，帶她隨四師兄一同離開唐門，貿易行商。
     </td>
 </tr>
 
@@ -824,7 +825,7 @@ tags:
     <td><EndIcon no="62">新家</EndIcon></td>
     <td>
         <span style="color: #70AA39;">【郁竹】</span><br>
-        曾🚩收留郁竹，且心上人為郁竹，第三年二月郁竹道別時說想嫁給你，選擇精明一點為自己打算。
+        聽郁竹的提議退隱江湖，兩人辭別唐門，在鄉村定居、親手打造新家。
     </td>
 </tr>
 

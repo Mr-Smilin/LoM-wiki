@@ -28,17 +28,19 @@ tags:
 
 ## 條件與流程
 
-<b>條件：</b>留學崆峒派，<Girl3Icon>虞小梅</Girl3Icon>加入唐門，心上人<Girl6Icon>郁竹</Girl6Icon>、<Girl6Icon>郁竹</Girl6Icon>好感度≧45、<Girl6Icon>郁竹</Girl6Icon>在唐門<br>
+<b>條件：</b>心上人<Girl6Icon>郁竹</Girl6Icon>、<Girl6Icon>郁竹</Girl6Icon>好感度≧45、<Girl6Icon>郁竹</Girl6Icon>在唐門<br>
 <b>流程：</b><br>
-1. 第二年二月上旬唐門會議，選擇**📜「我想去崆峒派留學」**。
-2. 第二年十月下旬，<Girl3Icon :size="`small`">虞小梅</Girl3Icon>加入唐門(需要<Girl3Icon :size="`small`">虞小梅</Girl3Icon>好感度≧20)。
-3. 第三年一月[大師兄](/people/characters/brother1)下山事件中，被<Girl3Icon>虞小梅</Girl3Icon>帶到孤島(條件請參考[[飛俠歸來]]事件頁)。
-4. 心上人<Girl6Icon>郁竹</Girl6Icon>，<Girl6Icon>郁竹</Girl6Icon>好感度≧45且在唐門，選擇**📖「沒有」**，進入結局。
+
+1. 照[郁竹結緣攻略](/event/pursuit/girl6)的條件 1～4，第二年十月上旬讓<Girl6Icon>郁竹</Girl6Icon>留在唐門；十月下旬<Girl3Icon>虞小梅</Girl3Icon>會跟著來[投靠唐門](/event/simple/2-10-3-小梅投靠)。
+2. 第三年一月被<Girl3Icon>虞小梅</Girl3Icon>帶到孤島：[待在唐門](/event/detailed_description/4-02-2-飛俠歸來#待在唐門)治療大師兄時選擇**📖「收功」**，或[跟隨下山](/event/detailed_description/4-02-2-飛俠歸來#小梅路線)時敗給<Girl3Icon>虞小梅</Girl3Icon>。
+3. 心上人<Girl6Icon>郁竹</Girl6Icon>、<Girl6Icon>郁竹</Girl6Icon>好感度≧45，選擇**📖「沒有」**，進入結局。
+
+小梅綁架的其他結局見[〈飛俠歸來〉](/event/detailed_description/4-02-2-飛俠歸來#孤島結局)。
 
 ## 分歧與變化
 
 ### 角色屬性
 + 性情≧60【勇敢、莽夫】：影響結局前部分對話。
-+ 道德＜40【壞人、惡棍］：影響結局前部分對話。
++ 道德≦40【壞人、惡棍】：影響結局前部分對話。
 + 修養＜60【中庸、暴躁、瘋狂】：影響結局前部分對話。
 + 戰術≧2或學問≧50：會從<Girl6Icon :size="`small`">郁竹</Girl6Icon>的幾句提示就推敲出大抵情勢，影響結局前對話與傳奇文本。
