@@ -83,7 +83,8 @@ function domToNode(node) {
   if (node.hasAttribute('data-md-wikilink')) {
     return { type: 'wikilink', text: node.getAttribute('data-md-wikilink') };
   }
-  if (node.tagName === 'A') {
+  // 註腳引用的 <a> 留成一般元素：要保留 id（參考資料的 ↩︎ 靠它跳回來），也不需要連結預覽
+  if (node.tagName === 'A' && !node.closest('.footnote-ref')) {
     return {
       type: 'link',
       href: normalizeHref(node.getAttribute('href')),
@@ -172,8 +173,22 @@ function countHighlightMarks(text) {
   return (text.match(/\|\|/g) || []).length;
 }
 
+// 註腳引用（config.mjs 從元件裡切出來的 <sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup>）
+// 在 slot 裡是獨立的 vnode；夾在防雷的 || 中間時，轉回 HTML 字串接進去，|| 才配得成對。不是註腳引用就回傳 null
+function footnoteRefHtml(item) {
+  if (item?.type !== 'sup') return null;
+  const cls = item.props?.class;
+  if (typeof cls !== 'string' || !cls.split(/\s+/).includes('footnote-ref')) return null;
+  const a = Array.isArray(item.children) ? item.children.find(child => child?.type === 'a') : null;
+  if (!a) return null;
+  const label = typeof a.children === 'string'
+    ? a.children
+    : Array.isArray(a.children) ? a.children.map(textOf).join('') : '';
+  return `<sup class="footnote-ref"><a href="${escapeAttr(a.props?.href ?? '')}" id="${escapeAttr(a.props?.id ?? '')}">${escapeAttr(label)}</a></sup>`;
+}
+
 // <br> 會把 slot 切成好幾段，各段分開找成對的 ||，防雷文字中間換行就配不起來；
-// 只在某段的 || 是奇數個時，才把後面隔著 <br> 的文字接成一段，接到配成對為止，其餘照舊
+// 只在某段的 || 是奇數個時，才把後面隔著 <br>（或註腳引用）的文字接成一段，接到配成對為止，其餘照舊
 function joinHighlightsAcrossBreaks(items) {
   const result = [];
   let i = 0;
@@ -189,6 +204,11 @@ function joinHighlightsAcrossBreaks(items) {
     for (let j = i + 1; j < items.length; j++) {
       if (items[j]?.type === 'br') {
         joined += '<br>';
+        continue;
+      }
+      const footnoteRef = footnoteRefHtml(items[j]);
+      if (footnoteRef !== null) {
+        joined += footnoteRef;
         continue;
       }
       const next = textOf(items[j]);
