@@ -782,7 +782,7 @@ tags:
         <span style="color: #FF8C00;">【崆峒爭奪戰】</span>
         <span style="color: #FF2D51;">【虞小梅】</span><br>
         <MarkdownWrapper>[崆峒爭奪戰](/event/simple/3-05-1-崆峒爭奪戰)</MarkdownWrapper>
-        <MarkdownWrapper>[第二次戰虞小梅](/event/simple/3-05-1-崆峒神威-梅線#二戰小梅)</MarkdownWrapper>時，嘴攻🚩喚醒小梅＜4次就獲勝。
+        <MarkdownWrapper>[第二次戰虞小梅](/event/simple/3-05-1-崆峒神威-梅線#再戰小梅)</MarkdownWrapper>時還沒喚醒她就把她打敗，小梅墜崖而去，你從此踏上修仙之路。
     </td>
 </tr>
 
