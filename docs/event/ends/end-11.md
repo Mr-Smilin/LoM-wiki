@@ -33,8 +33,6 @@ tags:
 2. 第三年一月被<Girl3Icon>虞小梅</Girl3Icon>帶到孤島：[待在唐門](/event/detailed_description/4-02-2-飛俠歸來#待在唐門)治療大師兄時選擇**📖「收功」**（<Girl6Icon>郁竹</Girl6Icon>不在唐門、<Girl3Icon>虞小梅</Girl3Icon>好感度＜40 時選擇**📖「不收功」**也會被帶走），或[跟隨下山](/event/detailed_description/4-02-2-飛俠歸來#小梅路線)時敗給<Girl3Icon>虞小梅</Girl3Icon>。
 3. 符合上面的條件，進入結局。
 
-小梅綁架的其他結局見[〈飛俠歸來〉](/event/detailed_description/4-02-2-飛俠歸來#孤島結局)。
-
 ## 分歧與變化
 
 ### 角色屬性
@@ -52,3 +50,6 @@ tags:
 ### 結局選項
 + **📖「處刑」**：<Girl3Icon>虞小梅</Girl3Icon>死亡，影響結局敘述與傳奇文本。
 + **📖「放生」**：<Girl3Icon>虞小梅</Girl3Icon>存活，根據有無滿足道德≧60【好人、俠客】分為兩個版本，影響結局敘述與傳奇文本。
+
+## 備註
+- 小梅綁架的其他結局見[〈飛俠歸來〉](/event/detailed_description/4-02-2-飛俠歸來#孤島結局)。

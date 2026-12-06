@@ -34,8 +34,6 @@ tags:
 2. 第三年一月被<Girl3Icon>虞小梅</Girl3Icon>帶到孤島：[待在唐門](/event/detailed_description/4-02-2-飛俠歸來#待在唐門)治療大師兄時選擇**📖「收功」**，或[跟隨下山](/event/detailed_description/4-02-2-飛俠歸來#小梅路線)時敗給<Girl3Icon>虞小梅</Girl3Icon>。
 3. **心繫：<Girl6Icon>郁竹</Girl6Icon>**，<Girl6Icon>郁竹</Girl6Icon>好感度≧45，**📖抉擇：妳要來我家看看嗎？**，進入結局。
 
-小梅綁架的其他結局見[〈飛俠歸來〉](/event/detailed_description/4-02-2-飛俠歸來#孤島結局)。
-
 ## 分歧與變化
 
 ### 角色屬性
@@ -46,3 +44,6 @@ tags:
 + 性情≦40【謹慎、懦夫】：影響告白台詞及傳奇文本。
 + 道德≦40【壞人、惡棍】：告白後打算用藥迷姦<Girl6Icon>郁竹</Girl6Icon>，影響傳奇文本。
 + 處世≦40【知禮、矯情】：影響娶妻方式及傳奇文本。
+
+## 備註
+- 小梅綁架的其他結局見[〈飛俠歸來〉](/event/detailed_description/4-02-2-飛俠歸來#孤島結局)。
