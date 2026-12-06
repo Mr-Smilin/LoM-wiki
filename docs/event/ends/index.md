@@ -103,8 +103,7 @@ tags:
 <td>
 <span style="color: #CD853F;">【背叛唐門】</span>
 <span style="color: #FF1493;">【破廟線】</span><br>
-完成「偷懶怪」系列事件。<br>
-<MarkdownWrapper>[破廟密謀](/event/simple/2-08-2-破廟密謀)</MarkdownWrapper>事件中，選擇攻打唐門獲勝。<br>
+背棄了師徒情分，就此離開唐門。
 </td>
 </tr>
 <tr>
@@ -139,8 +138,7 @@ tags:
 </td>
 <td>
 <span style="color: #B0DCD5;">【葉雲裳】</span><br>
-南宮壽宴拒絕陪大師兄說相聲，並衝動逃離一切。<br>
-<MarkdownWrapper>[「雲裳結緣」](/event/simple/3-05-1-雲裳結緣)</MarkdownWrapper>子事件<MarkdownWrapper>[「山道之戰」](/event/simple/3-05-1-山道之戰)</MarkdownWrapper>中打贏鐵冠道人。
+遠離所有人，最後孤身死去。
 </td>
 </tr>
 <tr>
@@ -307,8 +305,7 @@ tags:
 <td>
 <span style="color: #bfdcb0;">【青城留學】</span>
 <span style="color: Gray;">【離開唐門】</span><br>
-放棄成為大俠的夢想，遁入青城，千朝習道，忘棄紅塵。<br>
-不留學，負氣離開唐門，送小師妹(或加上葉雲裳)回唐門後，依然選擇永遠離開唐門，改投別派而入青城。<br>
+遁入青城，千朝習道，忘棄紅塵。
 </td>
 </tr>
 <tr>
@@ -321,8 +318,7 @@ tags:
 <td>
 <span style="color: Gray;">【離開唐門】</span>
 <span style="color: #FF1493;">【破廟線】</span><br>
-不留學，負氣離開唐門，送小師妹(或加上葉雲裳)回唐門後，依然選擇永遠離開唐門，退隱江湖。<br>
-<MarkdownWrapper>[破廟密謀](/event/simple/2-08-2-破廟密謀)</MarkdownWrapper>事件中，選擇跑路、戰勝、道德≥40。<br>
+封劍退隱，一生不再與人動武，活到天命之年。
 </td>
 </tr>
 <tr>
