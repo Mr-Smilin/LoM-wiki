@@ -1964,7 +1964,7 @@ tags:
             <br>
             武林大會上支持錦香宮條件(擇一)：<br>
             1. <Girl8Icon>龍湘</Girl8Icon>好感≧30，並選擇「不顧旁人冷眼收留龍湘」。<br>
-            2. 不符條件1，則需🚩可支持錦香宮(條件見<MarkdownWrapper>[唐門抉擇](/event/simple/3-10-2-唐門抉擇#條件判定)</MarkdownWrapper>)，並選擇「支援錦香宮」。<br>
+            2. 不符條件1，則需🚩可支持錦香宮(條件見<MarkdownWrapper>[唐門抉擇](/event/simple/3-10-2-唐門抉擇#條件判定)</MarkdownWrapper>)，並選擇「支持錦香宮」。<br>
         </td>
         <td>
             -
