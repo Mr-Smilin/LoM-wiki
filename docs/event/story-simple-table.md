@@ -766,7 +766,11 @@ tags:
 		</tr>
 		<tr>
 			<td>七月</td>
-			<td></td>
+			<td>
+                <MarkdownWrapper>
+				[金烏掌崆峒](/event/simple/3-07-1-金烏掌崆峒)<br>
+				</MarkdownWrapper>
+            </td>
 			<td>
 				<MarkdownWrapper>
 				[唐門例會](/event/simple/1-07-1-唐門例會)<br>
