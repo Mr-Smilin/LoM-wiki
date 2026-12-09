@@ -19,7 +19,7 @@ tags:
     
 <tr>
   <td style="text-align: center">
-      變心夢
+      <MarkdownWrapper>[變心夢](/event/simple/0-0-0-變心夢)</MarkdownWrapper>
   </td>
   <td style="text-align: center">
       三師兄閒聊
