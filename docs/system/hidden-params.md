@@ -118,7 +118,7 @@ tags:
       對心上人的不忠誠度
     </td>
     <td>
-      <li>達10點以上觸發變心夢，夢後歸零</li>
+      <li>達10點以上觸發<MarkdownWrapper>[變心夢](/event/simple/0-0-0-變心夢)</MarkdownWrapper>，夢後歸零</li>
       <li>影響劇情分歧，如<MarkdownWrapper>[前往武林大會](/event/simple/3-09-1-前往武林大會)</MarkdownWrapper>時的對話</li>
     </td>
     <td>
@@ -144,7 +144,7 @@ tags:
       <li>影響劇情分歧，如<MarkdownWrapper>[大師兄對你的評價](/event/simple/3-01-3-圍觀臥雲崗)</MarkdownWrapper></li>
     </td>
     <td>
-      <li>在變心夢中更換心上人時增加</li>
+      <li>在<MarkdownWrapper>[變心夢](/event/simple/0-0-0-變心夢)</MarkdownWrapper>中更換心上人時增加</li>
     </td>
     <td></td>
   </tr>
