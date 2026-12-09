@@ -385,7 +385,7 @@ aside: false
                     生日
                 </ChTd>
                 <ChTd>
-                    7/10
+                    7/10[^6]
                 </ChTd>
             </ChTr>
 			<ChTr>
