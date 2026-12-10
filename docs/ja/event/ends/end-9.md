@@ -27,17 +27,20 @@ tags:
 
 ## 条件と流れ
 
-<b>条件：</b>崆峒派に留学、<Girl3Icon>虞小梅</Girl3Icon>が唐門に加入、想い人<Girl6Icon>郁竹</Girl6Icon>、<Girl6Icon>郁竹</Girl6Icon>好感度≧45、<Girl6Icon>郁竹</Girl6Icon>が唐門にいる<br>
+<b>条件：</b>想い人<Girl6Icon>郁竹</Girl6Icon>、<Girl6Icon>郁竹</Girl6Icon>好感度≧45、<Girl6Icon>郁竹</Girl6Icon>が唐門にいる<br>
 <b>流れ：</b><br>
-1. 第二年二月上旬の唐門会議で**📜「崆峒派へ留学したい」**を選択。
-2. 第二年十月下旬、<Girl3Icon :size="`small`">虞小梅</Girl3Icon>が唐門に加入(<Girl3Icon :size="`small`">虞小梅</Girl3Icon>好感度≧20必要)。
-3. 第三年一月の[唐布衣](/ja/people/characters/brother1)の下山イベントで、<Girl3Icon>虞小梅</Girl3Icon>に孤島へ連れて行かれる (条件は[飛侠の帰還](/ja/event/detailed_description/4-02-2-飛俠歸來)を参照)。
-4. 想い人<Girl6Icon>郁竹</Girl6Icon>、<Girl6Icon>郁竹</Girl6Icon>好感度≧45 かつ唐門にいるとき、**📖「何でもない」**を選択してエンディングへ。
+
+1. [郁竹結縁攻略](/ja/event/pursuit/girl6)の条件1～4のとおりに、2年目10月上旬に<Girl6Icon>郁竹</Girl6Icon>を唐門に留める。10月下旬に<Girl3Icon>虞小梅</Girl3Icon>も追って[小梅、唐門を頼る](/ja/event/simple/2-10-3-小梅投靠)で唐門へ身を寄せる。
+2. 3年目1月に<Girl3Icon>虞小梅</Girl3Icon>によって孤島へ連れ去られる：[飛侠の帰還](/ja/event/detailed_description/4-02-2-飛俠歸來#唐門に待機)で唐門に待機して大師兄の治療中に**📖「やめる」**を選ぶか、[飛侠の帰還](/ja/event/detailed_description/4-02-2-飛俠歸來#小梅ルート)で一緒に下山して<Girl3Icon>虞小梅</Girl3Icon>に敗北する。
+3. 想い人<Girl6Icon>郁竹</Girl6Icon>、<Girl6Icon>郁竹</Girl6Icon>好感度≧45 のとき、**📖「何でもない」**を選ぶとエンディングに進む。
 
 ## 分岐と変化
 
 ### キャラ属性
 + 性情≧60【勇敢、無謀】：エンディング前部分の対話に影響。
-+ 道徳＜40【悪人、極悪】：エンディング前部分の対話に影響。
++ 道徳≦40【悪人、極悪】：エンディング前部分の対話に影響。
 + 品性＜60【中庸、乱暴、狂人】：エンディング前部分の対話に影響。
 + 戦術≧2または学問≧50：<Girl6Icon :size="`small`">郁竹</Girl6Icon>の数言のヒントから大勢を読み込み、エンディング前の対話と伝説テキストに影響。
+
+## 備考
+- 小梅拉致の他のエンディングは[飛侠の帰還](/ja/event/detailed_description/4-02-2-飛俠歸來#孤島エンディング)を参照。

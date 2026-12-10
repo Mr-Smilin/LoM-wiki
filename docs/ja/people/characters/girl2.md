@@ -692,15 +692,18 @@ aside: false
 
 <div style="display: flex; flex-wrap: wrap;">
     <div>
-        <img src="/images/collab/mintty_candy/photo_16.webp" alt="虎の穴〈展你娘親！〉設定画（薄荷糖果氏提供）" title="虎の穴〈展你娘親！〉設定画（薄荷糖果氏提供）" style="width:200px; margin:5px"/>
+        <img src="/images/collab/mintty_candy/photo_16.webp" alt="虎の穴〈展你娘親！〉設定画（写真提供：薄荷糖果氏）" title="虎の穴〈展你娘親！〉設定画（写真提供：薄荷糖果氏）" style="width:200px; margin:5px"/>
     </div>
     <div>
-        <img src="/images/collab/20241220_toranoana/photo_13.webp" alt="虎の穴〈展你娘親！〉設定画（dbfox氏提供）" title="虎の穴〈展你娘親！〉設定画（dbfox氏提供）" style="width:200px; margin:5px"/>
+        <img src="/images/collab/20241220_toranoana/photo_13.webp" alt="虎の穴〈展你娘親！〉設定画（写真提供：dbfox氏）" title="虎の穴〈展你娘親！〉設定画（写真提供：dbfox氏）" style="width:200px; margin:5px"/>
     </div>
     <div>
-        <img src="/images/collab/mintty_candy/photo_19.webp" alt="虎の穴〈展你娘親！〉設定画（薄荷糖果氏提供）" title="虎の穴〈展你娘親！〉設定画（薄荷糖果氏提供）" style="width:200px; margin:5px"/>
+        <img src="/images/collab/mintty_candy/photo_19.webp" alt="虎の穴〈展你娘親！〉設定画（写真提供：薄荷糖果氏）" title="虎の穴〈展你娘親！〉設定画（写真提供：薄荷糖果氏）" style="width:200px; margin:5px"/>
     </div>
     <div>
-        <img src="/images/collab/mintty_candy/photo_04.webp" alt="台湾漫画基地〈ある人の伝説展〉設定画（薄荷糖果氏提供）" title="台湾漫画基地〈ある人の伝説展〉設定画（薄荷糖果氏提供）" style="width:200px; margin:5px"/>
+        <img src="/images/collab/mintty_candy/photo_04.webp" alt="台湾漫画基地〈ある人の伝説展〉設定画（写真提供：薄荷糖果氏）" title="台湾漫画基地〈ある人の伝説展〉設定画（写真提供：薄荷糖果氏）" style="width:200px; margin:5px"/>
+    </div>
+    <div>
+        <img src="/images/collab/20251226_comicbase/photo_32.webp" alt="台湾漫画基地〈ある人の伝説展〉衣装展示（写真提供：dbfox氏）" title="台湾漫画基地〈ある人の伝説展〉衣装展示（写真提供：dbfox氏）" style="width:200px; margin:5px"/>
     </div>
 </div>

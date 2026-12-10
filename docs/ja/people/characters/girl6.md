@@ -385,7 +385,7 @@ aside: false
                     誕生日
                 </ChTd>
                 <ChTd>
-                    7/10
+                    7/10[^6]
                 </ChTd>
             </ChTr>
 			<ChTr>
@@ -870,7 +870,7 @@ aside: false
 
 <div style="display: flex; flex-wrap: wrap;">
     <div>
-        <img src="/images/collab/mintty_candy/photo_06.webp" alt="台湾漫画基地〈ある人の伝説展〉設定画（薄荷糖果氏提供）" title="台湾漫画基地〈ある人の伝説展〉設定画（薄荷糖果氏提供）" style="width:200px; margin:5px"/>
+        <img src="/images/collab/mintty_candy/photo_06.webp" alt="台湾漫画基地〈ある人の伝説展〉設定画（写真提供：薄荷糖果氏）" title="台湾漫画基地〈ある人の伝説展〉設定画（写真提供：薄荷糖果氏）" style="width:200px; margin:5px"/>
     </div>
 </div>
 

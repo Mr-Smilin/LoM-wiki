@@ -174,14 +174,14 @@ aside: false
 -   戦では頭を使わず、度胸と奇策で戦うと自称している。
 -   言葉遣いが悪く、幼い頃の[虞小梅](/ja/people/characters/girl3)（小梅）を「小屎蛋（クソガキ）」と呼んでいた。
 -   懐に二、三年入れっぱなしの焦げた塩漬け魚があり、気前よく鍋の中に放り込んで崆峒の護法たちに分けてやった。
-    -   美食鍋は一瞬で塩漬け魚に汚染され、護法たちを総崩れにさせた。
+    -   酢蒸餅鍋は一瞬で塩漬け魚に汚染され、護法たちを総崩れにさせた。
 ### 迷信
 -   仙術を信じ込んでいて、自らを「道爺」「貧道」と称し、術が効くととても喜ぶ。
 -   迷ったときは、符を祭って天に問う。
 ### 善良
 -   道徳は中庸。
 -   [虞小梅](/ja/people/characters/girl3)（小梅）が自分を暗殺しようとした人物について「赤色」「同門」「一足先に襄陽へ来た」とほのめかした際、
-    -   よりにもよって悪事の前科がある[金烏上人](/ja/people/characters/special207)だけを疑い、目の前にいる[虞小梅](/ja/people/characters/girl3)（小梅）を疑おうとすらしない。
+    -   よりにもよって悪事の前科があるものの不在だった[金烏上人](/ja/people/characters/special207)だけを疑い、目の前にいる[虞小梅](/ja/people/characters/girl3)（小梅）を疑おうとすらしない。
 -   [虞小梅](/ja/people/characters/girl3)（小梅）に「仁の体現」について問われ、心から答えた：
     > 人がどれほど悪逆で、どれほど深く私を傷つけようとも、決して心を憎しみに染めはしない。彼らはただ、あまりにも苦しい生き方をしてきただけなのだ。<br>
     > だからこそ私は修真を志し、天に登り雲に入って神仙となり、無辺の法力で人の世の苦難を救いたいのだ。<br>
@@ -201,6 +201,7 @@ aside: false
 -   疾如風
 
 -   武功の実力は[金烏上人](/ja/people/characters/special207)を上回っており、[金烏上人](/ja/people/characters/special207)は敵わないと悟って陰険な手段を大量に用いて勝とうとしている。
+-   [金烏上人](/ja/people/characters/special207)の弱点の一つは高い内力による攻撃である。
 
 ## 人間関係
 ### 火龍仙君
@@ -218,24 +219,34 @@ aside: false
 -   丹霞子はただ飛升して仙道を求めることしか頭になく、権力や女性には興味がなく、崆峒に戻る気はさらさらない。
 -   丹霞子は[魏菊](/ja/people/characters/girl7)が耕陽書斎を使って英雄に仕立て上げたことで、極めて高い声望を得ている。
 -   辺境にいたとき、会ったこともない新任の[魏菊](/ja/people/characters/girl7)（魏掌門）からたびたび見舞いの手紙が届き、年越しや節句には、わざわざ料理人が襄陽まで遣わされて食事を作ってくれた。
-    -   毎年同じ献立の「蓴羹鱸膾」で、西晋の文人・張翰が故郷を懐かしんで官を辞し、帰郷した故事を借りて、<br>功名にとらわれて根本を忘れず、帰るべきところを思えと丹霞子に伝えていた。
+    -   毎年同じ献立の「蓴羹鱸膾」で、西晋の文人・張翰が故郷の料理と故郷を懐かしんで官を辞し、帰郷した故事を借りて、<br>功名にとらわれて根本を忘れず、帰るべきところを思えと丹霞子に伝えていた。
 -   それでも崆峒に戻ろうとしないので、[魏菊](/ja/people/characters/girl7)（魏掌門）もしだいに辛抱を失い、<br>手紙の言葉はますます辛辣になった。遠回しに攻めて、[趙方](/ja/people/characters/soldier31)をけしかけて圧力をかけさせることもある。
--   丹霞子は[魏菊](/ja/people/characters/girl7)のことをかなりの策士だと思っている。
+-   丹霞子は[魏菊](/ja/people/characters/girl7)のことをかなりの策士だと思っている。~~丹霞子の見立てが外れているとは言えない。~~
 -   [魏菊](/ja/people/characters/girl7)は丹霞子の逃げる態度にかなり不満で、無責任だと考えている。
 -   もし[金烏上人](/ja/people/characters/special207)が死亡した場合、正派の[崆峒派](/ja/people/factions/kong-tong-sect)の男女の指導者は丹霞子と[魏菊](/ja/people/characters/girl7)になる。
     -   一部のプレイヤーからは、[魏菊](/ja/people/characters/girl7)が丹霞子を掌派人にして自分と結婚させようと迫っている、と冗談交じりに呼ばれている。
     -   ~~熱血バカ男＆聡明な文学女子の、最高に尊いCPコンビ。~~
 
 ### 虞小梅
+-   丹霞子は[虞小梅](/ja/people/characters/girl3)（小梅）にとって飛天門の大師兄にあたるが、以前はあまり交流がなかった。
 -   崆峒を離れて長く、[虞小梅](/ja/people/characters/girl3)（小梅）が最後に会ったときはまだ十歳にもなっていなかった。
 -   [千灯楼](/ja/people/factions/thousand-lantern-tower)は[金烏上人](/ja/people/characters/special207)を[崆峒派](/ja/people/factions/kong-tong-sect)の掌派人にするため、[虞小梅](/ja/people/characters/girl3)（小梅）に丹霞子の暗殺を命じた。
     -   [虞小梅](/ja/people/characters/girl3)（小梅）は善良な丹霞子が死ぬのに忍びず、[杏花林](/ja/people/factions/apricot-forest)で丹霞子が暗殺行動の中で生き延びられるよう祈った。
         -   [瑞杏](/ja/people/characters/girl1)（杏花仙）がその祈りに応え、丹霞子は奇跡的に生還し、[梁有詩](/ja/people/characters/special830)に治療されて送り帰された。
 
+### 孟珙
+-   [孟珙](/ja/people/characters/special215)は朝廷に仕えていない同袍である丹霞子を深く信頼しており、戦友かつ友人として扱っている。
+-   [孟珙](/ja/people/characters/special215)の[趙活](/ja/people/characters/player)に対する隠し好感度は、丹霞子との初対面時の好感度に直接影響する。
+-   <EndIcon no="64">売国奴</EndIcon>ルートに入り、[趙活](/ja/people/characters/player)が崆峒を率いて大宋に報復する場合、丹霞子はかつての戦友である[孟珙](/ja/people/characters/special215)と刃を交えることになる。
+
+### 孟仙謡
+-   [孟仙謡](/ja/people/characters/special831)は襄陽によく出入りしているため、丹霞子とは顔見知りである。
+-   [孟仙謡](/ja/people/characters/special831)は[孟珙](/ja/people/characters/special215)が戦友かつ友人を失うのを案じ、[虞小梅](/ja/people/characters/girl3)（小梅）と[趙活](/ja/people/characters/player)が丹霞子を連れ戻すことを望まない。
+-   [孟仙謡](/ja/people/characters/special831)は、丹霞子は[孟珙](/ja/people/characters/special215)の友人なのだから自分の兄でもあると述べている。
+
 ## 備考
 
 -   鳥熊 Facebook の紹介。[リンク](https://www.facebook.com/photo.php?fbid=443066994913348&id=100076301525150&set=a.165167019370015)
--   崆峒を離れて長く、[虞小梅](/ja/people/characters/girl3)が最後に会ったときはまだ十歳にもなっていなかった。
 -   本名は陳大成。実家は陳家院にあり、郷里の人から小陳と呼ばれている。
 
 [^1]: Facebook－[原始鳥熊2024/4/12](https://www.facebook.com/obbstudio/posts/pfbid02Ca1dJRbYBqSjvtiapNhzs2vDRJiwyUsFGjnVSxXzs1AazNokgANFPsgFyMsCLKWwl)

@@ -19,7 +19,7 @@ tags:
 
 <tr>
   <td style="text-align: center">
-      心変わりの夢
+      <MarkdownWrapper>[心変わりの夢](/ja/event/simple/0-0-0-變心夢)</MarkdownWrapper>
   </td>
   <td style="text-align: center">
       三師兄との雑談
@@ -769,6 +769,7 @@ tags:
 			<td>七月</td>
 			<td>
 				<MarkdownWrapper>
+				[金烏、崆峒を掌る](/ja/event/simple/3-07-1-金烏掌崆峒)<br>
 				選択せず: [唐門会議](/ja/event/simple/1-07-1-唐門例會)<br>
 				</MarkdownWrapper>
 			</td>
@@ -1005,8 +1006,10 @@ tags:
     </MarkdownWrapper>
   </td>
   <td colspan = 2 style="text-align: center">
-    丐幇からの返答<br>
-    峨眉からの返答<br>
+    <MarkdownWrapper>
+      [丐幇の返答](/ja/event/simple/4-01-2-丐幫回音)<br>
+      [峨嵋の返答](/ja/event/simple/4-01-2-峨嵋回音)<br>
+    </MarkdownWrapper>
   </td>
 </tr>
 <tr>
@@ -1016,9 +1019,9 @@ tags:
   <td style="text-align: center">-</td>
   <td colspan = 2 style="text-align: center">
     <MarkdownWrapper>
-    青城からの返答<br>
-    中小門派からの返答<br>
-    崆峒からの返答<br>
+    [青城の返答](/ja/event/simple/4-01-3-青城回音)<br>
+    [中小門派の返答](/ja/event/simple/4-01-3-中小門派回音)<br>
+    [崆峒の返答](/ja/event/simple/4-01-3-崆峒回音)<br>
     [龍湘との結縁](/ja/event/simple/3-12-3-龍湘結緣)<br>
     [飛石幇の来訪](/ja/event/simple/3-12-3-飛石來訪)<br>
     </MarkdownWrapper>
@@ -1094,25 +1097,6 @@ tags:
 </tr>
 </tbody>
 </table>
-</div>
-
-## 時期不定 (条件を満たせば随時発生)
-
-<div class="table-container">
-	<table>
-		<tr>
-			<th>イベント</th>
-			<th>発生条件</th>
-		</tr>
-		<tr>
-			<td>
-				<MarkdownWrapper>
-				[心変わりの夢](/ja/event/simple/1-06-1-變心夢)<br>
-				</MarkdownWrapper>
-			</td>
-			<td>心変わり(變心)が10に到達するたび発生(繰り返しあり)</td>
-		</tr>
-	</table>
 </div>
 
 ## 備考

@@ -118,7 +118,7 @@ tags:
       想い人に対する不誠実さの度合い
     </td>
     <td>
-      <li>10点以上で心変わりの夢が発生し、夢の後は0に戻る</li>
+      <li>10点以上で<MarkdownWrapper>[心変わりの夢](/ja/event/simple/0-0-0-變心夢)</MarkdownWrapper>が発生し、夢の後は0に戻る</li>
       <li>シナリオ分岐に影響する。例: <MarkdownWrapper>[武林大会へ向かう](/ja/event/simple/3-09-1-前往武林大會)</MarkdownWrapper>時の会話</li>
     </td>
     <td>
@@ -144,7 +144,7 @@ tags:
       <li>シナリオ分岐に影響する。例: 大師兄からの評価(<MarkdownWrapper>[臥雲崗見物](/ja/event/simple/3-01-3-圍觀臥雲崗)</MarkdownWrapper>参照)</li>
     </td>
     <td>
-      <li>心変わりの夢の中で想い人を変更すると増加する</li>
+      <li><MarkdownWrapper>[心変わりの夢](/ja/event/simple/0-0-0-變心夢)</MarkdownWrapper>の中で想い人を変更すると増加する</li>
     </td>
     <td></td>
   </tr>

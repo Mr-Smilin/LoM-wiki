@@ -734,7 +734,7 @@ text: '葉雲裳好感+',
 		<td>-</td>
 		<td>基礎: 30</td>
 		<td>
-            • <MarkdownWrapper>[《玄燭心経》](/ja/system/books/book_7011)</MarkdownWrapper>を修練済み<br>
+            • <MarkdownWrapper>[《玄燭心経》](/ja/system/books/book_7011)</MarkdownWrapper>等級≥1<br>
             • 陰陽＜40<br>
             • 虞小梅が唐門にいる (要🚩虞小梅と結縁・<MarkdownWrapper>[虞小梅結縁攻略](/ja/event/pursuit/girl3)</MarkdownWrapper>参照)<br>
         </td>
@@ -1490,27 +1490,23 @@ text: '葉雲裳好感+',
 <tr>
 		<td>唐家大院</td>
 		<td>練武場<br>団練<br>優先判定</td>
-		<td>小梅との手合わせ</td>
+		<td>団練優先</td>
 		<td>-</td>
 		<td>-</td>
 		<td>
-			👉 今はやめとく: 団練のランダムイベントに続く<br>
+			• 設置🚩練武場へ行った回数+1<br>
+            • 設置🚩練武場団練回数+1<br>
+            • 設置🚩鍛錬回数+1<br>
             <br>
-            👉 いいよ: 🆚戦：小梅が発生:<br>
-            • 勝利: 武学+4、虞小梅好感+1<br>
-            • 敗北: 全武学＜120なら、武学+2。団結+1、心相-15。<br>
+            判定「🚩<Girl3Icon>虞小梅</Girl3Icon>が唐門にいる、かつ時期≤2年目12月下旬」:<br>
+            • 該当時は確率50%: <MarkdownWrapper>[小梅の挑戦](/ja/event/simple/2-10-3-小梅挑戰)</MarkdownWrapper>イベントに続く<br>
+            • 非該当時、または該当時の残り50%: 練武場団練のランダムイベントに続く<br>
 		</td>
-		<td>武学+2</td>
+		<td></td>
 		<td>-</td>
-		<td>確率 50%</td>
-		<td>
-            • 遅くとも2年目12月下旬<br>
-            • 🚩「虞小梅が唐門にいる」<br>
-        </td>
-		<td>
-            • このイベントが発生しなかった場合、団練のランダムイベントに続く<br>
-            • 初回の対戦時は会話差分あり<br>
-        </td>
+		<td></td>
+		<td></td>
+		<td></td>
 	</tr>
 <tr>
 		<td>唐家大院</td>
@@ -2695,7 +2691,8 @@ text: '葉雲裳好感+',
             <br>
             👉 やるよやるよ(銀両≥10必要): <br>
             • 道徳+1、学問+1、銀両-10、福韞好感+1<br>
-            • 複合判定(該当しない場合のみ次の判定に進む):<br>
+            <br>
+            道徳＞40、または「やるよやるよ」を選択: 複合判定(該当しない場合のみ次の判定に進む):<br>
             • 「仏学」(<MarkdownWrapper>[技能効果](/ja/system/skill)</MarkdownWrapper>)等級=0、かつ秘笈<MarkdownWrapper>[《羅漢拳譜》](/ja/system/books/book_6001)</MarkdownWrapper>を未所持: これを獲得<br>
             • 仏学等級≥1、かつ道徳≥60、かつ秘笈<MarkdownWrapper>[《金剛腿》](/ja/system/books/book_4001)</MarkdownWrapper>を未所持: これを獲得<br>
             • 仏学等級≥2、かつ道徳≥60、かつ福韞好感≥10、かつ秘笈<MarkdownWrapper>[《金鐘罩》](/ja/system/books/book_1030)</MarkdownWrapper>を未所持: これを獲得<br>

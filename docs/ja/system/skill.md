@@ -25,7 +25,7 @@ tags:
         <td>顔が少し良く見える。武学「混元童子炁」の前提条件</td>
         <td>
             <li>1年目4月上旬－男弟子室の鏡のイベント</li>
-            <li><MarkdownWrapper>[心変わりの夢](/ja/event/simple/1-06-1-變心夢)</MarkdownWrapper>で、まだ知り合っていない相手を選ぶ条件</li>
+            <li><MarkdownWrapper>[心変わりの夢](/ja/event/simple/0-0-0-變心夢)</MarkdownWrapper>で、まだ知り合っていない相手を選ぶ条件</li>
         </td>
     </tr>
     <tr>
@@ -264,8 +264,8 @@ tags:
     </tr>
     <tr>
         <td id = "思想戰">思想戦</td>
-        <td>1~5?</td>
-        <td>決闘開始時、LVに相当するコンボ数を持ち、LVx5の気を獲得</td>
+        <td>1~5</td>
+        <td>決闘開始時、LVに相当するコンボ数を持ち、LV×5の気を獲得（LV5の説明では気25とあるが、実際は最大20）</td>
         <td>
             <li>
                 秘笈を修練:<br>

@@ -111,6 +111,7 @@ tags:
 
 ## 備考
 
+- 心変わりの夢の詳しいシナリオの流れは、[心変わりの夢](/ja/event/simple/0-0-0-變心夢)イベントを参照。
 - 現在攻略可能なキャラクター (v6000) は[唐黙鈴](/ja/people/characters/girl0)・[夏侯蘭](/ja/people/characters/girl5)・[龍湘](/ja/people/characters/girl8)・[葉雲裳](/ja/people/characters/girl2)・[虞小梅](/ja/people/characters/girl3)・[郁竹](/ja/people/characters/girl6)。
 - 更新予定順：第一に[葉雲裳](/ja/people/characters/girl2)、第二に[虞小梅](/ja/people/characters/girl3)と[郁竹](/ja/people/characters/girl6)、第三に[魏菊](/ja/people/characters/girl7)と[上官螢](/ja/people/characters/girl4)。[^1]
 - 八人のヒロインの部分が完成した後、[瑞杏](/ja/people/characters/girl1)の無料DLCを計画している。[^1]

@@ -32,4 +32,9 @@ tags:
 [虞小梅結縁攻略](/ja/event/pursuit/girl3)を参照。
 
 ### 二、唐門囲攻戦
-3年目12月上旬の[衆人の決断](/ja/event/detailed_description/3-12-1-眾人的決策)で徹底抗戦ルートに進み、[唐門囲攻戦](/ja/event/detailed_description/4-01-2-唐門圍攻戰)で下山して包囲を突破する。🗡️[武林盟主](/ja/people/characters/special999)に勝つとエンディングに進む (流れは[汗青書37：唐門の火種](/ja/event/ends/end-37)を参照)。
+3年目12月上旬の[衆人の決断](/ja/event/detailed_description/3-12-1-眾人的決策)で徹底抗戦ルートに進み、[唐門囲攻戦](/ja/event/detailed_description/4-01-2-唐門圍攻戰)で下山して包囲を突破する。🗡️[武林盟主](/ja/people/characters/special999)に勝つとエンディングに進む。
+
+## 備考
+- 唐門滅亡の他のエンディングは[唐門囲攻戦](/ja/event/detailed_description/4-01-2-唐門圍攻戰#エンディング判定)を参照。
+- 複数人と同時に結縁している場合の優先度：<Girl0Icon>小師妹</Girl0Icon>＞<Girl2Icon>葉雲裳</Girl2Icon>＞<Girl3Icon>虞小梅</Girl3Icon>＞<Girl6Icon>郁竹</Girl6Icon>＞<Girl5Icon>夏侯蘭</Girl5Icon>＞<Girl8Icon>龍湘</Girl8Icon>。
+- 崆峒派が援軍に来ている場合、[唐門囲攻戦](/ja/event/detailed_description/4-01-2-唐門圍攻戰)の第一戦で**🧾【＜31】一人の絶頂達人**が出て、かつ道徳≧60 のときは、[万里鵬程](/ja/people/characters/special6)が全力を出すため、🆚決闘の勝敗にかかわらず[汗青書35：慷慨、義に赴く](/ja/event/ends/end-35)になり、このエンディングには進めない。

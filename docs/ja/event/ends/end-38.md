@@ -24,9 +24,13 @@ tags:
 <br>
 </EndBackground>
 
-## 条件
+## 条件と流れ
 ### 一、葉雲裳との結縁
-[〈葉雲裳結縁攻略〉](/ja/event/pursuit/girl2)を参照。
+[葉雲裳結縁攻略](/ja/event/pursuit/girl2)を参照。
 
-### 二、滅亡戦勝利
-唐門滅亡戦で下山突破して武林盟主に到達し、[武林盟主](/ja/people/characters/special999)を打ち破り、唐門の生き残りとなる。
+### 二、唐門囲攻戦
+3年目12月上旬の[衆人の決断](/ja/event/detailed_description/3-12-1-眾人的決策)で徹底抗戦シナリオに進み、[唐門囲攻戦](/ja/event/detailed_description/4-01-2-唐門圍攻戰)で下山突破し、🗡️武林盟主[瑞笙](/ja/people/characters/special999)に勝利するとエンディング進入。
+
+## 備考
+- 唐門滅亡のその他のエンディングは[唐門囲攻戦](/ja/event/detailed_description/4-01-2-唐門圍攻戰)を参照。
+- 複数人と同時に結縁している場合の優先度：<Girl0Icon>小師妹</Girl0Icon>＞<Girl2Icon>葉雲裳</Girl2Icon>＞<Girl3Icon>虞小梅</Girl3Icon>＞<Girl6Icon>郁竹</Girl6Icon>＞<Girl5Icon>夏侯蘭</Girl5Icon>＞<Girl8Icon>龍湘</Girl8Icon>。

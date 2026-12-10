@@ -42,6 +42,7 @@ tags:
 { text: '【四師兄と商売】' },
 { text: '【崆峒争奪戦】' },
 { text: '【唐門離脱】' },
+{ text: '【唐門裏切り】' },
 { text: '【戦死】' },
 { text: '【唐門解散】' },
 { text: '【唐門滅亡】' },
@@ -100,9 +101,9 @@ tags:
 <EndIcon no="4">唐門の裏切り者</EndIcon>
 </td>
 <td>
-<span style="color: Gray;">【唐門離脱】</span><br>
-「怠け者事件」系列イベントを完了する。<br>
-<MarkdownWrapper>[廃寺の密謀](/ja/event/simple/2-08-2-破廟密謀)</MarkdownWrapper>イベントで「唐門を攻撃する」を選び、勝利する。<br>
+<span style="color: #CD853F;">【唐門裏切り】</span>
+<span style="color: #FF1493;">【廃寺ルート】</span><br>
+師弟の情誼を裏切り、そのまま唐門を去る。
 </td>
 </tr>
 <tr>
@@ -114,7 +115,7 @@ tags:
 </td>
 <td>
 <span style="color: #FF1493;">【結縁？】</span><br>
-デモ版エンディング。唐門滅亡直前に普通の女弟子と共に下山し、唐門の後継者となる。
+序章で「救いようのない物語」を選び、唐門滅亡の直前に普通の女弟子と共に下山して唐門の火種を継ぐ。
 </td>
 </tr>
 <tr>
@@ -137,8 +138,7 @@ tags:
 </td>
 <td>
 <span style="color: #B0DCD5;">【葉雲裳】</span><br>
-南宮の寿宴で唐布衣との相声を拒み、衝動的にすべてから逃げ出す。<br>
-<MarkdownWrapper>[「雲裳と結ばれる」](/ja/event/simple/3-05-1-雲裳結緣)</MarkdownWrapper>の子イベント<MarkdownWrapper>[「山道の戦い」](/ja/event/simple/3-05-1-山道之戰)</MarkdownWrapper>で鉄冠道人に勝つ。
+誰からも遠く離れ、最後は独りで死ぬ。
 </td>
 </tr>
 <tr>
@@ -149,7 +149,7 @@ tags:
 <EndIcon no="8">煮られた狗</EndIcon>
 </td>
 <td>
-<span style="color: Gray;">【唐門離脱】</span><br>
+<span style="color: #CD853F;">【唐門裏切り】</span><br>
 広州の唐門が唐門を襲撃する際、唐門を裏切ることを選ぶ。
 </td>
 </tr>
@@ -165,7 +165,7 @@ tags:
 <span style="color: #FF2D51;">【虞小梅】</span>
 <span style="color: #70AA39;">【郁竹】</span>
 <span style="color: #FF1493;">【結縁？】</span><br>
-唐布衣の治療中に虞小梅に脅されて途中で治療をやめる。その後虞小梅に軟禁されて世外桃源で過ごし、郁竹に告白する勇気がなく隣人として過ごす残りの人生。
+虞小梅に世外桃源へ軟禁され、郁竹に告白する勇気がなく隣人として余生を過ごす。
 </td>
 </tr>
 <tr>
@@ -180,7 +180,7 @@ tags:
 <span style="color: #FF2D51;">【虞小梅】</span>
 <span style="color: #70AA39;">【郁竹】</span>
 <span style="color: #FF1493;">【結縁？】</span><br>
-唐布衣の治療中に虞小梅に脅されて途中で治療をやめる。その後虞小梅に軟禁されて世外桃源で過ごし、郁竹と夫婦となり共に一生を送る。
+虞小梅に世外桃源へ軟禁され、郁竹と夫婦となって共に一生を送る。
 </td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@ tags:
 <td>
 <span style="color: #B22222;">【小梅拉致】</span>
 <span style="color: #FF2D51;">【虞小梅】</span><br>
-唐布衣の治療中に虞小梅に脅されて途中で治療をやめる。その後虞小梅に軟禁されて世外桃源で過ごし、生涯唐門に帰ることばかり考えて過ごす。
+虞小梅に世外桃源へ軟禁され、生涯唐門へ帰ることばかり考えて過ごす。
 </td>
 </tr>
 <tr>
@@ -303,8 +303,9 @@ tags:
 <EndIcon no="20">無窮の門に入り、無極の野に遊ぶ</EndIcon>
 </td>
 <td>
-<span style="color: #bfdcb0;">【青城留学】</span><br>
-大侠になる夢を放棄し、青城に籠もり、千年修道し、塵世を忘れ去る。
+<span style="color: #bfdcb0;">【青城留学】</span>
+<span style="color: Gray;">【唐門離脱】</span><br>
+青城に籠もり、千朝修道し、塵世を忘れ去る。
 </td>
 </tr>
 <tr>
@@ -315,10 +316,9 @@ tags:
 <EndIcon no="21"><ruby>江湖<rt>こうこ</rt></ruby>引退</EndIcon>
 </td>
 <td>
-<span style="color: Gray;">【唐門離脱】</span><br>
+<span style="color: Gray;">【唐門離脱】</span>
 <span style="color: #FF1493;">【廃寺ルート】</span><br>
-留学しない、気に入らず唐門を離脱し、唐黙鈴(もしくは葉雲裳も)を唐門に送り届けた後も、依然として唐門を永遠に離れ、江湖から隠退。<br>
-<MarkdownWrapper>[廃寺の密謀](/ja/event/simple/2-08-2-破廟密謀)</MarkdownWrapper>イベントで「逃げる」を選び、戦闘に勝利し、道徳≧40。<br>
+剣を封じて江湖から引退し、二度と人と武を交えることなく天寿を全うする。
 </td>
 </tr>
 <tr>
@@ -369,7 +369,12 @@ tags:
 <EndIcon no="25"><ruby>江湖<rt>こうこ</rt></ruby>引退</EndIcon>
 </td>
 <td>
-<span style="color: #006F86;">【唐門解散】</span><br>
+<span style="color: #006F86;">【唐門解散】</span>
+<span style="color: #E34234;">【唐黙鈴】</span>
+<span style="color: #B0DCD5;">【葉雲裳】</span>
+<span style="color: #00BFFF;">【夏侯蘭】</span>
+<span style="color: White;">【龍湘】</span>
+<span style="color: #FF1493;">【結縁】</span><br>
 唐門を解散(<MarkdownWrapper>[唐門との別れ](/ja/event/simple/3-12-1-告別唐門)</MarkdownWrapper>参照)し、江湖から隠退。
 </td>
 </tr>
@@ -384,7 +389,7 @@ tags:
 <span style="color: #006F86;">【唐門解散】</span>
 <span style="color: #FF2D51;">【虞小梅】</span>
 <span style="color: #FF1493;">【結縁】</span><br>
-虞小梅と結縁する低道徳の唐門解散(<MarkdownWrapper>[唐門との別れ](/ja/event/simple/3-12-1-告別唐門)</MarkdownWrapper>参照)エンディング。
+虞小梅と結縁し、唐門解散(<MarkdownWrapper>[唐門との別れ](/ja/event/simple/3-12-1-告別唐門)</MarkdownWrapper>参照)のあと崆峒へ行かない低道徳エンディング。
 </td>
 </tr>
 <tr>
@@ -398,7 +403,7 @@ tags:
 <span style="color: #006F86;">【唐門解散】</span>
 <span style="color: #FF2D51;">【虞小梅】</span>
 <span style="color: #FF1493;">【結縁】</span><br>
-虞小梅と結縁する高道徳の唐門解散(<MarkdownWrapper>[唐門との別れ](/ja/event/simple/3-12-1-告別唐門)</MarkdownWrapper>参照)エンディング。
+虞小梅と結縁し、唐門解散(<MarkdownWrapper>[唐門との別れ](/ja/event/simple/3-12-1-告別唐門)</MarkdownWrapper>参照)のあと崆峒へ行かない高道徳エンディング。
 </td>
 </tr>
 <tr>
@@ -412,7 +417,7 @@ tags:
 <span style="color: #006F86;">【唐門解散】</span>
 <span style="color: #70AA39;">【郁竹】</span>
 <span style="color: #FF1493;">【結縁】</span><br>
-郁竹と結縁する低道徳の唐門解散(<MarkdownWrapper>[唐門との別れ](/ja/event/simple/3-12-1-告別唐門)</MarkdownWrapper>参照)エンディング。
+郁竹と結縁し、唐門解散(<MarkdownWrapper>[唐門との別れ](/ja/event/simple/3-12-1-告別唐門)</MarkdownWrapper>参照)のあと崆峒へ行かない低道徳エンディング。
 </td>
 </tr>
 <tr>
@@ -691,7 +696,7 @@ tags:
 </td>
 <td>
 <span style="color: Yellow;">【西武林盟】</span><br>
-東西武林盟交戦時に南宮深に敗北した後、南宮深に救われる。
+東西武林盟の戦いに敗れた後、南宮深（または上官隼）の計らいで中原を脱出する。
 </td>
 </tr>
 <tr>
@@ -765,7 +770,7 @@ tags:
 <td>
 <span style="color: #EEE8AA;">【四師兄と商売】</span>
 <span style="color: #70AA39;">【郁竹】</span><br>
-🚩郁竹を受け入れ、想い人が郁竹で、<MarkdownWrapper>[四師兄の出立](/ja/event/simple/3-03-2-四師兄離去)</MarkdownWrapper>で四師兄について行くことを選ぶ。
+崆峒へ帰ろうとする郁竹を追いかけ、彼女を連れて四師兄と共に唐門を離れ、行商を営む。
 </td>
 </tr>
 <tr>
@@ -804,7 +809,7 @@ tags:
 <td>
 <span style="color: #FF8C00;">【崆峒争奪戦】</span>
 <span style="color: #FF2D51;">【虞小梅】</span><br>
-<MarkdownWrapper>[崆峒争奪戦](/ja/event/simple/3-05-1-崆峒爭奪戰)</MarkdownWrapper>の<MarkdownWrapper>[2度目の虞小梅戦](/ja/event/simple/3-05-1-崆峒神威-梅線#再戰小梅)</MarkdownWrapper>で、口功による🚩「小梅を目覚めさせる」が4回未満のまま勝利する。
+<MarkdownWrapper>[崆峒争奪戦](/ja/event/simple/3-05-1-崆峒爭奪戰)</MarkdownWrapper>の<MarkdownWrapper>[2度目の虞小梅戦](/ja/event/simple/3-05-1-崆峒神威-梅線#再戰小梅)</MarkdownWrapper>で、彼女を目覚めさせる前に倒してしまい、小梅は崖から落ちて去り、あなたはそこから修仙の道に入る。
 </td>
 </tr>
 <tr>
@@ -856,7 +861,7 @@ tags:
 </td>
 <td>
 <span style="color: #70AA39;">【郁竹】</span><br>
-🚩郁竹を受け入れていて想い人が郁竹のとき、3年目2月に郁竹が別れ際に嫁ぎたいと言い、「もっと賢く、自分のために考えろ」を選ぶ。
+郁竹の提案を聞き入れて江湖から引退し、二人で唐門に別れを告げて農村に定住し、自分たちの手で新しい家を築く。
 </td>
 </tr>
 <tr>
@@ -870,7 +875,7 @@ tags:
 <span style="color: #006F86;">【唐門解散】</span>
 <span style="color: #70AA39;">【郁竹】</span>
 <span style="color: #FF1493;">【結縁】</span><br>
-郁竹と結縁する高道徳の唐門解散(<MarkdownWrapper>[唐門との別れ](/ja/event/simple/3-12-1-告別唐門)</MarkdownWrapper>参照)エンディング。
+郁竹と結縁し、唐門解散(<MarkdownWrapper>[唐門との別れ](/ja/event/simple/3-12-1-告別唐門)</MarkdownWrapper>参照)のあと崆峒へ行かない高道徳エンディング。
 </td>
 </tr>
 <tr>
@@ -921,4 +926,4 @@ tags:
 ## 備考
 
 -   データ出典：バハムート－[【攻略】v1.05 生死簿汗青書整理(ネタバレあり)](https://forum.gamer.com.tw/C.php?bsn=73317&snA=3647&tnum=3&subbsn=3)
--   滅門ルートエンディング結縁優先度(v1.0.3201.1)：<Girl0Icon>唐黙鈴</Girl0Icon>＞<Girl2Icon>葉雲裳</Girl2Icon>＞<Girl4Icon>上官螢</Girl4Icon>＞<Girl3Icon>虞小梅</Girl3Icon>＞<Girl6Icon>郁竹</Girl6Icon>＞<Girl7Icon>魏菊</Girl7Icon>＞<Girl5Icon>夏侯蘭</Girl5Icon>＞<Girl8Icon>龍湘</Girl8Icon>
+-   唐門滅亡（36～46）のエンディング条件と結縁優先度は[唐門囲攻戦](/ja/event/detailed_description/4-01-2-唐門圍攻戰#エンディング判定)を参照。

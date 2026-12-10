@@ -576,6 +576,7 @@ tags:
 
 -   [飛天腳](/ja/system/books/book_6002)
 -   [仙鶴迷踪拳](/ja/system/books/book_6003)
+-   [手写しの仙鶴迷踪拳](/ja/system/books/book_6015)
 -   [跣足神通](/ja/system/books/book_6011)
 -   [烈火禅](/ja/system/books/book_7003)
 -   [焚心火印](/ja/system/books/book_7009)
@@ -593,7 +594,7 @@ tags:
 
 <div style="display: flex; flex-wrap: wrap;">
     <div>
-        <img src="/images/collab/mintty_candy/photo_20.webp" alt="虎の穴〈展你娘親！〉設定画（薄荷糖果氏提供）" title="虎の穴〈展你娘親！〉設定画（薄荷糖果氏提供）" style="width:200px; margin:5px"/>
+        <img src="/images/collab/mintty_candy/photo_20.webp" alt="虎の穴〈展你娘親！〉設定画（写真提供：薄荷糖果氏）" title="虎の穴〈展你娘親！〉設定画（写真提供：薄荷糖果氏）" style="width:200px; margin:5px"/>
     </div>
 </div>
 

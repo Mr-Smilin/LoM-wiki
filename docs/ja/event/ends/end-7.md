@@ -27,28 +27,13 @@ tags:
 
 ### 経路一: 南宮の寿宴
 
-<b>条件：</b>
-- 南宮の仇人ルート、大師兄が台にあがって漫才をするよう招待された時、📖「江湖から引退する」を選択。<br>
-
-<b>ルート：</b><br>
-- 一年十月上旬、唐門会議で南宮家寿宴の贈り物を決定する際、🎲ダイスで大師兄の提案を出す。<br>
-- [唐布衣](/ja/people/characters/brother1)好感度<35、品性<40【乱暴、狂人】で、選択肢📖「江湖から引退する」が解放される。<br>
+1. 1年目10月上旬、唐門会議で寿宴の贈り物を決める際、**🎲天命：採用された意見は……**で**🧾【≧80】大師兄：「南宮世家の仇敵を片付けてやる。」**を出す。
+2. 1年目11月の[南宮寿宴](/ja/event/simple/1-12-1-南宮壽宴)で、大師兄に台の上で漫才をやろうと誘われたとき、[唐布衣](/ja/people/characters/brother1)好感度＜35、品性＜40（乱暴以下）であれば選択肢**📖「嫌だ、江湖から引退する」**が出現し、選ぶとエンディングに進む。
 
 ### 経路二: 雲裳結縁イベント
 
-<b>条件：</b><br>
-- <MarkdownWrapper>[「雲裳との決別」](/ja/event/simple/3-05-1-雲裳訣別)</MarkdownWrapper>の子イベント<MarkdownWrapper>[「山道の戦い」](/ja/event/simple/3-05-1-山道之戰)</MarkdownWrapper>で、「鉄冠道人と戦う」に勝利する。<br>
-
-<b>ルート：</b><br>
-- <MarkdownWrapper>[葉氏の行方をめぐる騒動](/ja/event/simple/1-08-1-葉氏行蹤風波)</MarkdownWrapper>で葉氏兄妹を受け入れる。<br>
-- 第二年二月上旬、<MarkdownWrapper>[留学について](/ja/event/simple/2-02-1-留學討論)</MarkdownWrapper>で崆峒派留学を選ばない。<br>
-- 第二年六月上旬、<MarkdownWrapper>[家出](/ja/event/simple/2-06-1-離家出走)</MarkdownWrapper>で廃寺に住む。<br>
-- 第二年八月中旬、<MarkdownWrapper>[唐門の迎撃](/ja/event/simple/2-08-2-唐門迎敵)</MarkdownWrapper>で青城留学がトリガーされる。<br>
-- 第二年十二月上旬、<MarkdownWrapper>[「葉雲舟の帰還」](/ja/event/simple/2-12-1-葉雲舟歸來)</MarkdownWrapper>で🚩寂滅三摩地の噂を聞くがトリガーされる。<br>
-- 第三年一月上旬、<MarkdownWrapper>[「葉家兄妹の出発」](/ja/event/simple/3-01-1-葉氏兄妹離去)</MarkdownWrapper>で葉雲裳を唐門に留める。<br>
-- 第三年五月上旬、<MarkdownWrapper>[「小師妹の比武招親 後半」](/ja/event/simple/3-05-1-師妹招親後半)</MarkdownWrapper>で🚩雲裳結縁の前提を満たし、<MarkdownWrapper>[「雲裳と結ばれる」](/ja/event/simple/3-05-1-雲裳結緣)</MarkdownWrapper>系列イベントに入る。<br>
-- <MarkdownWrapper>[「雲裳との決別」](/ja/event/simple/3-05-1-雲裳訣別)</MarkdownWrapper>で、👉「柔軟策」を三回選択する。<br>
-- <MarkdownWrapper>[「山道の戦い」](/ja/event/simple/3-05-1-山道之戰)</MarkdownWrapper>で「段智秀と戦う」に勝利した後、続けて「鉄冠道人と戦う」に勝利する。<br>
+1. [葉雲裳結縁攻略](/ja/event/pursuit/girl2)のとおりに[雲裳との決別](/ja/event/simple/3-05-1-雲裳訣別)まで進め、**📖「柔軟策」**を3回選ぶ（想い人が<Girl2Icon>葉雲裳</Girl2Icon>、心相≧0、かつ[九転残篇](/ja/system/books/book_8109)を修得済みである必要があり、満たさないと3回目が選べない）。
+2. [山道の戦い](/ja/event/simple/3-05-1-山道之戰)で🗡️段智秀に勝利し、続く🗡️鉄冠道人にも勝利するとエンディングに進む。
 
 <b>備考：</b><br>
 - 戦闘の特殊システムは<MarkdownWrapper>[「山道の戦い」](/ja/event/simple/3-05-1-山道之戰)</MarkdownWrapper>の項目を参照。<br>

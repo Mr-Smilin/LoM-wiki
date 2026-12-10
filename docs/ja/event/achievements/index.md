@@ -67,7 +67,7 @@ tags:
         <td>仙術は身につかなかったが、ほらを吹く腕ばかりが上がっていった。</td>
         <td>崆峒派への留学中に飛天殿で5回修仙する。</td>
         <td></td>
-        <td></td>
+        <td>名称は作家・忘語が連載した仙侠小説『凡人修仙伝』のパロディ。<br>アイコンは『ドラゴンボール』のかめはめ波へのオマージュ。</td>
     </tr>
     <tr>
         <td id="風雲史-No.03">03</td>
@@ -75,12 +75,12 @@ tags:
         <td>運命の寵児になりたくない者などいない。手を振るえば天地が覆り、家に帰れば<ruby>妻妾<rt>さいしょう</rt></ruby>が群れを成す。<br>だが、あなたは生きねばならない。醒めていなければ、ならない。</td>
         <td>臥雲崗イベントで山を下りることを選び、帰路で金烏上人と対戦。戦闘に敗北するか、勝利後に【🎲＜70 食らう】になって金烏に殴られて気絶する時に自動取得。</td>
         <td></td>
-        <td></td>
+        <td>名称はチャウ・シンチー主演映画『破壊之王』で主人公が弟子入りする雑貨店の店名へのオマージュ。</td>
     </tr>
     <tr>
         <td id="風雲史-No.04">04</td>
         <td><AchievementIcon :size="`medium`" :no="`04`"><br><ruby><rb>人間道</rb><rt>にんげんどう</rt></ruby></AchievementIcon></td>
-        <td>この<ruby>天下<rt>てんか</rt></ruby>で、世俗の偏見に敢えて戦いを挑むのは<ruby>唐門<rt>とうもん</rt></ruby>だけ。<br>だからこそ<ruby>温夫人<rt>おんふじん</rt></ruby>は、未来をあなたに託したのだ。</td>
+        <td>この<ruby>天下<rt>てんか</rt></ruby>で、世俗の偏見に敢えて戦いを挑むのは<ruby>唐門<rt>とうもん</rt></ruby>だけ。<br>だからこそ<MarkdownWrapper>[温夫人](/ja/people/characters/special402)</MarkdownWrapper>は、未来をあなたに託したのだ。</td>
         <td>
             錦香宮での滞在の終盤、<MarkdownWrapper>[温夫人の付託](/ja/event/simple/3-10-2-溫夫人託付#託付宮人)</MarkdownWrapper>の際、温夫人の問答2問目で👉「戯言だ」を選ばないこと。その上で錦香宮好感≥5を満たし、天命のダイスで温夫人に引き止めさせる:<br>
             • ダイス🎲の上限50、道徳・性情で補正、処世は減算<br>
@@ -99,7 +99,7 @@ tags:
             方法2. 心変わりの夢で「知らない人」を選ぶ。
         </td>
         <td></td>
-        <td>残念ながらバッドエンドでは常に~~誰からも愛されていない~~と書かれている</td>
+        <td>残念ながらバッドエンドでは常に~~誰からも愛されていない~~と書かれている<br>アイコンは『ジョジョの奇妙な冒険』の「このディオだ」へのオマージュ。</td>
     </tr>
     <tr>
         <td id="風雲史-No.06">06</td>
@@ -109,7 +109,7 @@ tags:
             (心変わりの夢で想い人を替えたときだけ回数に数える。)
         </td>
         <td></td>
-        <td>~~選択肢を誤クリックしないことを切に願う。~~</td>
+        <td>~~選択肢を誤クリックしないことを切に願う。~~<br>アイコンは元NBA選手・姚明の笑顔の写真へのオマージュ。</td>
     </tr>
     <tr>
         <td id="風雲史-No.07">07</td>
@@ -126,9 +126,9 @@ tags:
     <tr>
         <td id="風雲史-No.08">08</td>
         <td><AchievementIcon :size="`medium`" :no="`08`"><br>殴ってみろ (揍我)</AchievementIcon></td>
-        <td><ruby>武林盟<rt>ぶりんめい</rt></ruby>主と<ruby>千面人魔<rt>せんめんじんま</rt></ruby>があなたの体に残した傷こそ、あなたの誉れの証だ。</td>
+        <td><ruby>武林盟<rt>ぶりんめい</rt></ruby>主（<MarkdownWrapper>[龍淵](/ja/people/characters/special2)</MarkdownWrapper>）と<ruby>千面人魔<rt>せんめんじんま</rt></ruby>（<MarkdownWrapper>[楊玄奇](/ja/people/characters/other22)</MarkdownWrapper>）があなたの体に残した傷こそ、あなたの誉れの証だ。</td>
         <td>2年目に留学を選ばず宿屋に泊まり、<br>
-            千面人魔と龍淵のイベントで「この野郎ども、俺様がふたりまとめてぶちのめしてやる！」を選んだ後に取得。</td>
+            千面人魔（<MarkdownWrapper>[楊玄奇](/ja/people/characters/other22)</MarkdownWrapper>）と<MarkdownWrapper>[龍淵](/ja/people/characters/special2)</MarkdownWrapper>のイベントで「この野郎ども、俺様がふたりまとめてぶちのめしてやる！」を選んだ後に取得。</td>
         <td></td>
         <td>~~君のような要求は、この世で見たことがない。~~</td>
     </tr>
@@ -141,14 +141,14 @@ tags:
             3試合目で<MarkdownWrapper>[樊嘯天](/ja/people/characters/special4)</MarkdownWrapper>（物乞いの狂犬）以外の者に敗北しても取得可能。
         </td>
         <td></td>
-        <td>崆峒大試で頭角を現した男侠は、<br>玄功門で女弟子の誰かと縁談がまとまる見込みがあるが、<br>もちろん<MarkdownWrapper>[趙活](/ja/people/characters/player)</MarkdownWrapper>を望む者は誰もいなかった。</td>
+        <td>崆峒大試で頭角を現した男侠は、<br>玄功門で女弟子の誰かと縁談がまとまる見込みがあるが、<br>もちろん相手が<MarkdownWrapper>[趙活](/ja/people/characters/player)</MarkdownWrapper>では誰も望まない。</td>
     </tr>
     <tr>
         <td id="風雲史-No.10">10</td>
         <td><AchievementIcon :size="`medium`" :no="`10`"><br>ここが我が家 (這是我家)</AchievementIcon></td>
         <td>俺は、どこにも行かない。</td>
         <td>
-            西武林盟ルートに進まず、<br>
+            <MarkdownWrapper>[西武林盟](/ja/event/detailed_description/3-12-1-眾人的決策#_2-1、西武林盟成立の決断)</MarkdownWrapper>ルートに進まず、<br>
             かつ4年目の1月下旬の1戦目に敗北する（<MarkdownWrapper>[唐陞](/ja/people/characters/brother3)</MarkdownWrapper>の戦死を含む）
         </td>
         <td></td>
@@ -160,7 +160,7 @@ tags:
         <td>あれほど引っ張りだこだったのだから、死んでも悔いはないだろう？</td>
         <td><Girl8Icon>龍湘</Girl8Icon>と姉妹兄弟の関係で好感度4星、かつ<Girl3Icon>小梅</Girl3Icon>好感度2星以上で唐門加入後、弁舌≧40かつ体力＜60の時、唐布衣の帰路で「二人とも手を放さない」をダイスで出す。</td>
         <td></td>
-        <td>~~この名場面は公式によってのれんグッズ化されている。~~</td>
+        <td>この名場面は公式によって<MarkdownWrapper>[のれんグッズ](#風雲史関連グッズ)</MarkdownWrapper>化されている。</td>
     </tr>
     <tr>
         <td id="風雲史-No.12">12</td>
@@ -202,8 +202,8 @@ tags:
         <td><AchievementIcon :size="`medium`" :no="`15`"><br>最後の<ruby>暗器<rt>あんき</rt></ruby></AchievementIcon></td>
         <td>防ぐこと能わず、躱すこと能わず、まっすぐに心を撃つ。</td>
         <td>
-            西武林盟を組織せず、4年目の1月下旬の1戦目に勝利し（唐陞の戦死なし）、<br>
-            かつ武林盟主と決闘に成功する（勝敗問わず）場合に取得。
+            <MarkdownWrapper>[西武林盟](/ja/event/detailed_description/3-12-1-眾人的決策#_2-1、西武林盟成立の決断)</MarkdownWrapper>を組織せず、4年目の1月下旬の1戦目に勝利し（唐陞の戦死なし）、<br>
+            かつ武林盟主（<MarkdownWrapper>[瑞笙](/ja/people/characters/special999)</MarkdownWrapper>）と決闘に成功する（勝敗問わず）場合に取得。
         </td>
         <td>中旬+1</td>
         <td>中旬+1 = 毎月中旬の行動回数+1</td>
@@ -212,15 +212,15 @@ tags:
         <td id="風雲史-No.16">16</td>
         <td><AchievementIcon :size="`medium`" :no="`16`"><br><ruby>武林<rt>ぶりん</rt></ruby>の伝説 (武林傳奇)</AchievementIcon></td>
         <td>あなたは幼い日の夢を遂げた。<br>天に見放されたあなたでも、弛まず励めば大成できるのだと、証明してみせた。</td>
-        <td>西武林盟を組織し、武林盟主を打ち倒す。</td>
+        <td><MarkdownWrapper>[西武林盟](/ja/event/detailed_description/3-12-1-眾人的決策#_2-1、西武林盟成立の決断)</MarkdownWrapper>を組織し、武林盟主（<MarkdownWrapper>[瑞笙](/ja/people/characters/special999)</MarkdownWrapper>）を打ち倒す。</td>
         <td>「運命収束の力」を獲得</td>
         <td>「収束」はダイスの範囲を3種類から選択できる。</td>
     </tr>
     <tr>
         <td id="風雲史-No.17">17</td>
         <td><AchievementIcon :size="`medium`" :no="`17`"><br><ruby>飛侠<rt>ひきょう</rt></ruby>の帰還 (飛俠歸來)</AchievementIcon></td>
-        <td>彼には彼の機縁があった。<br>だが、あなたがいなければ、<ruby>飛侠<rt>ひきょう</rt></ruby>の帰還は果てなく遠のいていただろう。</td>
-        <td>唐布衣の死後に唐布衣を復活させる。<br>詳しくは<MarkdownWrapper>飛侠の帰還</MarkdownWrapper>ページを参照してください。</td>
+        <td>彼（<MarkdownWrapper>[唐布衣](/ja/people/characters/brother1)</MarkdownWrapper>）には彼の機縁があった。<br>だが、あなたがいなければ、<ruby>飛侠<rt>ひきょう</rt></ruby>の帰還は果てなく遠のいていただろう。</td>
+        <td>大師兄が重傷を負った際、治療する、極楽教主（<MarkdownWrapper>[申屠龍](/ja/people/characters/special405)</MarkdownWrapper>）に敬意を抱かせる、あるいは大師兄を復活させる。<br>詳しくは<MarkdownWrapper>[飛侠の帰還](/ja/event/detailed_description/4-02-2-飛俠歸來)</MarkdownWrapper>ページを参照。</td>
         <td>下旬+1</td>
         <td>下旬+1 = 毎月下旬の行動回数+1</td>
     </tr>
@@ -237,9 +237,9 @@ tags:
         <td id="風雲史-No.19">19</td>
         <td><AchievementIcon :size="`medium`" :no="`19`"><br>悪人は悪人が制す (惡人自有惡人磨)</AchievementIcon></td>
         <td>たかが<MarkdownWrapper>[晁和](/ja/people/characters/special208)</MarkdownWrapper>、恥知らずの能無しごときが、<br>どうして<Girl2Icon>彼女</Girl2Icon>より悪くなれようか？</td>
-        <td><MarkdownWrapper>[葉雲裳結縁攻略](/ja/event/pursuit/girl2)</MarkdownWrapper>で結縁し、<MarkdownWrapper>[葉雲舟を誘う](/ja/event/simple/3-08-2-邀請葉雲舟)</MarkdownWrapper>で武林大会に同行させる。会場を離れる際の<MarkdownWrapper>[各派の投票結果](/ja/event/simple/3-10-2-公審唐門#公審總結)</MarkdownWrapper>で唐門が武林の公敵となり、<MarkdownWrapper>[前に出て釈明する](/ja/event/simple/3-10-2-武林公敵#對策選擇)</MarkdownWrapper>ときに「葉雲裳を連れて行く」を選ぶと取得。</td>
+        <td><MarkdownWrapper>[葉雲裳結縁攻略](/ja/event/pursuit/girl2)</MarkdownWrapper>で結縁し、<MarkdownWrapper>[葉雲舟を誘う](/ja/event/simple/3-08-2-邀請葉雲舟)</MarkdownWrapper>で武林大会に同行させる。会場を離れる際の<MarkdownWrapper>[各派の投票結果](/ja/event/simple/3-10-2-公審唐門#公審總結)</MarkdownWrapper>で唐門を支持しない票が過半数となり、<MarkdownWrapper>[前に出て釈明する](/ja/event/simple/3-10-2-武林公敵#對策選擇)</MarkdownWrapper>ときに「葉雲裳を連れて行く」を選ぶと取得。</td>
         <td></td>
-        <td>v1.0.5000.0以降に追加</td>
+        <td>v1.0.5000.0以降に追加<br><br>「悪人は悪人が制す」は3人の悪人を指す：<br>デマを流した<MarkdownWrapper>[晁和](/ja/people/characters/special208)</MarkdownWrapper>、<br>反撃の策を練った<MarkdownWrapper>[葉雲裳](/ja/people/characters/girl2)</MarkdownWrapper>、<br>手を下した<MarkdownWrapper>[釈明](/ja/people/characters/special826)</MarkdownWrapper>。</td>
     </tr>
     <tr>
         <td id="風雲史-No.20">20</td>
@@ -247,7 +247,7 @@ tags:
         <td>かつては寒さを凌いでひとり咲き、<br>それでもあなたのために手折られることを望んだ。</td>
         <td>武林伝説クリア時に<Girl3Icon>虞小梅</Girl3Icon>と結縁している。手順は<MarkdownWrapper>[〈虞小梅結縁攻略〉](/ja/event/pursuit/girl3)</MarkdownWrapper>を参照。</td>
         <td></td>
-        <td>v1.0.6000.0以降に追加</td>
+        <td>v1.0.6000.0以降に追加<br><br>「折梅手」の名称は、<br>金庸の武侠小説『天龍八部』の絶学<br>「天山折梅手」<br>（別名：六路折梅手）へのオマージュ。</td>
     </tr>
     <tr>
         <td id="風雲史-No.21">21</td>
@@ -255,11 +255,11 @@ tags:
         <td>唐門の外姓弟子、崆峒の掌派人、竹城の主、<br>そして<Girl6Icon>彼女</Girl6Icon>の帰る場所。</td>
         <td>武林伝説クリア時に<Girl6Icon>郁竹</Girl6Icon>と結縁している。手順は<MarkdownWrapper>[〈郁竹結縁攻略〉](/ja/event/pursuit/girl6)</MarkdownWrapper>を参照。</td>
         <td></td>
-        <td>v1.0.6000.0以降に追加</td>
+        <td>v1.0.6000.0以降に追加<br><br>「竹城の主」は<MarkdownWrapper><EndIcon no="9">竹の城</EndIcon></MarkdownWrapper>を指す。</td>
     </tr>
 </BTable>
 
-## 備考
-- 「悪人は悪人が制す (惡人自有惡人磨)」は、3人の悪人を指す：デマを流した[晁和](/ja/people/characters/special208)、反撃の策を練った[葉雲裳](/ja/people/characters/girl2)、手を下した[釈明](/ja/people/characters/special826)。
-- 「折梅手」という名称は、金庸の武侠小説『天龍八部』の絶学「天山折梅手」(別名：六路折梅手) へのオマージュ。
-- 「竹城の主」は<EndIcon no="9">竹の城</EndIcon>を指す。
+## 風雲史関連グッズ
+<div>
+    <img src="/images/collab/20251226_comicbase/photo_42.webp" alt="台湾漫画基地「某人の伝説展」分身のれん（写真提供：dbfox氏）" title="台湾漫画基地「某人の伝説展」分身のれん（写真提供：dbfox氏）" style="width:200px; margin:5px"/>
+</div>

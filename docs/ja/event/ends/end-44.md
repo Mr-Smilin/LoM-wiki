@@ -24,36 +24,21 @@ tags:
 
 ## 条件とルート
 
-<strong>条件：</strong>想い人が<Girl8Icon>龍湘</Girl8Icon>、<Girl8Icon>龍湘</Girl8Icon>と結縁、「徹底抗戦」シナリオルートに進入。<br>
+<strong>条件：</strong><Girl8Icon>龍湘</Girl8Icon>と結縁、「徹底抗戦」シナリオルートに進入。<br>
 **ルート：**<br>
 
 ### 一、龍湘と結縁
 <MarkdownWrapper>[〈龍湘結縁攻略〉](/ja/event/pursuit/girl8)</MarkdownWrapper>を参照。
 
-### 二、唐門包囲戦
-1. 唐門包囲戦：開始時期は[衆人の決断](/ja/event/detailed_description/3-12-1-眾人的決策)の結果で異なる
-   + [衆人の決断](/ja/event/detailed_description/3-12-1-眾人的決策)が1️⃣西武林盟成立の決断：四年二月中旬残り２行動時に開始。
-   + [衆人の決断](/ja/event/detailed_description/3-12-1-眾人的決策)が2️⃣西武林盟不成立の決断：四年一月中旬残り2行動時に開始。
-2. **🎲天命：弟子出奔の結果は......**(上限50、➕加値：団結/2)：
-   + **🧾【＝99】一人も去らない**：門人-0。
-   + **🧾【＞60】少数の者が去った**：門人-5。
-   + **🧾【＞30】大部分の者が去った**：門人-20。
-   + **🧾【≦30】ほとんど全員が去った**：門人ゼロ、その後二戦の⚔️混戦が🗡️決闘に変わる。
-3. **🎲天命：第一戦......**(上限99)：
-   + **🧾【＞60】百人はいます**：
-     + 前の結果が**🧾【≦30】ほとんど全員が去った**：🗡️武林盟群侠との決闘、勝利必須。
-     + その他：⚔️混戦、勝利必須。
-   + **🧾【＞30】三人の達人**：相手が誰でも、🗡️決闘勝利必須。
-   + **🧾【≦30】一人の絶頂達人**：🗡️[万里鵬程](/ja/people/characters/special6)との決闘、勝利必須。
-4. 山を下りて戦う：
-   + 前の結果が**🧾【≦30】ほとんど全員が去った**：🗡️武林盟群侠との決闘、勝利必須
-   + その他：
-     + **📖選択「全力で突破する」**：⚔️混戦、勝負は無関係。
-     + **📖選択「片っ端から殺す」**：⚔️混戦、勝利必須→⚔️混戦、勝負は無関係。
-5. 🗡️武林盟主-[瑞笙](/ja/people/characters/special999)との決闘、勝利後、より優先度の高いキャラクターと結縁していない場合、ENDに進入。
-   + ※唐門滅亡結局の結縁優先度(v1.0.3201.1)：<Girl0Icon>唐黙鈴</Girl0Icon>＞<Girl2Icon>葉雲裳</Girl2Icon>＞<Girl4Icon>上官螢</Girl4Icon>＞<Girl3Icon>虞小梅</Girl3Icon>＞<Girl6Icon>郁竹</Girl6Icon>＞<Girl7Icon>魏菊</Girl7Icon>＞<Girl5Icon>夏侯蘭</Girl5Icon>＞<Girl8Icon>龍湘</Girl8Icon>
+### 二、唐門囲攻戦
+3年目12月上旬の[衆人の決断](/ja/event/detailed_description/3-12-1-眾人的決策)で徹底抗戦ルートに進み、[唐門囲攻戦](/ja/event/detailed_description/4-01-2-唐門圍攻戰)で下山して包囲を突破し、🗡️武林盟主[瑞笙](/ja/people/characters/special999)に勝つとエンディングに進む。
 
 ## 分岐と変化
 
 ### 金烏上人生存
 金烏上人が生きていると、エンディング前の地の文が、崆峒派の金烏上人が西夏を関内へ手引きしたという内容に変わる。伝奇の本文と汗青書の文章は変わらない。
+
+## 備考
+- 唐門滅亡の他のエンディングは[唐門囲攻戦](/ja/event/detailed_description/4-01-2-唐門圍攻戰#エンディング判定)を参照。
+- 複数人と同時に結縁している場合の優先度：<Girl0Icon>小師妹</Girl0Icon>＞<Girl2Icon>葉雲裳</Girl2Icon>＞<Girl3Icon>虞小梅</Girl3Icon>＞<Girl6Icon>郁竹</Girl6Icon>＞<Girl5Icon>夏侯蘭</Girl5Icon>＞<Girl8Icon>龍湘</Girl8Icon>。
+- 決戦前夜に<Girl0Icon>小師妹</Girl0Icon>・<Girl2Icon>葉雲裳</Girl2Icon>・<Girl5Icon>夏侯蘭</Girl5Icon>のいずれかとも同時に結縁していると、[修羅場](/ja/event/simple/4-01-2-修羅場)で<Girl8Icon>龍湘</Girl8Icon>との結縁が解消されるため、このエンディングには進めない。

@@ -27,10 +27,14 @@ tags:
 <b>条件：</b>西武林盟が成功裏に成立<br>
 <b>フロー：</b><br>
 1. 第三年十二月上旬の最終行動前。[衆人の決断](/ja/event/detailed_description/3-12-1-眾人的決策)で西武林盟シナリオラインへ進入。
-2. 第四年三月上旬、眉山決戦で、🗡️武林盟主-[瑞笙](/ja/people/characters/special999)との決闘で敗北後、エンディングへ。
+2. 第四年二月中旬、[東西武林盟会戦](/ja/event/detailed_description/4-02-2-東西武林盟會戰)を乗り切る。
+3. 第四年三月上旬、眉山決戦で、🗡️武林盟主-[瑞笙](/ja/people/characters/special999)との決闘で敗北後、エンディングへ。
 
 ## 分岐と変化
 
 ### 結縁キャラクター
 エンディング前のシナリオは結縁キャラクターで差異がある。(伝奇テキストには影響なし)<br>
-※君が願う江湖の旅の結縁優先度(v1.0.3200.2)：<Girl0Icon>唐黙鈴</Girl0Icon>＞<Girl5Icon>夏侯蘭</Girl5Icon>＞<Girl8Icon>龍湘</Girl8Icon>
+※君が願いし、江湖の道の結縁優先度：<Girl0Icon>唐黙鈴</Girl0Icon>＞<Girl5Icon>夏侯蘭</Girl5Icon>＞<Girl8Icon>龍湘</Girl8Icon>＞<Girl2Icon>葉雲裳</Girl2Icon>＞<Girl3Icon>虞小梅</Girl3Icon>＞<Girl6Icon>郁竹</Girl6Icon>
+
+### 崆峒掌派人
+崆峒派の掌派人になっている場合、伝奇テキストに「崆峒も武林盟に併呑されず、主人公の金身像を造って祀った」という記述が追加される。
