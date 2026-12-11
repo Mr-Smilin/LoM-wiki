@@ -409,7 +409,7 @@ aside: false
 -   溫柔慈愛：
     -   因滅門遭遇相當同情孤兒，兩位弟子[[趙活]]&[[樊嘯天]]程度上都是孤兒。
     -   [[開發項目路線圖#密密縫|密密縫]]暗示夏侯蘭內心深處本質依舊還是慈母。
-    - 似乎也暗示<MarkdownWrapper>||夏侯蘭即使復仇成功也沒打算活着離開雪山，想用[密密縫](開發項目路線圖#密密縫)陪伴[[趙活]]。||</MarkdownWrapper>
+    - 似乎也暗示<MarkdownWrapper>||夏侯蘭即使復仇成功也沒打算活着離開雪山，想用[[開發項目路線圖#密密縫|密密縫]]陪伴[[趙活]]。||</MarkdownWrapper>
 
 :::
 ### 結緣後
@@ -542,7 +542,7 @@ aside: false
 -   目前唯二公開在武林盟開戰前就懷孕的可結緣女角。
     -   另一位是<EndIcon no="62">新家</EndIcon>結局的<Girl6Icon>竹太太</Girl6Icon>。
     -   若考慮不引退江湖條件，在武林盟開戰前就懷孕的可結緣女角，夏侯蘭是目前唯一一位。
-        -   江湖很危險，懷孕期間繼續混江湖超危險。
+        -   江湖很危險，懷孕期間繼續混江湖超危險，即便如此夏侯蘭依舊打退大量武林高手。。
 -   ~~若不考慮精神年齡超高的[[瑞杏|杏花仙]]~~，似乎目前可結緣女角中年齡最大的。
     -   若被[[趙活|郎君]]稱作蘭姐，會愉悅到臉部潮紅。
 -   <Girl5Icon>蘭</Girl5Icon>線建議修練[[龍吟功]]，西武林線會有<MarkdownWrapper>||音波功炫耀廣播||</MarkdownWrapper>。
@@ -568,13 +568,13 @@ aside: false
 -   夏侯梅回嘴說，我們這種小門派的大師姊，再淘氣一點也還說得過去。親爹則說她將來定如娘親一般，是天下第一的絕世美人。
 ### 影片素材
 -   與影片相同的場景劇本，在2026年10月的大型更新中收進了遊戲資料，但遊戲中沒有觸發的途徑。
--   表情分頁的〈瞇眼〉和〈幼年〉三張立繪只出現在此段影片中，本體遊戲劇情並無實裝。
+    -   表情分頁的〈瞇眼〉和〈幼年〉三張立繪只出現在此段影片中，本體遊戲劇情並無實裝。
 ## 玩家社群人氣
 -   <Girl5Icon>夏侯蘭</Girl5Icon>在2025製作組發起的「為心上人送上色紙」投票活動中獲得壓倒性的第1名，總得票:571票。[^9]
     -   和第2名<Girl2Icon>葉雲裳</Girl2Icon>:374票，差距197票。
     -   當時可結緣女角，結緣劇情完成的只有：
         -   <Girl0Icon>唐默鈴</Girl0Icon>、<Girl2Icon>葉雲裳</Girl2Icon>、<Girl5Icon>夏侯蘭</Girl5Icon>、<Girl8Icon>龍湘</Girl8Icon>。
-    -   其中玩家社群普遍認為結緣時間最晚、陪伴時間最短的傻大姐<Girl8Icon>龍湘</Girl8Icon>不意外只有第4名。
+    -   其中玩家社群普遍認為結緣時間最晚、陪伴時間最短的傻大姐<Girl8Icon>龍湘</Girl8Icon>只有第4名。
         -   導致<Girl5Icon>夏侯蘭</Girl5Icon>承接大量御姐選票。
     -   玩家社群分析氣質美女、年長姐姐、武學師傅、慈母本性、江湖第一美人、瘋狂洗澡而在結局前懷孕等要素堆疊，促成<Girl5Icon>夏侯蘭</Girl5Icon>的高人氣。
         -   ~~是能同時成為師傅、姐姐、母親、妻子的女人。~~
@@ -585,15 +585,11 @@ aside: false
 ## 備註
 -   鳥熊 FB 的介紹：[連結](https://www.facebook.com/obbstudio/photos/pb.100076301525150.-2207520000/173139081750945/?type=3)
 
-[^1]: PTT C 洽－[
-活俠
-龍湘與奇怪的小知識 P3](https://www.ptt.cc/bbs/C_Chat/M.1729093866.A.C8A.html)
+[^1]: PTT C 洽－[活俠-龍湘與奇怪的小知識 P3](https://www.ptt.cc/bbs/C_Chat/M.1729093866.A.C8A.html)
 [^2]: 巴哈姆特 - [RE:【情報】鳥熊問答集](https://forum.gamer.com.tw/Co.php?bsn=73317&sn=12029)
 [^3]: 原始鳥熊 FB 留言：[連結](https://www.facebook.com/photo/?fbid=173139081750945&set=a.117318193999701&comment_id=1060353941273585&reply_comment_id=358661379586054)
 [^4]: 巴哈姆特－[RE:【情報】鳥熊問答集（已更新 11/2 第二波+私人問）](https://forum.gamer.com.tw/Co.php?bsn=73317&sn=12184&subbsn=1&bPage=0)
-[^5]: PTT C 洽－[
-活俠
-瑞笙設定+龍湘設定+夏侯蘭生日](https://www.ptt.cc/bbs/C_Chat/M.1752927048.A.9E1.html)
+[^5]: PTT C 洽－[活俠-瑞笙設定+龍湘設定+夏侯蘭生日](https://www.ptt.cc/bbs/C_Chat/M.1752927048.A.9E1.html)
 [^6]: 原始鳥熊FB - [2025/11/10生日賀文](https://www.facebook.com/obbstudio/posts/pfbid02t8cCaMxrwWdbiHAfPC6xYiG8nTreNr8CLXBut1eYJh6uQ9HCpUrhXBH1QToEJmgJl)。
 [^7]: 原始鳥熊FB - [上官螢角色介紹](https://www.facebook.com/share/p/1TrLU6wzd8/)。
 [^8]: 巴哈姆特 - [【情報】鳥熊問答集](https://forum.gamer.com.tw/C.php?bsn=73317&snA=2998&tnum=19)
