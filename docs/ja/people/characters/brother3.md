@@ -209,6 +209,8 @@ aside: false
 
 -   噂を真に受けて、[唐中翎](/ja/people/characters/master.md)を凶悪で王法を顧みない無法者だと思い込み、本人に暴言を吐いたことがある。
 -   武器は一見すると外に出ている脱手鏢だが、本当の決め手は袖に隠した扇子だ。
+    -   **唐門袖裡箭**（副武装）：指輪を引いて革の留め具を外して発射する。より重い機関バージョンも存在する。[^5]
+    -   **唐門袖底扇**（主力暗器）：鋼鉄製の扇で右袖に隠している。重さは袖裡箭4本分と同じである。[^5]
 -   星座は五月の牡牛座。[^3]
 -   [趙活](/ja/people/characters/player)は、自分が山を追い出されたら新しい魔教を作って「唐陞教」と名付けると言っている。
 -   DEMO版の江湖の噂では、三師兄は六十を過ぎた老婆ばかりをさらって部屋に閉じ込め、旧魔教に伝わる邪悪な魔功を一緒に修練し、老いらくの恋に落とさせるという。
@@ -218,3 +220,12 @@ aside: false
 [^2]: バハムート - [RE:【情報】鳥熊問答集（既に11/2第二波+プライベートで更新済み）](https://forum.gamer.com.tw/Co.php?bsn=73317&sn=12184&subbsn=1&bPage=0)
 [^3]: Facebook - [オリジナル鳥熊2023/3/24](https://www.facebook.com/photo.php?fbid=227827013104015&set=p.227827013104015&type=3)
 [^4]: Facebook - [オリジナル鳥熊2022/6/10](https://www.facebook.com/obbstudio/posts/pfbid02MXCJHSKuyf2njkZ3BT2Qtmx1HD6sjDJdWLx8sbmbKQ5BbiHLwQEjoDcGFo9CRqBQl)
+[^5]: Plurk－[鳥熊提供キャラクター設定図（俺正読公開）](https://www.plurk.com/p/3jhuxf1d64)
+
+## ギャラリー
+
+<div style="display: flex; flex-wrap: wrap;">
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/brother3.webp" alt="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" title="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" style="width:200px; margin:5px"/>
+    </div>
+</div>

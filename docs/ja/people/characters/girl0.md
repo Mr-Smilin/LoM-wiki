@@ -444,4 +444,7 @@ aside: false
     <div>
         <img src="/images/collab/20251226_comicbase/photo_28.webp" alt="台湾漫画基地〈ある人の伝説展〉衣装展示（写真提供：dbfox氏）" title="台湾漫画基地〈ある人の伝説展〉衣装展示（写真提供：dbfox氏）" style="width:200px; margin:5px"/>
     </div>
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/girl0.webp" alt="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" title="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" style="width:200px; margin:5px"/>
+    </div>
 </div>

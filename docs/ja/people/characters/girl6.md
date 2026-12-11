@@ -625,6 +625,7 @@ aside: false
 ## 用品と作品
 
 -   崆峒には泥棒が多いため、小竹は自分の持ち物すべてに署名を刻んでいる。数年前に大鉄舗が盗賊に洗いざらい盗まれて以来、売れ残りの商品にも字を刻み、売れたものだけ字を磨り消すようになった。
+    -   「竹シリーズ」の持ち物への署名の具体例として、槌の頭に「小竹の槌」、柄に「小竹の槌柄」、梯子に「小竹の梯子」と記されている。[^15]
 ### 用品
 -   槌にはこだわりがあり、柄は必ず特注で、彼女の握力に耐えられるものでなければならない。[^4]
     -   槌の胴には「小竹の槌」と刻まれている。
@@ -632,6 +633,7 @@ aside: false
         -   <MarkdownWrapper>||しかし小竹の杞憂だったようで、この槌は大多数の人には持ち上げることすらできず、盗むなど論外である。||</MarkdownWrapper>
 -   おしゃれをした時に着けている黒い手袋は烏蚕糸で織られたもので、刀や槍すら通さない。手袋をしているのは傷跡を見られたくないからである。[^7]
     -   <MarkdownWrapper>||外堡の修繕のイベントで互いに想いをほのめかし合っていた場合、崆峒へ戻る際に、大切にしていた烏蚕糸の手袋をほどいて鎧の[烏蚕の宝衣](/ja/system/forge-roadmap#烏蚕宝衣)に縫い直し、形見として[趙活](/ja/people/characters/player)に贈る。||</MarkdownWrapper>
+-   晴れ着（決勝装備）の腰帯の用途は歩揺に似ており、歩き姿勢を矯正するためのものである。[^15]
 ### おもちゃ
 -   十代前半のころに[弾珠台](/ja/system/pinball)を作り、夜市で屋台を出した。
     -   だが悪意のある子供や親から苦情が入って屋台を出せなくなり、[弾珠台](/ja/system/pinball)は最終的に[唐惟元](/ja/people/characters/brother4)（四師兄）が買い取った。
@@ -872,6 +874,9 @@ aside: false
     <div>
         <img src="/images/collab/mintty_candy/photo_06.webp" alt="台湾漫画基地〈ある人の伝説展〉設定画（写真提供：薄荷糖果氏）" title="台湾漫画基地〈ある人の伝説展〉設定画（写真提供：薄荷糖果氏）" style="width:200px; margin:5px"/>
     </div>
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/girl6.webp" alt="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" title="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" style="width:200px; margin:5px"/>
+    </div>
 </div>
 
 [^1]: バハムート－[【情報】龍湘のお尻の大きさに関する回答＋鳥熊とのプライベートチャットの内容](https://forum.gamer.com.tw/C.php?bsn=73317&snA=2973&tnum=8)
@@ -888,3 +893,4 @@ aside: false
 [^12]: Facebook－[活俠バハムート30周年コラボ祝賀イラスト](https://www.facebook.com/share/p/1LBZYK9Tew/)
 [^13]: Facebook－[原始鳥熊× 和飲九九、『活俠傳』コラボ企画「青梅竹馬」準備中！](https://www.facebook.com/share/p/19YhP5h3Kg/)
 [^14]: Facebook－[原始鳥熊2026年午年祝賀イラスト](https://www.facebook.com/share/p/1CtTBNyrzs/)
+[^15]: Plurk－[俺正読（鳥熊提供・公式キャラクター設定図）](https://www.plurk.com/p/3jhuxf1d64)

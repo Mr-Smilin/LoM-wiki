@@ -321,6 +321,7 @@ tags:
 [^5]: バハムート－[RE:【情報】鳥熊問答集（已更新 11/2 第二波+私人問）](https://forum.gamer.com.tw/Co.php?bsn=73317&sn=12184&subbsn=1&bPage=0)
 [^6]: [問答集2024-10-25](/ja/other/qna/202410)
 [^7]: [専訪鳥熊鼠虫 129題訪談](/ja/other/qna/interview-129)の第5篇
+[^8]: Plurk－[鳥熊提供キャラクター設定図（俺正読公開）](https://www.plurk.com/p/3jhuxf1d64)
 
 ## ギャラリー
 
@@ -328,7 +329,12 @@ tags:
     <div>
         <img src="/images/collab/mintty_candy/photo_07.webp" alt="台湾漫画基地〈ある人の伝説展〉設定画（写真提供：薄荷糖果氏）" title="台湾漫画基地〈ある人の伝説展〉設定画（写真提供：薄荷糖果氏）" style="width:200px; margin:5px"/>
     </div>
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/brothers_height.webp" alt="唐門四師兄 身長比較設定図（鳥熊提供・俺正読氏公開）" title="唐門四師兄 身長比較設定図（鳥熊提供・俺正読氏公開）" style="width:200px; margin:5px"/>
+    </div>
 </div>
+
+右は唐門四師兄の身長比較設定図（鳥熊提供・俺正読氏公開）。[^8]
 
 唐門大院模型（模型製作：KH model studio）
 

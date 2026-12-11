@@ -492,6 +492,7 @@ aside: false
     -   現金はほとんど持っておらず、どうしても勘定を払ったり人を買収したりするときは、宝飾品を手放して支払いに充てる。
     -   西武林の勝利エンディングでは、宝飾品を売り払って趙活と旅に出て、藪医者になった実の兄を探す。
 -   魔王戦衣（身につけている貂の毛皮）は高級品で、フード付き。大理王宮から得た戦利品である。
+-   髪型の結い方：髪を2段に分けて三つ編み（長辮）にし、1段目を持ち上げて環髻を作り、2段目の毛先を折り返して2つ目の環髻を作る工程を繰り返し、左右計4箇所を髪帯や髪飾りで固定している。[^10]
 
 ## 性格
 -   表向きは生死を達観しているが、実際には文字どおりの意味で治療を諦めていて、残りの時間を楽しむことと親しい人と過ごすことに使いたいと思っている。
@@ -687,6 +688,7 @@ aside: false
 [^7]: Facebook - [オリジナル鳥熊2024/6/1](https://www.facebook.com/obbstudio/posts/pfbid02DWHjzPLdRguLBns6wSeWRQUC1DcNr4nRNhgGfytbghiHANhircvTyAGndWyktv5Dl)
 [^8]: PTT - [\[活俠\] 雲裳：我不念ㄔㄤˊ我念ㄕㄤ啦](https://www.ptt.cc/bbs/C_Chat/M.1757573965.A.CC3.html)
 [^9]: バハムート - [【文字専訪】専訪鳥熊鼠虫~129題超長訪談 Q8-1](https://forum.gamer.com.tw/Co.php?bsn=73317&sn=15502)（サイト内まとめ：[専訪鳥熊鼠虫 129題訪談](/ja/other/qna/interview-129#q8-1-雲裳と晁和の公式読音)）
+[^10]: Plurk－[俺正読（鳥熊提供・公式キャラクター設定図）](https://www.plurk.com/p/3jhuxf1d64)
 
 ## ギャラリー
 
@@ -705,5 +707,8 @@ aside: false
     </div>
     <div>
         <img src="/images/collab/20251226_comicbase/photo_32.webp" alt="台湾漫画基地〈ある人の伝説展〉衣装展示（写真提供：dbfox氏）" title="台湾漫画基地〈ある人の伝説展〉衣装展示（写真提供：dbfox氏）" style="width:200px; margin:5px"/>
+    </div>
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/girl2.webp" alt="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" title="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" style="width:200px; margin:5px"/>
     </div>
 </div>

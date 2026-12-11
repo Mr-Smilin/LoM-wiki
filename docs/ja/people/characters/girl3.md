@@ -767,6 +767,9 @@ aside: false
     <div>
         <img src="/images/collab/mintty_candy/photo_05.webp" alt="台湾漫画基地〈ある人の伝説展〉設定画（写真提供：薄荷糖果氏）" title="台湾漫画基地〈ある人の伝説展〉設定画（写真提供：薄荷糖果氏）" style="width:200px; margin:5px"/>
     </div>
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/girl3.webp" alt="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" title="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" style="width:200px; margin:5px"/>
+    </div>
 </div>
 
 [^1]: Facebook - [オリジナル鳥熊2023/4/1](https://www.facebook.com/obbstudio/posts/pfbid0VNvvCPjbVhaF58qbcrBF42j6oFCzFvQnxb4vbqRqBHYDRnWzwoGc6KSk6L81qTsEl)

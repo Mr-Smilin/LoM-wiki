@@ -342,3 +342,13 @@ aside: false
 [^1]: バハムート－[RE:【情報】鳥熊 Q&A 集（更新済み 11/2 第二波+私人質問）](https://forum.gamer.com.tw/Co.php?bsn=73317&sn=12184&subbsn=1&bPage=0)
 [^2]: Facebook－[元鳥熊 2025/9/10](https://www.facebook.com/share/169pXAfAAF/)
 [^3]: Facebook－[元鳥熊 2025/9/9](https://www.facebook.com/obbstudio/posts/pfbid02oUAhdiHmQi3aSd8B72ocQTqQkCNWLe6MmN6LFvW41ZCCD6ydmfsNayGoHuwix1q8l)
+
+## ギャラリー
+
+<div style="display: flex; flex-wrap: wrap;">
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/girl7.webp" alt="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" title="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" style="width:200px; margin:5px"/>
+    </div>
+</div>
+
+出典：Plurk－[俺正読（鳥熊提供・公式キャラクター設定図）](https://www.plurk.com/p/3jhuxf1d64)

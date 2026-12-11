@@ -339,7 +339,7 @@ aside: false
 
 -   幼い頃から掌門の[唐中翎](/ja/people/characters/master)に散々折檻されてきたため、今でも家法杖を恐れている。
 -   反抗期には何かにつけて掌門の[唐中翎](/ja/people/characters/master)に楯突き、装備検分で唐門短剣の代わりにバナナを差し出して掌門を激怒させたことがある。
--   腰の玉佩はもともと掌門の[唐中翎](/ja/people/characters/master)と師娘の[唐鹿](/ja/people/characters/other10)が対で持っていたもので、掌門の分が大師兄に譲られた。[^10]
+-   腰の玉佩はもともと掌門の[唐中翎](/ja/people/characters/master)と師娘の[唐鹿](/ja/people/characters/other10)が対で持っていたもので、掌門の分が大師兄に譲られた。[^10]公式設定図でも掌門から得た玉佩であり、一種の身分証明であると記されている。[^11]
 -   掌門の[唐中翎](/ja/people/characters/master)は、大師兄の民のために害をなす者を討つ侠気と反骨精神を高く買っているが、さすがにひねくれすぎだとも思っている。
     -   掌門は何度も大師兄に掌門の座を継ぐよう指名したが、大師兄は継ぎたがらない。
 
@@ -448,6 +448,8 @@ aside: false
 -   鳥熊FBの紹介：[リンク](https://www.facebook.com/photo/?fbid=119387863792734&set=pcb.119387933792727)
 -   時には台所で、時には木の上で、時には青楼で寝る。鍛冶場の裏の崖に生えている木がお気に入り。
 -   通常の立ち絵では見えないが、大師兄と手合わせする際、攻撃時の立ち絵から腰の玉佩が二師兄の[唐錚](/ja/people/characters/brother2)とお揃いであることが分かる。[^10]
+-   大師兄の護腕は唐門初期の高等弟子だけが持っていた高級護腕で、柔軟で斬撃に耐え、暗器を収めるポケットが多数ある。付属の羽根は「飛燕流星翎」を放つために必須の薄刃の奇金である。[^11]
+-   髪は適当に細い麻縄で束ねている。[^11]
 
 [^2]: PTTCチャット-[\[活俠\] 龍湘+総合小知識数則](https://www.ptt.cc/bbs/C_Chat/M.1728840738.A.3D7.html)
 [^3]: バハムート-[RE:【情報】鳥熊QA集（既に更新11/2第二波+私人問）](https://forum.gamer.com.tw/Co.php?bsn=73317&sn=12184&subbsn=1&bPage=0)
@@ -458,11 +460,15 @@ aside: false
 [^8]: Facebook-[原始鳥熊2023/3/24](https://www.facebook.com/20531316728/posts/10154009990506729/)
 [^9]: Facebook-[原始鳥熊2025/12/3](https://www.facebook.com/share/p/19paLJtD5F/)
 [^10]: Plurk-[師兄たちの玉佩について](https://www.plurk.com/p/3g9a4xb0oh)
+[^11]: Plurk－[鳥熊提供キャラクター設定図（俺正読公開）](https://www.plurk.com/p/3jhuxf1d64)
 
 ## ギャラリー
 
 <div style="display: flex; flex-wrap: wrap;">
     <div>
         <img src="/images/collab/mintty_candy/photo_12.webp" alt="虎の穴〈展你娘親！〉設定画（写真提供：薄荷糖果氏）" title="虎の穴〈展你娘親！〉設定画（写真提供：薄荷糖果氏）" style="width:200px; margin:5px"/>
+    </div>
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/brother1.webp" alt="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" title="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" style="width:200px; margin:5px"/>
     </div>
 </div>

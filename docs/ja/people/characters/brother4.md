@@ -194,6 +194,7 @@ aside: false
 -   慎重で臆病に近い性分であり、常に「和気生財（和やかな気運が財を生む）」を信条としてめったに人と刃傷沙汰を起こさない。[大師兄](/ja/people/characters/brother1.md)が[龍湘](/ja/people/characters/girl8.md)の勘違いで討伐された際は、武林の身でありながら役所へ駆け込んで太鼓を打ち鳴らし、市井の民を相手取って訴え出た。
 -   背中のからくり<ruby>篋笥<rt>きょうし</rt></ruby>は多くの形に変形することができる。しかし商売人としての体面を考え、四師兄はむしろ[金烏上人](/ja/people/characters/special207)に打たれて吐血しても、衆目の下で篋笥を変形させることを望まない。
 -   篋笥上のパイナップルは本物ではなく、パイナップルに似た金属暗器で、爆発して人を殺す。[^3]
+-   公式設定図によると、機関簞笥には変形機構があり、各種商品を収納している。中の剣は機関弩の発射スイッチになっており、中のパイナップル（鳳梨）は後世で破片手榴弾と呼ばれるものである。[^5]
 
 ## 備考
 
@@ -206,3 +207,12 @@ aside: false
 [^2]: Facebook - [オリジナル鳥熊2024/6/1](https://www.facebook.com/obbstudio/posts/pfbid02DWHjzPLdRguLBns6wSeWRQUC1DcNr4nRNhgGfytbghiHANhircvTyAGndWyktv5Dl)
 [^3]: [問答集2024-08-18](/ja/other/qna/202408)
 [^4]: Facebook - [オリジナル鳥熊2023/3/24](https://www.facebook.com/photo.php?fbid=227827013104015&set=p.227827013104015&type=3)
+[^5]: Plurk－[鳥熊提供キャラクター設定図（俺正読公開）](https://www.plurk.com/p/3jhuxf1d64)
+
+## ギャラリー
+
+<div style="display: flex; flex-wrap: wrap;">
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/brother4.webp" alt="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" title="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" style="width:200px; margin:5px"/>
+    </div>
+</div>

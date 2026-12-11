@@ -279,13 +279,16 @@ aside: false
 -   口は悪いが心優しく、好感度が高いほどより厳しく罵るが、反面好感度も上げやすくなる。
 -   刑場破りの当時に[大師兄](/ja/people/characters/brother1.md)と二人が7～9歳だったと仮定すると、[唐惟元](/ja/people/characters/brother4.md)は翌年の大雪の日に拾われたため、年齢は約25～27歳とみられる。
 -   [大師兄](/ja/people/characters/brother1.md)と共に育った最も古い仲で、かつては月試の筆記で自分の答案を大師兄に写させてやるほどだった。しかし大師兄が修行を終えて江湖へ下ってからは厳しく当たるようになった。
--   玉佩はかつて[掌門](/ja/people/characters/master.md)と師娘のもの。掌門のものは[大師兄](/ja/people/characters/brother1.md)に、師娘のものは二師兄の手にある。~~誓いの品かな~~。[出典](https://www.plurk.com/p/3g9a4xb0oh)
+-   玉佩はかつて[掌門](/ja/people/characters/master.md)と師娘のもの。掌門のものは[大師兄](/ja/people/characters/brother1.md)に、師娘のものは二師兄の手にある。~~誓いの品かな~~。[出典](https://www.plurk.com/p/3g9a4xb0oh)公式設定図でも師娘から得た玉佩であり、一種の身分証明であると記されている。[^4]
 -   [点蒼派](/ja/people/factions/dian-cang-sect)を恨んでいる。かつて点蒼の剣で傷を負わされたことに加え、連中が日頃から廉潔な正人君子を気取りつつ唐門の薬学を見下しているためである。[葉雲舟](/ja/people/characters/special3)が唐門に身を寄せている間は、しょっちゅう彼をこき使っている。
 -   [小師妹](/ja/people/characters/girl0.md)を非常に可愛がっており、道覚えのため下山する[小師妹](/ja/people/characters/girl0.md)と[葉雲裳](/ja/people/characters/girl2.md)を陰から見守らせるためなら、喜んで[趙活](/ja/people/characters/player)の雑務まで肩代わりする。その過保護ぶりから、[上官螢](/ja/people/characters/girl4.md)には「老媽子（お節介婆や）」と呼ばれている。
+-   髪型設定（Ver2）では、2パーツ合体式の髪冠（髪冠＋冠座）と髪簪で長髪を上にまとめて髻にしており、髪箍（ヘアバンド）と玉の耳環を着けている。[^4]
+-   携行品として薬壺と竹簡を持ち歩いており、竹簡は各竹片に小箱が仕込まれ、各種薬粉を隠している。[^4]
 
 [^1]: バハムート- [RE:【情報】鳥熊問答集（既に11/2第二波+プライベートで更新済み）](https://forum.gamer.com.tw/Co.php?bsn=73317&sn=12184&subbsn=1&bPage=0)
 [^2]: Facebook - [オリジナル鳥熊2025/9/9](https://www.facebook.com/obbstudio/posts/pfbid0jo8pNNekUkjYE7EyLqYerjfnCWcaRHPfQGaJrZDaXe3QZ5KM8SuZDeJkcQbWdf9Al)
 [^3]: バハムート - [RE:【攻略】活俠傳裡極難発生的事件総結【by火焰猫琳】](https://forum.gamer.com.tw/Co.php?bsn=73317&sn=8219)
+[^4]: Plurk－[鳥熊提供キャラクター設定図（俺正読公開）](https://www.plurk.com/p/3jhuxf1d64)
 
 ## ギャラリー
 
@@ -295,5 +298,8 @@ aside: false
     </div>
     <div>
         <img src="/images/collab/mintty_candy/photo_18.webp" alt="虎の穴〈展你娘親！〉設定画（写真提供：薄荷糖果氏）" title="虎の穴〈展你娘親！〉設定画（写真提供：薄荷糖果氏）" style="width:200px; margin:5px"/>
+    </div>
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/brother2.webp" alt="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" title="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" style="width:200px; margin:5px"/>
     </div>
 </div>

@@ -552,6 +552,7 @@ tags:
 -   落書き同然の書画が[耕陽読書斎](/ja/people/factions/geng-yang-study)に杜甫の筆かもしれないと目され、研究のために買い取られた。
 -   炒め物のとき時々気が触れたように胡椒粉を大量に入れるが、実は特に胡椒粉が好きなわけではない。[^1]
 -   趙活の遺伝子は劣勢で、より強い側の遺伝子に取って代わられる — つまり醜顔はほぼ遺伝しない。[^7]
+-   公式キャラクター設定図によると、左右の前髪の造形が異なり、普段は小剣を腰の後ろに隠しており、功夫靴は前が高く後ろが低い。[^8]
 
 [^1]: 巴哈姆特 - [RE:【情報】鳥熊問答集](https://forum.gamer.com.tw/Co.php?bsn=73317&sn=12029)
 [^2]: バハムート－[【心得】趙活の日常生活を見て、本当に「これぞ伝説」とは言えない](https://forum.gamer.com.tw/C.php?bsn=73317&snA=2966)
@@ -560,6 +561,7 @@ tags:
 [^5]: [問答集2024-10-25](/ja/other/qna/202410#_2024-10-25)
 [^6]: Facebook－[原始鳥熊2023/3/24](https://www.facebook.com/photo.php?fbid=227827013104015&set=p.227827013104015&type=3)
 [^7]: [専訪鳥熊鼠虫 129題訪談](/ja/other/qna/interview-129)の第5篇
+[^8]: Plurk－[鳥熊提供キャラクター設定図（俺正読公開）](https://www.plurk.com/p/3jhuxf1d64)
 
 ## ギャラリー
 
@@ -590,5 +592,8 @@ tags:
     </div>
     <div>
         <img src="/images/collab/20251226_comicbase/photo_42.webp" alt="台湾漫画基地〈ある人の伝説展〉分身タペストリー（写真提供：dbfox氏）" title="台湾漫画基地〈ある人の伝説展〉分身タペストリー（写真提供：dbfox氏）" style="width:200px; margin:5px"/>
+    </div>
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/player.webp" alt="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" title="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" style="width:200px; margin:5px"/>
     </div>
 </div>

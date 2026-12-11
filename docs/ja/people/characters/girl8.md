@@ -401,6 +401,7 @@ borderless: false
 
 -   身長174。南宋では巨人に等しい。[^3]しかし既に成長期は過ぎ、もう背は伸びない。[^8]
 -   宋代の人骨発掘調査でも女性の平均身長は156cm前後とされており、174cmは当時としてかなりの高身長にあたる。[^27]
+-   優れた血統と旺盛な食欲により長身で、[錦香宮](/ja/people/factions/jin-xiang-palace)の中でも頭一つ抜けており、男性と並んでも遜色ない。[^29]
 -   尻は中程度の大きさ。[^10]
 -   薬を好まず、必要時は我慢するが、滅多に病気しない。[^12]
 -   万霊丹を服用した後、[上官隼](/ja/people/characters/special407)と同じく百毒不侵。[^12]
@@ -534,6 +535,9 @@ borderless: false
     <div>
         <img src="/images/collab/20251226_comicbase/photo_30.webp" alt="台湾漫画基地〈ある人の伝説展〉衣装展示（写真提供：dbfox氏）" title="台湾漫画基地〈ある人の伝説展〉衣装展示（写真提供：dbfox氏）" style="width:200px; margin:5px"/>
     </div>
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/girl8.webp" alt="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" title="公式キャラクター設定図（鳥熊提供・俺正読氏公開）" style="width:200px; margin:5px"/>
+    </div>
 </div>
 
 [^1]: PTT C 洽 - [\[活俠\] 龍湘就是哈士奇](https://www.ptt.cc/bbs/C_Chat/M.1722945563.A.D40.html)
@@ -563,3 +567,4 @@ borderless: false
 [^26]: 遊戯角落－[専訪原始鳥熊（3）假趙活是真的—你我身辺可能都有一個晁和](https://game.udn.com/game/story/122090/8118486)
 [^27]: 人類学学報－[郑州地区汉唐宋成年居民的身高研究](https://www.anthropol.ac.cn/CN/abstract/abstract1746.shtml)
 [^28]: [専訪鳥熊鼠虫 129題訪談](/ja/other/qna/interview-129)の第5篇
+[^29]: Plurk－[俺正読（鳥熊提供・公式キャラクター設定図）](https://www.plurk.com/p/3jhuxf1d64)
