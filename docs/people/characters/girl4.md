@@ -278,3 +278,13 @@ aside: false
 [^3]: Facebook－[原始鳥熊2023/4/22](https://www.facebook.com/obbstudio/posts/pfbid0Nz42C8exkZ4EWfiGR9FKW1jazjBzxY2BfRT1BhSSBXgLdjrPGVtVDzXTwGJc3aUyl)
 [^4]: Facebook－[原始鳥熊2025/12/24](https://www.facebook.com/obbstudio/posts/pfbid02bjXbvjK5u1ZSfwSgHuni3gbSfoMr7mBf9Xs8YDrk2aaHsp3U6GktVbQgwcE6jZvcl)
 [^5]: Facebook－[原始鳥熊2026/3/24](https://www.facebook.com/obbstudio/posts/pfbid02PJaRUM9gavAht2uhA5WJzPjRptD7sSbK4L3DPKUTx4FeydUmwvx6nASxqn6nxEZal)
+
+## 畫廊
+
+<div style="display: flex; flex-wrap: wrap;">
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/girl4_hair.webp" alt="上官螢髮型圖解（鳥熊提供，感謝俺正讀大俠公開）" title="上官螢髮型圖解（鳥熊提供，感謝俺正讀大俠公開）" style="width:200px; margin:5px"/>
+    </div>
+</div>
+
+來源：Plurk－[俺正讀（鳥熊提供官方角色設定圖）](https://www.plurk.com/p/3jhuxf1d64)

@@ -329,3 +329,13 @@ aside: false
 [^1]: 巴哈姆特－[RE:【情報】鳥熊問答集（已更新 11/2 第二波+私人問）](https://forum.gamer.com.tw/Co.php?bsn=73317&sn=12184&subbsn=1&bPage=0)
 [^2]: Facebook－[原始鳥熊 2025/9/10](https://www.facebook.com/share/169pXAfAAF/)
 [^3]: Facebook－[原始鳥熊 2025/9/9](https://www.facebook.com/obbstudio/posts/pfbid02oUAhdiHmQi3aSd8B72ocQTqQkCNWLe6MmN6LFvW41ZCCD6ydmfsNayGoHuwix1q8l)
+
+## 畫廊
+
+<div style="display: flex; flex-wrap: wrap;">
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/girl7.webp" alt="官方角色設定圖（鳥熊提供，感謝俺正讀大俠公開）" title="官方角色設定圖（鳥熊提供，感謝俺正讀大俠公開）" style="width:200px; margin:5px"/>
+    </div>
+</div>
+
+來源：Plurk－[俺正讀（鳥熊提供官方角色設定圖）](https://www.plurk.com/p/3jhuxf1d64)

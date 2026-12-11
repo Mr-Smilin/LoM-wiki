@@ -546,12 +546,14 @@ tags:
 -   不留學線[[唐中翎|掌門]]會給唐門傳承小劍。~~此劍常出現在龍陽讀書齋的文中~~
 -   鬼畫圖字畫被[[耕陽讀書齋]]以為可能是杜甫的手筆，買回去研究。
 -   雖然炒菜有時會失心瘋加一堆胡椒粉，但其實沒特別喜歡胡椒粉。[^1]
+-   官方角色設定圖記載：左右瀏海造型不同；平常小劍會藏腰後；功夫靴前高後低。[^7]
 [^1]: 巴哈姆特 - [RE:【情報】鳥熊問答集](https://forum.gamer.com.tw/Co.php?bsn=73317&sn=12029)
 [^2]: 巴哈姆特－[【心得】看了趙活的日常生活，真的不能說“這我傳”](https://forum.gamer.com.tw/C.php?bsn=73317&snA=2966)
 [^3]: Facebook－[原始鳥熊 2022/10/11](https://www.facebook.com/obbstudio/posts/pfbid02a1NHfKyTzkMGJeViNPVZ21JP2CQhWDpGGWeEngh7WNrzJ5t9Z7euX9xXAZPyAfFnl)
 [^4]: Facebook－[原始鳥熊 2023/4/1](https://www.facebook.com/obbstudio/posts/pfbid0VNvvCPjbVhaF58qbcrBF42j6oFCzFvQnxb4vbqRqBHYDRnWzwoGc6KSk6L81qTsEl)
 [^5]: [[問答集2024年10月#_2024-10-25|問答集2024-10-25]]
 [^6]: Facebook－[原始鳥熊2023/3/24](https://www.facebook.com/photo.php?fbid=227827013104015&set=p.227827013104015&type=3)
+[^7]: Plurk－[鳥熊提供角色設定圖（俺正讀公開）](https://www.plurk.com/p/3jhuxf1d64)
 
 ## 畫廊
 
@@ -582,5 +584,8 @@ tags:
     </div>
     <div>
         <img src="/images/collab/20251226_comicbase/photo_42.webp" alt="台灣漫畫基地〈某人的傳說展〉分身掛布（感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉分身掛布（感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
+    </div>
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/player.webp" alt="官方角色設定圖（鳥熊提供，感謝俺正讀大俠公開）" title="官方角色設定圖（鳥熊提供，感謝俺正讀大俠公開）" style="width:200px; margin:5px"/>
     </div>
 </div>

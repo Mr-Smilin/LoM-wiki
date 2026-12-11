@@ -191,6 +191,7 @@ aside: false
 -   性情謹慎，近乎膽小。向來主張和氣生財，鮮少與人動武。在[[唐布衣|大師兄]]遭到[[龍湘]]誤解討伐時，身為武林人竟會到衙門擊鼓鳴冤，狀告尋常百姓。
 -   背上的機關篋笥(ㄑㄧㄝˋ ㄙˋ)可以變形為多種形態。然而考慮到經商形象，四師兄寧可被[[金烏上人]]打到吐血，也不願意在眾目睽睽之下讓篋笥變形。
 -   篋笥上的鳳梨不是真的，是形似鳳梨的金屬暗器，會炸開殺害人。[^3]
+-   官方設定圖記載：機關簞笥可以變形，裡面放著各式各樣的商品；裡面的劍是機關弩的發射開關；裡面的鳳梨其實也不是鳳梨，而是後世稱之為破片手榴彈的東西。[^5]
 
 ## 備註
 
@@ -203,3 +204,12 @@ aside: false
 [^2]: Facebook－[原始鳥熊2024/6/1](https://www.facebook.com/obbstudio/posts/pfbid02DWHjzPLdRguLBns6wSeWRQUC1DcNr4nRNhgGfytbghiHANhircvTyAGndWyktv5Dl)
 [^3]: [[問答集2024年8月#_2024-8-18|問答集2024-08-18]]
 [^4]: Facebook－[原始鳥熊2023/3/24](https://www.facebook.com/photo.php?fbid=227827013104015&set=p.227827013104015&type=3)
+[^5]: Plurk－[鳥熊提供角色設定圖（俺正讀公開）](https://www.plurk.com/p/3jhuxf1d64)
+
+## 畫廊
+
+<div style="display: flex; flex-wrap: wrap;">
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/brother4.webp" alt="官方角色設定圖（鳥熊提供，感謝俺正讀大俠公開）" title="官方角色設定圖（鳥熊提供，感謝俺正讀大俠公開）" style="width:200px; margin:5px"/>
+    </div>
+</div>

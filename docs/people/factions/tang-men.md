@@ -309,6 +309,7 @@ tags:
 [^5]: 巴哈姆特－[RE:【情報】鳥熊問答集（已更新 11/2 第二波+私人問）](https://forum.gamer.com.tw/Co.php?bsn=73317&sn=12184&subbsn=1&bPage=0)
 [^6]: [[問答集2024年10月#_2024-10-25|問答集2024-10-25]]
 [^7]: [[專訪鳥熊鼠蟲 129題訪談]]第5篇
+[^8]: Plurk－[鳥熊提供角色設定圖（俺正讀公開）](https://www.plurk.com/p/3jhuxf1d64)
 
 
 ## 畫廊
@@ -317,7 +318,12 @@ tags:
     <div>
         <img src="/images/collab/mintty_candy/photo_07.webp" alt="台灣漫畫基地〈某人的傳說展〉設定圖（感謝薄荷糖果大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉設定圖（感謝薄荷糖果大俠提供照片）" style="width:200px; margin:5px"/>
     </div>
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/brothers_height.webp" alt="唐門四位師兄身高比較設定圖（鳥熊提供，感謝俺正讀大俠公開）" title="唐門四位師兄身高比較設定圖（鳥熊提供，感謝俺正讀大俠公開）" style="width:200px; margin:5px"/>
+    </div>
 </div>
+
+右：唐門四位師兄身高比較設定圖（鳥熊提供，感謝俺正讀大俠公開）。[^8]
 
 唐門大院模型（模型製作：KH model studio）
 

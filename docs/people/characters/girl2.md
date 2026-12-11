@@ -486,6 +486,7 @@ aside: false
     -   身上幾乎沒現金，真要結帳或收買他人時，會割捨珠寶代為支付。
     -   西武林勝利結局時，會變賣珠寶和趙活去旅遊，及尋找庸醫親哥。
 -   魔王戰衣(身上的貂裘)名貴，連帶兜帽，是得自大理王宮的戰利品。
+-   髮型的綁法：首先把頭髮綁成兩截式長辮，將第一段提高形成環髻，再將第二段尾端挽回來形成第二個環髻，重複動作並用髮帶、髮飾固定裝飾。[^10]
 
 ## 個性
 -   表面上淡看生死，實際上是字面意思上的放棄治療，希望把時間花在享樂&陪伴親友。
@@ -669,6 +670,7 @@ aside: false
 [^7]: Facebook－[原始鳥熊2024/6/1](https://www.facebook.com/obbstudio/posts/pfbid02DWHjzPLdRguLBns6wSeWRQUC1DcNr4nRNhgGfytbghiHANhircvTyAGndWyktv5Dl)
 [^8]: PTT－[\[活俠\] 雲裳：我不念ㄔㄤˊ我念ㄕㄤ啦](https://www.ptt.cc/bbs/C_Chat/M.1757573965.A.CC3.html)
 [^9]: 巴哈姆特－[【文字專訪】專訪鳥熊鼠蟲~129題超長訪談 Q8-1](https://forum.gamer.com.tw/Co.php?bsn=73317&sn=15502)（本站整理：[專訪鳥熊鼠蟲 129題訪談](/other/qna/interview-129#q8-1-雲裳-晁和的官方讀音)）
+[^10]: Plurk－[俺正讀（鳥熊提供官方角色設定圖）](https://www.plurk.com/p/3jhuxf1d64)
 
 ## 畫廊
 
@@ -687,5 +689,8 @@ aside: false
     </div>
     <div>
         <img src="/images/collab/20251226_comicbase/photo_32.webp" alt="台灣漫畫基地〈某人的傳說展〉服裝展示（感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉服裝展示（感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
+    </div>
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/girl2.webp" alt="官方角色設定圖（鳥熊提供，感謝俺正讀大俠公開）" title="官方角色設定圖（鳥熊提供，感謝俺正讀大俠公開）" style="width:200px; margin:5px"/>
     </div>
 </div>

@@ -424,4 +424,7 @@ aside: false
     <div>
         <img src="/images/collab/20251226_comicbase/photo_29.webp" alt="台灣漫畫基地〈某人的傳說展〉服裝展示（感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉服裝展示（感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
     </div>
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/girl5.webp" alt="官方角色設定圖（鳥熊提供，感謝俺正讀大俠公開）" title="官方角色設定圖（鳥熊提供，感謝俺正讀大俠公開）" style="width:200px; margin:5px"/>
+    </div>
 </div>

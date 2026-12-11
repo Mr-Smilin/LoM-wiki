@@ -417,6 +417,7 @@ borderless: false
 ### 身體健康
 
 -   身高 174，在南宋根本是巨人。[^3]但已過了長高的年紀，不太會再長高了。[^8]
+-   因為血統優良，加上食慾旺盛，所以長得很高，在[[錦香宮]]中鶴立雞群，與男子比肩也毫不遜色。[^27]
 -   中等屁股。[^10]
 -   不喜歡吃藥，必要時也會忍耐，但她很少生病。[^12]
 -   在服用過萬靈丹後，跟[[上官隼]]一樣百毒不侵。[^12]
@@ -547,6 +548,9 @@ borderless: false
     <div>
         <img src="/images/collab/20251226_comicbase/photo_30.webp" alt="台灣漫畫基地〈某人的傳說展〉服裝展示（感謝dbfox大俠提供照片）" title="台灣漫畫基地〈某人的傳說展〉服裝展示（感謝dbfox大俠提供照片）" style="width:200px; margin:5px"/>
     </div>
+    <div>
+        <img src="/images/collab/plurk_3jhuxf1d64/girl8.webp" alt="官方角色設定圖（鳥熊提供，感謝俺正讀大俠公開）" title="官方角色設定圖（鳥熊提供，感謝俺正讀大俠公開）" style="width:200px; margin:5px"/>
+    </div>
 </div>
 
 [^1]: PTT C 洽 - [\[活俠\] 龍湘就是哈士奇](https://www.ptt.cc/bbs/C_Chat/M.1722945563.A.D40.html)
@@ -574,3 +578,4 @@ borderless: false
 [^24]: Facebook－[原始鳥熊2025/8/5](https://www.facebook.com/share/v/15t9qW9isi/)
 [^25]: PTT C 洽－[\[活俠\] 奇怪的小知識](https://www.ptt.cc/bbs/C_Chat/M.1734956470.A.A0C.html)
 [^26]: 遊戲角落－[專訪原始鳥熊（3）假趙活是真的—你我身邊可能都有一個晁和](https://game.udn.com/game/story/122090/8118486)
+[^27]: Plurk－[俺正讀（鳥熊提供官方角色設定圖）](https://www.plurk.com/p/3jhuxf1d64)
