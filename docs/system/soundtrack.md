@@ -19,6 +19,7 @@ tags:
 ## 第一輯
 
 ::: details 第一輯曲目
+
 <table>
   <thead>
     <tr>
@@ -31,133 +32,133 @@ tags:
   <tbody>
     <tr>
       <td>1</td>
-      <td>某人的傳說<br>Mou Ren De Chuan Shuo</td>
+      <td>某人的傳說<br>Someone's Tale</td>
       <td>4:13</td>
       <td><MarkdownWrapper>[備註](#某人的傳說)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>2</td>
-      <td>春暖花開搓圓圓<br>Chun Nuan Hua Kai Cuo Yuan Yuan</td>
+      <td>春暖花開搓圓圓<br>Gathering Round in Blooming Spring</td>
       <td>1:37</td>
       <td></td>
     </tr>
     <tr>
       <td>3</td>
-      <td>得意須盡歡<br>De Yi Xu Jin Huan</td>
+      <td>得意須盡歡<br>Let Us Revel When Favored</td>
       <td>2:40</td>
       <td><MarkdownWrapper>[典故](#得意須盡歡)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>4</td>
-      <td>山中好歲月<br>Shan Zhong Hao Sui Yue</td>
+      <td>山中好歲月<br>Fair Days in the Mountains</td>
       <td>3:13</td>
       <td></td>
     </tr>
     <tr>
       <td>5</td>
-      <td>好戲開場<br>Hao Xi Kai Chang</td>
+      <td>好戲開場<br>Curtains Rising</td>
       <td>2:27</td>
       <td></td>
     </tr>
     <tr>
       <td>6</td>
-      <td>君所願兮江湖行 最是輕狂不願醒<br>Jun Suo Yuan Zhi Jiang Hu Xing Zui Shi Qing Kuang Bu Yuan Xing</td>
+      <td>君所願兮江湖行 最是輕狂不願醒<br>Treading Your Jianghu, Dreaming That Undream</td>
       <td>3:04</td>
       <td><MarkdownWrapper>[備註](#君所願兮江湖行-最是輕狂不願醒)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>7</td>
-      <td>戰令堂<br>Zhan Ling Tang</td>
+      <td>戰令堂<br>Have at Thy Mother</td>
       <td>4:13</td>
       <td><MarkdownWrapper>[備註](#戰令堂)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>8</td>
-      <td>每天都歡似過年<br>Mei Tian Dou Huan Si Guo Nian</td>
+      <td>每天都歡似過年<br>Everyday Merrymaking</td>
       <td>1:25</td>
       <td></td>
     </tr>
     <tr>
       <td>9</td>
-      <td>猜猜無猜心<br>Cai Cai Wu Cai Xin</td>
+      <td>猜猜無猜心<br>Guessing a Guileless Heart</td>
       <td>3:00</td>
       <td></td>
     </tr>
     <tr>
       <td>10</td>
-      <td>黃沙起雲飛揚<br>Huang Sha Qi Yun Fei Yang</td>
+      <td>黃沙起雲飛揚<br>Soaring Clouds Over Yellow Sands</td>
       <td>2:39</td>
       <td></td>
     </tr>
     <tr>
       <td>11</td>
-      <td>窗影燈深處<br>Chuang Ying Deng Shen Chu</td>
+      <td>窗影燈深處<br>Window Shadows Deep in Lanternlight</td>
       <td>1:01</td>
       <td></td>
     </tr>
     <tr>
       <td>12</td>
-      <td>晚鐘聲 千燈行<br>Wan Zhong Sheng Qian Deng Xing</td>
+      <td>晚鐘聲 千燈行<br>Thousand Lanterns Under Evening Bells</td>
       <td>3:10</td>
-       <td></td>
+      <td></td>
     </tr>
     <tr>
       <td>13</td>
-      <td>恐怖君臨<br>Kong Bu Jun Lin</td>
+      <td>恐怖君臨<br>Reign of Dread</td>
       <td>3:29</td>
       <td><MarkdownWrapper>[備註](#恐怖君臨)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>14</td>
-      <td>仙侶宮 哪吒令 龍遊淺水<br>Xian Lv Gong Ne Zha Ling Long You Qian Shui</td>
+      <td>仙侶宮 哪吒令 龍遊淺水<br>Xianlü Mode · Nezha Ling: Dragon in the Shallows</td>
       <td>2:51</td>
       <td><MarkdownWrapper>[典故](#仙侶宮-哪吒令-龍遊淺水)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>15</td>
-      <td>歷劫知俠氣<br>Li Jie Zhi Xia Qi</td>
+      <td>歷劫知俠氣<br>Suffering Tests Brave Men</td>
       <td>4:00</td>
       <td><MarkdownWrapper>[備註](#歷劫知俠氣)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>16</td>
-      <td>正心而後知己<br>Zheng Xin Er Hou Zhi Ji</td>
+      <td>正心而後知己<br>Rectifying the Heart to Know Thyself</td>
       <td>3:41</td>
       <td></td>
     </tr>
     <tr>
       <td>17</td>
-      <td>吾往矣<br>Wu Wang Yi</td>
+      <td>吾往矣<br>Against Thousands, Forward I Go</td>
       <td>2:59</td>
       <td><MarkdownWrapper>[典故](#吾往矣)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>18</td>
-      <td>青山舊歌謠<br>Qing Shan Jiu Ge Yao</td>
+      <td>青山舊歌謠<br>The Old Tune in the Old Mountains</td>
       <td>3:08</td>
       <td></td>
     </tr>
     <tr>
       <td>19</td>
-      <td>子夜寄君書<br>Zi Ye Ji Jun Shu</td>
+      <td>子夜寄君書<br>Lines Left unto Thee at Nighttide</td>
       <td>2:54</td>
       <td><MarkdownWrapper>[備註](#子夜寄君書)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>20</td>
-      <td>唐門薪火 自古如今<br>Tang Men Xin Huo Zi Gu Ru Jin</td>
+      <td>唐門薪火 自古如今<br>Tang's Flame Through the Ages</td>
       <td>2:20</td>
       <td></td>
     </tr>
     <tr>
       <td>21</td>
-      <td>餘生可慶<br>Yu Sheng Ke Qing</td>
+      <td>餘生可慶<br>Joy in Days Remaining</td>
       <td>2:47</td>
       <td></td>
     </tr>
     <tr>
       <td>22</td>
-      <td>謝幕時分 雨花零落<br>Xie Mu Shi Fen Yu Hua Ling Luo</td>
+      <td>謝幕時分 雨花零落<br>When Curtains Close, Rain Petals Fall</td>
       <td>3:27</td>
       <td></td>
     </tr>
@@ -165,8 +166,11 @@ tags:
 </table>
 
 :::
+
 ### 第一輯備註
-- 原聲帶第一輯英文，之所以採羅馬拼音直翻，是因為團隊內當時沒合適翻譯人選。
+- 原聲帶第一輯英文，起初採羅馬拼音直翻，是因為團隊內當時沒合適翻譯人選。
+    - 請見[第一輯棄用的羅馬拼音]（#第一輯棄用的羅馬拼音）
+    - 之後更新正式英文翻譯，由公關鼠協助翻譯。
   
 #### 某人的傳說
 - 「何必成為龍淵？你能成為任何人。」的插入曲。
@@ -183,7 +187,7 @@ tags:
     - 人生得意之時就應當縱情歡樂，不要讓這金盃無酒空對明月。
 
 #### 君所願兮江湖行-最是輕狂不願醒
-- 西武林趙活戰瑞笙的戰鬥配樂。
+- 西武林[[趙活]]]戰[[瑞笙]]]的戰鬥配樂。
 - 曲名參考<EndIcon no="47">汗青書47：君所願兮江湖行</EndIcon>。
 - [Youtube - 【活俠傳】君所願兮江湖行 最是輕狂不願醒 -被惡作劇造就的狂曲 -幽火的音樂解析](https://www.youtube.com/watch?v=0YSOu8BNfkw)
 - 2026年11月活俠音樂會，以「君所願兮江湖行」命名。
@@ -486,6 +490,243 @@ tags:
 
 - 共演出22首，其中「子夜寄君書」以不同曲風演奏2回。
 - 落選曲目共18首。
+
+:::
+
+《活俠傳》錄音室專輯CD
+
+::: details 錄音室專輯CD收錄曲目
+
+<table>
+  <thead>
+    <tr>
+      <th>曲目序</th>
+      <th>曲名</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>01</td>
+      <td>黃沙起雲飛揚</td>
+    </tr>
+    <tr>
+      <td>02</td>
+      <td>青山舊歌謠</td>
+    </tr>
+    <tr>
+      <td>03</td>
+      <td>子夜寄君書</td>
+    </tr>
+    <tr>
+      <td>04</td>
+      <td>帳中夢守人</td>
+    </tr>
+    <tr>
+      <td>05</td>
+      <td>敕召乾坤英雄令</td>
+    </tr>
+    <tr>
+      <td>06</td>
+      <td>最崎嶇的路</td>
+    </tr>
+    <tr>
+      <td>07</td>
+      <td>戰令堂</td>
+    </tr>
+    <tr>
+      <td>08</td>
+      <td>君所願兮江湖行 最是輕狂不願醒</td>
+    </tr>
+    <tr>
+      <td>09</td>
+      <td>一呼百諾西武林</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>某人的傳說</td>
+    </tr>
+  </tbody>
+</table>
+
+- 共演出10首。
+
+- 未收錄之音樂會曲目：
+    - 好戲開場
+    - 每天都歡似過年
+    - 仙侶宮 哪吒令 龍遊淺水
+    - 青山新歌謠
+    - 鼎沸煙火氣
+    - 錦繡織歲 玄燭照心
+    - 謝幕時分 雨花零落
+    - 願言配德兮 執子協行
+    - 唐門薪火 自古如今
+    - 歷劫知俠氣
+
+<table>
+  <thead>
+    <tr><th>職務</th><th>人員</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>專案企劃</td><td>黑子娛樂有限公司</td></tr>
+    <tr><td>企劃協力</td><td>原始鳥熊股份有限公司</td></tr>
+    <tr><td>專輯製作人</td><td>鄭嵩錞</td></tr>
+    <tr><td>音樂編曲</td><td>王子豪、黃欣怡、何宜庭</td></tr>
+    <tr><td>樂團指揮</td><td>王子豪</td></tr>
+    <tr><td>音樂演出</td><td>遊音交響樂團</td></tr>
+    <tr><td>錄音工程</td><td>黑子娛樂錄音團隊</td></tr>
+    <tr><td>後期製作與混音</td><td>紅維流星</td></tr>
+    <tr><td>音樂原作</td><td>TPOP Studio（幽火的音樂工作室）</td></tr>
+  </tbody>
+</table>
+
+:::
+
+## 第一輯棄用的羅馬拼音曲名
+::: details 第一輯棄用的羅馬拼音曲目
+<table>
+  <thead>
+    <tr>
+      <th>編號</th>
+      <th>曲名</th>
+      <th>長度</th>
+      <td>備註</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>某人的傳說<br>Mou Ren De Chuan Shuo</td>
+      <td>4:13</td>
+      <td><MarkdownWrapper>[備註](#某人的傳說)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>春暖花開搓圓圓<br>Chun Nuan Hua Kai Cuo Yuan Yuan</td>
+      <td>1:37</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>得意須盡歡<br>De Yi Xu Jin Huan</td>
+      <td>2:40</td>
+      <td><MarkdownWrapper>[典故](#得意須盡歡)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>山中好歲月<br>Shan Zhong Hao Sui Yue</td>
+      <td>3:13</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>好戲開場<br>Hao Xi Kai Chang</td>
+      <td>2:27</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>君所願兮江湖行 最是輕狂不願醒<br>Jun Suo Yuan Zhi Jiang Hu Xing Zui Shi Qing Kuang Bu Yuan Xing</td>
+      <td>3:04</td>
+      <td><MarkdownWrapper>[備註](#君所願兮江湖行-最是輕狂不願醒)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>戰令堂<br>Zhan Ling Tang</td>
+      <td>4:13</td>
+      <td><MarkdownWrapper>[備註](#戰令堂)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>每天都歡似過年<br>Mei Tian Dou Huan Si Guo Nian</td>
+      <td>1:25</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>猜猜無猜心<br>Cai Cai Wu Cai Xin</td>
+      <td>3:00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>黃沙起雲飛揚<br>Huang Sha Qi Yun Fei Yang</td>
+      <td>2:39</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>窗影燈深處<br>Chuang Ying Deng Shen Chu</td>
+      <td>1:01</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>晚鐘聲 千燈行<br>Wan Zhong Sheng Qian Deng Xing</td>
+      <td>3:10</td>
+       <td></td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>恐怖君臨<br>Kong Bu Jun Lin</td>
+      <td>3:29</td>
+      <td><MarkdownWrapper>[備註](#恐怖君臨)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>仙侶宮 哪吒令 龍遊淺水<br>Xian Lv Gong Ne Zha Ling Long You Qian Shui</td>
+      <td>2:51</td>
+      <td><MarkdownWrapper>[典故](#仙侶宮-哪吒令-龍遊淺水)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>歷劫知俠氣<br>Li Jie Zhi Xia Qi</td>
+      <td>4:00</td>
+      <td><MarkdownWrapper>[備註](#歷劫知俠氣)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>正心而後知己<br>Zheng Xin Er Hou Zhi Ji</td>
+      <td>3:41</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>吾往矣<br>Wu Wang Yi</td>
+      <td>2:59</td>
+      <td><MarkdownWrapper>[典故](#吾往矣)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>青山舊歌謠<br>Qing Shan Jiu Ge Yao</td>
+      <td>3:08</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>子夜寄君書<br>Zi Ye Ji Jun Shu</td>
+      <td>2:54</td>
+      <td><MarkdownWrapper>[備註](#子夜寄君書)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>唐門薪火 自古如今<br>Tang Men Xin Huo Zi Gu Ru Jin</td>
+      <td>2:20</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>21</td>
+      <td>餘生可慶<br>Yu Sheng Ke Qing</td>
+      <td>2:47</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>22</td>
+      <td>謝幕時分 雨花零落<br>Xie Mu Shi Fen Yu Hua Ling Luo</td>
+      <td>3:27</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
 
 :::
 
