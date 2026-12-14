@@ -18,6 +18,8 @@ tags:
 
 ## Vol.1
 
+::: details Vol.1 収録曲
+
 <table>
   <thead>
     <tr>
@@ -30,142 +32,146 @@ tags:
   <tbody>
     <tr>
       <td>1</td>
-      <td>ある人の伝説<br>Mou Ren De Chuan Shuo</td>
+      <td>ある人の伝説<br>Someone's Tale</td>
       <td>4:13</td>
       <td><MarkdownWrapper>[備考](#某人的傳說)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>2</td>
-      <td>春の花が咲き乱れて<br>Chun Nuan Hua Kai Cuo Yuan Yuan</td>
+      <td>春の花が咲き乱れて<br>Gathering Round in Blooming Spring</td>
       <td>1:37</td>
       <td></td>
     </tr>
     <tr>
       <td>3</td>
-      <td>喜びを尽くさん<br>De Yi Xu Jin Huan</td>
+      <td>喜びを尽くさん<br>Let Us Revel When Favored</td>
       <td>2:40</td>
       <td><MarkdownWrapper>[典故](#得意須盡歡)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>4</td>
-      <td>山中の良き歳月<br>Shan Zhong Hao Sui Yue</td>
+      <td>山中の良き歳月<br>Fair Days in the Mountains</td>
       <td>3:13</td>
       <td></td>
     </tr>
     <tr>
       <td>5</td>
-      <td>いい芝居の開幕<br>Hao Xi Kai Chang</td>
+      <td>いい芝居の開幕<br>Curtains Rising</td>
       <td>2:27</td>
       <td></td>
     </tr>
     <tr>
       <td>6</td>
-      <td>君が望む江湖の旅　最も奔放で醒めようとしない<br>Jun Suo Yuan Zhi Jiang Hu Xing Zui Shi Qing Kuang Bu Yuan Xing</td>
+      <td>君が望む江湖の旅　最も奔放で醒めようとしない<br>Treading Your Jianghu, Dreaming That Undream</td>
       <td>3:04</td>
       <td><MarkdownWrapper>[備考](#君所願兮江湖行-最是輕狂不願醒)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>7</td>
-      <td>戦令堂<br>Zhan Ling Tang</td>
+      <td>戦令堂<br>Have at Thy Mother</td>
       <td>4:13</td>
       <td><MarkdownWrapper>[備考](#戰令堂)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>8</td>
-      <td>毎日が正月のように楽しい<br>Mei Tian Dou Huan Si Guo Nian</td>
+      <td>毎日が正月のように楽しい<br>Everyday Merrymaking</td>
       <td>1:25</td>
       <td></td>
     </tr>
     <tr>
       <td>9</td>
-      <td>当ててごらん、無垢な心<br>Cai Cai Wu Cai Xin</td>
+      <td>当ててごらん、無垢な心<br>Guessing a Guileless Heart</td>
       <td>3:00</td>
       <td></td>
     </tr>
     <tr>
       <td>10</td>
-      <td>黄砂が雲を起こして飛び散る<br>Huang Sha Qi Yun Fei Yang</td>
+      <td>黄砂が雲を起こして飛び散る<br>Soaring Clouds Over Yellow Sands</td>
       <td>2:39</td>
       <td></td>
     </tr>
     <tr>
       <td>11</td>
-      <td>窓辺の影、灯火の奥深く<br>Chuang Ying Deng Shen Chu</td>
+      <td>窓辺の影、灯火の奥深く<br>Window Shadows Deep in Lanternlight</td>
       <td>1:01</td>
       <td></td>
     </tr>
     <tr>
       <td>12</td>
-      <td>晩鐘の音　千の灯の行進<br>Wan Zhong Sheng Qian Deng Xing</td>
+      <td>晩鐘の音　千の灯の行進<br>Thousand Lanterns Under Evening Bells</td>
       <td>3:10</td>
       <td></td>
     </tr>
     <tr>
       <td>13</td>
-      <td>恐怖が君臨する<br>Kong Bu Jun Lin</td>
+      <td>恐怖が君臨する<br>Reign of Dread</td>
       <td>3:29</td>
       <td><MarkdownWrapper>[備考](#恐怖君臨)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>14</td>
-      <td>仙侶宮 哪吒令 龍は浅水に遊ぶ<br>Xian Lv Gong Ne Zha Ling Long You Qian Shui</td>
+      <td>仙侶宮 哪吒令 龍は浅水に遊ぶ<br>Xianlü Mode · Nezha Ling: Dragon in the Shallows</td>
       <td>2:51</td>
       <td><MarkdownWrapper>[典故](#仙侶宮-哪吒令-龍遊淺水)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>15</td>
-      <td>歴劫知侠気<br>Li Jie Zhi Xia Qi</td>
+      <td>歴劫知侠気<br>Suffering Tests Brave Men</td>
       <td>4:00</td>
       <td><MarkdownWrapper>[備考](#歴劫知侠気)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>16</td>
-      <td>心を正して後に己を知る<br>Zheng Xin Er Hou Zhi Ji</td>
+      <td>心を正して後に己を知る<br>Rectifying the Heart to Know Thyself</td>
       <td>3:41</td>
       <td></td>
     </tr>
     <tr>
       <td>17</td>
-      <td>吾往かん<br>Wu Wang Yi</td>
+      <td>吾往かん<br>Against Thousands, Forward I Go</td>
       <td>2:59</td>
       <td><MarkdownWrapper>[典故](#吾往矣)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>18</td>
-      <td>青い山の昔の歌謡<br>Qing Shan Jiu Ge Yao</td>
+      <td>青い山の昔の歌謡<br>The Old Tune in the Old Mountains</td>
       <td>3:08</td>
       <td></td>
     </tr>
     <tr>
       <td>19</td>
-      <td>真夜中に君への手紙を送る<br>Zi Ye Ji Jun Shu</td>
+      <td>真夜中に君への手紙を送る<br>Lines Left unto Thee at Nighttide</td>
       <td>2:54</td>
       <td><MarkdownWrapper>[備考](#子夜寄君書)</MarkdownWrapper></td>
     </tr>
     <tr>
       <td>20</td>
-      <td>唐門の薪火　古より今へ<br>Tang Men Xin Huo Zi Gu Ru Jin</td>
+      <td>唐門の薪火　古より今へ<br>Tang's Flame Through the Ages</td>
       <td>2:20</td>
       <td></td>
     </tr>
     <tr>
       <td>21</td>
-      <td>余生は慶ぶべし<br>Yu Sheng Ke Qing</td>
+      <td>余生は慶ぶべし<br>Joy in Days Remaining</td>
       <td>2:47</td>
       <td></td>
     </tr>
     <tr>
       <td>22</td>
-      <td>謝幕の時分　雨の花が零れ落ちる<br>Xie Mu Shi Fen Yu Hua Ling Luo</td>
+      <td>謝幕の時分　雨の花が零れ落ちる<br>When Curtains Close, Rain Petals Fall</td>
       <td>3:27</td>
       <td></td>
     </tr>
   </tbody>
 </table>
 
+:::
+
 ### Vol.1の備考
 
-- Vol.1の英語表記がローマ字の直訳になっているのは、当時チームに適切な翻訳担当者がいなかったため。
+- Vol.1の英語表記が当初ローマ字の直訳になっていたのは、当時チームに適切な翻訳担当者がいなかったため。
+    - 廃止された表記は[Vol.1の廃止されたローマ字曲名](#vol1-deprecated-romaji)を参照。
+    - その後、正式な英語訳へと更新され、広報担当の鼠が翻訳を手伝った。
 
 #### ある人の伝説 {#某人的傳說}
 
@@ -185,7 +191,7 @@ tags:
 
 #### 君が望む江湖の旅　最も奔放で醒めようとしない {#君所願兮江湖行-最是輕狂不願醒}
 
-- 西武林編で趙活が瑞笙と戦うときの戦闘BGM。
+- 武林盟戦で[趙活](/ja/people/characters/player)が[瑞笙](/ja/people/characters/special999)と戦うときの戦闘BGM。
 - 曲名は<EndIcon no="47">汗青書47：君が願いし、江湖の道</EndIcon>に由来する。
 - [Youtube - 【カッキョウデン】君が願う江湖行 最も奔放で醒めたくない - いたずらが生んだ狂曲 - 幽火の音楽解説](https://www.youtube.com/watch?v=0YSOu8BNfkw)
 - 2026年11月の活俠コンサートは、「君所願兮江湖行」と題して開催された。
@@ -394,7 +400,7 @@ tags:
 
 - 葉家の[魔王君臨予告編](https://www.youtube.com/watch?v=FRnzV4GRNd0)のプロモーション曲。
 - 曲名は、西武林の援軍である嵩山寺の十八銅人の台詞「我ら十八人が、お前たちの人生で最も険しい道となる！」から取られている。
-    - 公式コンサート「君所願兮江湖行」では、この曲の演奏中にこのゲーム画面の場面が映し出され、この由来が間接的に裏付けられた。
+    - 公式コンサート「君所願兮江湖行」では、この曲の演奏中にこのストーリー場面が映し出され、この由来が間接的に裏付けられた。
 - 当初は戦闘曲として予定されていたが、最終的に「千里絶えず進む」に差し替えられた。
 - [Youtube - 【カッキョウデン】- 最も険しい道 - 賀梅竹ルート更新！ 武術交流は背骨を打ち抜くためのもの？ - 幽火の音楽解説](https://www.youtube.com/watch?v=Cik5oX1oE1k)
 
@@ -491,6 +497,247 @@ tags:
 
 - 計22曲を演奏（うち「真夜中に君への手紙を送る」は異なるアレンジで2回演奏）。
 - 選外となった曲は計18曲。
+
+:::
+
+### 『活俠傳』スタジオ録音アルバムCD
+
+- コンサートの編曲を採用してスタジオで録音したアルバムで、2026年12月20日に初売り。
+
+::: details スタジオ録音アルバムCD収録曲
+
+<table>
+  <thead>
+    <tr>
+      <th>曲順</th>
+      <th>曲名</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>01</td>
+      <td>黄砂が雲を起こして飛び散る</td>
+    </tr>
+    <tr>
+      <td>02</td>
+      <td>青い山の昔の歌謡</td>
+    </tr>
+    <tr>
+      <td>03</td>
+      <td>真夜中に君への手紙を送る</td>
+    </tr>
+    <tr>
+      <td>04</td>
+      <td>帳中夢を守る人</td>
+    </tr>
+    <tr>
+      <td>05</td>
+      <td>乾坤の英雄を勅召する令</td>
+    </tr>
+    <tr>
+      <td>06</td>
+      <td>最も険しい道</td>
+    </tr>
+    <tr>
+      <td>07</td>
+      <td>戦令堂</td>
+    </tr>
+    <tr>
+      <td>08</td>
+      <td>君が望む江湖の旅　最も奔放で醒めようとしない</td>
+    </tr>
+    <tr>
+      <td>09</td>
+      <td>一呼百諾　西武林</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>ある人の伝説</td>
+    </tr>
+  </tbody>
+</table>
+
+- 計10曲を収録。
+
+- 未収録のコンサート演奏曲：
+    - いい芝居の開幕
+    - 毎日が正月のように楽しい
+    - 仙侶宮 哪吒令 龍は浅水に遊ぶ
+    - 青い山の新しい歌謡
+    - 熱気沸き立つ街角の人情
+    - 錦繍が歳月を織り、玄燭が心を照らす
+    - 謝幕の時分　雨の花が零れ落ちる
+    - 願わくは徳に配い、君が手を取りて共に歩まん
+    - 唐門の薪火　古より今へ
+    - 歴劫知侠気
+
+<table>
+  <thead>
+    <tr><th>役職</th><th>担当</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>企画制作</td><td>黒子娯楽有限公司</td></tr>
+    <tr><td>企画協力</td><td>原始鳥熊股份有限公司</td></tr>
+    <tr><td>アルバムプロデューサー</td><td>鄭嵩錞</td></tr>
+    <tr><td>編曲</td><td>王子豪、黄欣怡、何宜庭</td></tr>
+    <tr><td>指揮</td><td>王子豪</td></tr>
+    <tr><td>演奏</td><td>遊音交響楽団</td></tr>
+    <tr><td>録音エンジニアリング</td><td>黒子娯楽録音チーム</td></tr>
+    <tr><td>ポストプロダクション・ミキシング</td><td>紅維流星</td></tr>
+    <tr><td>音楽原作</td><td>TPOP Studio（幽火音楽スタジオ）</td></tr>
+  </tbody>
+</table>
+
+:::
+
+### Vol.1の廃止されたローマ字曲名 {#vol1-deprecated-romaji}
+
+::: details Vol.1の廃止されたローマ字曲目
+
+<table>
+  <thead>
+    <tr>
+      <th>No.</th>
+      <th>曲名</th>
+      <th>長さ</th>
+      <th>備考</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>ある人の伝説<br>Mou Ren De Chuan Shuo</td>
+      <td>4:13</td>
+      <td><MarkdownWrapper>[備考](#某人的傳說)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>春の花が咲き乱れて<br>Chun Nuan Hua Kai Cuo Yuan Yuan</td>
+      <td>1:37</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>喜びを尽くさん<br>De Yi Xu Jin Huan</td>
+      <td>2:40</td>
+      <td><MarkdownWrapper>[典故](#得意須盡歡)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>山中の良き歳月<br>Shan Zhong Hao Sui Yue</td>
+      <td>3:13</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>いい芝居の開幕<br>Hao Xi Kai Chang</td>
+      <td>2:27</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>君が望む江湖の旅　最も奔放で醒めようとしない<br>Jun Suo Yuan Zhi Jiang Hu Xing Zui Shi Qing Kuang Bu Yuan Xing</td>
+      <td>3:04</td>
+      <td><MarkdownWrapper>[備考](#君所願兮江湖行-最是輕狂不願醒)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>戦令堂<br>Zhan Ling Tang</td>
+      <td>4:13</td>
+      <td><MarkdownWrapper>[備考](#戰令堂)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>毎日が正月のように楽しい<br>Mei Tian Dou Huan Si Guo Nian</td>
+      <td>1:25</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>当ててごらん、無垢な心<br>Cai Cai Wu Cai Xin</td>
+      <td>3:00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>黄砂が雲を起こして飛び散る<br>Huang Sha Qi Yun Fei Yang</td>
+      <td>2:39</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>窓辺の影、灯火の奥深く<br>Chuang Ying Deng Shen Chu</td>
+      <td>1:01</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>晩鐘の音　千の灯の行進<br>Wan Zhong Sheng Qian Deng Xing</td>
+      <td>3:10</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>恐怖が君臨する<br>Kong Bu Jun Lin</td>
+      <td>3:29</td>
+      <td><MarkdownWrapper>[備考](#恐怖君臨)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>仙侶宮 哪吒令 龍は浅水に遊ぶ<br>Xian Lv Gong Ne Zha Ling Long You Qian Shui</td>
+      <td>2:51</td>
+      <td><MarkdownWrapper>[典故](#仙侶宮-哪吒令-龍遊淺水)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>歴劫知侠気<br>Li Jie Zhi Xia Qi</td>
+      <td>4:00</td>
+      <td><MarkdownWrapper>[備考](#歴劫知侠気)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>心を正して後に己を知る<br>Zheng Xin Er Hou Zhi Ji</td>
+      <td>3:41</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>吾往かん<br>Wu Wang Yi</td>
+      <td>2:59</td>
+      <td><MarkdownWrapper>[典故](#吾往矣)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>青い山の昔の歌謡<br>Qing Shan Jiu Ge Yao</td>
+      <td>3:08</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>真夜中に君への手紙を送る<br>Zi Ye Ji Jun Shu</td>
+      <td>2:54</td>
+      <td><MarkdownWrapper>[備考](#子夜寄君書)</MarkdownWrapper></td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>唐門の薪火　古より今へ<br>Tang Men Xin Huo Zi Gu Ru Jin</td>
+      <td>2:20</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>21</td>
+      <td>余生は慶ぶべし<br>Yu Sheng Ke Qing</td>
+      <td>2:47</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>22</td>
+      <td>謝幕の時分　雨の花が零れ落ちる<br>Xie Mu Shi Fen Yu Hua Ling Luo</td>
+      <td>3:27</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
 
 :::
 

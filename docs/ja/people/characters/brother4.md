@@ -186,6 +186,7 @@ aside: false
 -   四師兄の公用はいつも成り手が集まらない。買い出しの役目にかこつけて自分の仕入れ品を他人に運ばせ、後で高値で転売するからである。師兄弟全員がひと通り騙されてからは誰も引っかからなくなり、どうしようもない時は[趙活](/ja/people/characters/player)を押し出して急場をしのぐ。
 -   江陵へ[南宮世家](/ja/people/factions/nan-gong-family)の支援に赴いた際、言葉巧みに[南宮遠](/ja/people/characters/special101)の弱みを握り、南宮家で物を売る権利を手に入れた。
 -   貪欲ではあるが、家族や友人に対しては挺身して義侠心を発揮する。[趙活](/ja/people/characters/player)の助力で[晁和](/ja/people/characters/special208)から詐取した銭は、率先して[趙活](/ja/people/characters/player)に半分を与える。[小師妹](/ja/people/characters/girl0.md)が嫁ぐ際には金銭を惜しまず、自ら嫁資を調達し、婚礼を準備し、小師妹を盛大に嫁がせようとした。
+-   持っているのは秘笈だけではなく、あちこちから他人の宝刀や宝剣までくすねてくるが、[趙活](/ja/people/characters/player)は小剣しか装備できないため、四師兄の憎たらしさが十分に発揮されていない。[^6]
 
 ## 武功
 
@@ -208,6 +209,7 @@ aside: false
 [^3]: [問答集2024-08-18](/ja/other/qna/202408)
 [^4]: Facebook - [オリジナル鳥熊2023/3/24](https://www.facebook.com/photo.php?fbid=227827013104015&set=p.227827013104015&type=3)
 [^5]: Plurk－[鳥熊提供キャラクター設定図（俺正読公開）](https://www.plurk.com/p/3jhuxf1d64)
+[^6]: [Plurk](https://www.plurk.com/p/3jib0ylovh)
 
 ## ギャラリー
 
