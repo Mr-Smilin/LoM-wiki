@@ -28,6 +28,12 @@ tags:
 - [第一年十月](/event/guide/1-10)
 - [第一年十一月](/event/guide/1-11)
 - [第一年十二月](/event/guide/1-12)
+- [第二年一月](/event/guide/2-01)
+- [第二年二月](/event/guide/2-02)
+- [第二年三月](/event/guide/2-03)
+- [第二年四月](/event/guide/2-04)
+- [第二年五月](/event/guide/2-05)
+- [第二年六月](/event/guide/2-06)
 
 ## 重點事件攻略
 - [飛俠歸來](/event/detailed_description/4-02-2-飛俠歸來): 第三年一月臥雲崗事件如何拯救大師兄生命，及第四年讓他歸來的方法。
