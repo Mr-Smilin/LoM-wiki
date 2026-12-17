@@ -57,7 +57,7 @@ tags:
         <td>-</td>
         <td>沒有特殊效果，所以才是勇者</td>
         <td>與瑞笙決戰中獲得</td>
-    </tr>
+    </tr>    
     <tr>
         <td id = "不壞金身">不壞金身</td>
         <td>-</td>
@@ -107,6 +107,30 @@ tags:
         <td>夏侯蘭線接受傳功</td>
     </tr>
     <tr>
+        <td id = "石灰粉">石灰粉</td>
+        <td>0~1</td>
+        <td>
+            氣力20以上，備揍指令轉為「石灰粉」<br>
+            消耗20氣力，造成敵方「盲目」狀態，降低命中率<br>
+        </td>
+        <td>
+            <li>秘笈《江湖鬼蜮錄》</li>
+            <li>若有秘笈<MarkdownWrapper>[《五毒秘錄》](/system/books/book_3020)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper>時Lv+1</li>
+        </td>
+    </tr>
+    <tr>
+        <td id = "核棗釘">核棗釘</td>
+        <td>0~1</td>
+        <td>
+            氣力20以上，嘴攻指令轉為「核棗釘」<br>
+            消耗10氣力，造成敵方「核棗釘」狀態，一回合後造成暗器傷害<br>
+        </td>
+        <td>
+            <li>秘笈《江湖鬼蜮錄．續》</li>
+            <li>若有秘笈<MarkdownWrapper>[《五毒秘錄》](/system/books/book_3020)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper>時Lv+1</li>
+        </td>
+    </tr>
+    <tr>
         <td id = "額外暗器">額外暗器</td>
         <td>-</td>
         <td>捅人、暗器追加暗器（倒數3T）</td>
@@ -117,6 +141,16 @@ tags:
         <td>-</td>
         <td>捅人時附帶50%毒・麻累積值</td>
         <td>《五毒秘錄》LV10</td>
+    </tr>
+    <tr>
+        <td id = "粹毒">粹毒</td>
+        <td>0~1</td>
+        <td>
+            備揍時獲得「粹毒」狀態，增加下回合暗器效果<br>
+        </td>
+        <td>
+            <li>若有秘笈<MarkdownWrapper>[《五毒秘錄》](/system/books/book_3020)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper>時Lv+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "無影爪">無影爪</td>
@@ -146,7 +180,10 @@ tags:
         <td id = "苦惱拳">苦惱拳</td>
         <td>-</td>
         <td>當前心相低於平靜時，每1點提升1%攻擊力（最多33%）</td>
-        <td>《苦惱拳》LV5</td>
+        <td>
+            <li>《苦惱拳》LV5</li>
+            <li>若有秘笈<MarkdownWrapper>[《金鐘罩》](/system/books/book_1030)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper>時Lv+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "如意境">如意境</td>
@@ -361,37 +398,68 @@ tags:
             <li>根據等級，提升戰術類技能效果。</li>
             <li>影響劇情: 例如未達戰術5以上無法自組西武林盟等等</li>
         </td>
-        <td>《孫子兵法》+5<br>《楊家練兵操》+1<br>《歷戰血書》+1<br>《南宮武備論》+1<br>《蛇兔鷹猿搏》+1<br>《雪球教戰守則》+1<br>《點蒼棒法》+1<br>《八門鎖金刀》+1<br>《破金策》+2</td>
+        <td>
+            <li>《孫子兵法》+5</li>
+            <li>《楊家練兵操》+1</li>
+            <li>《歷戰血書》+1</li>
+            <li>《南宮武備論》+1</li>
+            <li>《蛇兔鷹猿搏》+1</li>
+            <li>《雪球教戰守則》+1</li>
+            <li>《點蒼棒法》+1</li>
+            <li>《八門鎖金刀》+1</li>
+            <li>《破金策》+2</li>
+            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper>時Lv+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "疾如風">疾如風</td>
         <td>-</td>
         <td>依據戰術LV提升輕功(每級+2 or 2%)</td>
-        <td>《逍遙遊腿法》<br>《流星劍譜》</td>
+        <td>
+            <li>《逍遙遊腿法》</li>
+            <li>《流星劍譜》</li>
+            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper>時Lv+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "徐如林">徐如林</td>
         <td>-</td>
         <td>根據戰術LV提升回氣量(每級+1)</td>
-        <td>《備急千金要方》<br>《傷寒雜病論》</td>
+        <td>
+            <li>《備急千金要方》</li>
+            <li>《傷寒雜病論》</li>
+            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper>時Lv+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "侵掠如火">侵掠如火</td>
         <td>-</td>
         <td>依據戰術LV提升攻擊(每級+0.02增傷)</td>
-        <td>《楊家練兵操》</td>
+        <td>
+            <li>《楊家練兵操》</li>
+            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper>時Lv+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "不動如山">不動如山</td>
         <td>-</td>
         <td>依據戰術LV提升防禦(每級+2%)</td>
-        <td>《南宮心法》<br>《南宮武備論》</td>
+        <td>
+            <li>《南宮心法》</li>
+            <li>《南宮武備論》</li>
+            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper>時Lv+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "難知如陰">難知如陰</td>
         <td>-</td>
         <td>依據戰術LV提升嘴力(每級+2%)</td>
-        <td>《歷戰血書》<br>《蛇兔鷹猿搏》<br>《點蒼棒法》</td>
+        <td>
+            <li>《歷戰血書》</li>
+            <li>《蛇兔鷹猿搏》</li>
+            <li>《點蒼棒法》</li>
+            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper>時Lv+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "戰術誘導">戰術誘導</td>
@@ -409,6 +477,18 @@ tags:
         <td>《全真劍法》<br>《手抄全真劍法》</td>
     </tr>
     <tr>
+        <td id = "金鐘罩">金鐘罩</td>
+        <td>1~5</td>
+        <td>
+            氣力20以上，備揍指令轉為「金鐘罩」<br>
+            消耗10氣力，獲得「護體氣罩」，依等級反彈一定百分比的敵方攻擊傷害
+        </td>
+        <td>
+            <li>秘笈《金鐘罩》</li>
+            <li>若有秘笈<MarkdownWrapper>[《金鐘罩》](/system/books/book_1030)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper>時Lv+1</li>
+        </td>
+    </tr>
+    <tr>
         <td id = "鐵布衫">鐵布衫</td>
         <td>1~5</td>
         <td>根據體力提升防禦</td>
@@ -418,13 +498,44 @@ tags:
         <td id = "點蒼快劍">點蒼快劍</td>
         <td>1~4</td>
         <td>根據輕功提升刀劍 (每級2%轉化率，最高8%)</td>
-        <td>《點蒼劍譜》<br>《雲裳劍法》</td>
+        <td>
+            <li>《點蒼劍譜》</li>
+            <li>《雲裳劍法》</li>
+            <li>若有秘笈<MarkdownWrapper>[《點蒼劍譜》](/system/books/book_2300)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper>時Lv+1</li>
+        </td>
+    </tr>
+    <tr>
+        <td id = "點破雲關">點破雲關</td>
+        <td>0~1</td>
+        <td>
+            連擊數＞2時，絕招變更為「點破雲關」。<br>
+            消耗12氣，由連擊數決定傷害。<br>
+            8連擊以上時清空連擊數。<br>
+        </td>
+        <td>
+            <li>《點蒼劍譜》</li>
+            <li>若有秘笈<MarkdownWrapper>[《點蒼劍譜》](/system/books/book_2300)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper>時Lv+1</li>
+        </td>
+    </tr>
+    <tr>
+        <td id = "行雲流水">行雲流水</td>
+        <td>?</td>
+        <td>
+            捅人命中時獲得狀態「行雲流水」。<br>
+            捅人指令變化為「追擊」，依輕功增加傷害。<br>
+        </td>
+        <td>
+            <li>若有秘笈<MarkdownWrapper>[《點蒼劍譜》](/system/books/book_2300)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper>時Lv+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "金剛腿">金剛腿</td>
         <td>1~5</td>
         <td>根據拳掌提升輕功、防禦(每級2%轉化率，最高10%)</td>
-        <td>《金剛腿》</td>
+        <td>
+            <li>《金剛腿》</li>
+            <li>若有秘笈<MarkdownWrapper>[《金鐘罩》](/system/books/book_1030)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper>時Lv+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "孟子曰">孟子曰</td>
