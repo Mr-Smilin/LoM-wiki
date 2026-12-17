@@ -115,7 +115,7 @@ tags:
         </td>
         <td>
             <li>秘笈《江湖鬼蜮錄》</li>
-            <li>若有秘笈<MarkdownWrapper>[《五毒秘錄》](/system/books/book_3020)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
+            <li>若有秘笈<MarkdownWrapper>[《五毒秘錄》](/system/books/book_3020)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
         </td>
     </tr>
     <tr>
@@ -127,7 +127,7 @@ tags:
         </td>
         <td>
             <li>秘笈《江湖鬼蜮錄．續》</li>
-            <li>若有秘笈<MarkdownWrapper>[《五毒秘錄》](/system/books/book_3020)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
+            <li>若有秘笈<MarkdownWrapper>[《五毒秘錄》](/system/books/book_3020)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
         </td>
     </tr>
     <tr>
@@ -149,7 +149,7 @@ tags:
             備揍時獲得「粹毒」狀態，增加下回合暗器效果<br>
         </td>
         <td>
-            <li>若有秘笈<MarkdownWrapper>[《五毒秘錄》](/system/books/book_3020)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
+            <li>若有秘笈<MarkdownWrapper>[《五毒秘錄》](/system/books/book_3020)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
         </td>
     </tr>
     <tr>
@@ -182,7 +182,7 @@ tags:
         <td>當前心相低於平靜時，每1點提升1%攻擊力（最多33%）</td>
         <td>
             <li>《苦惱拳》LV5</li>
-            <li>若有秘笈<MarkdownWrapper>[《金鐘罩》](/system/books/book_1030)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
+            <li>若有秘笈<MarkdownWrapper>[《金鐘罩》](/system/books/book_1030)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
         </td>
     </tr>
     <tr>
@@ -408,7 +408,7 @@ tags:
             <li>《點蒼棒法》+1</li>
             <li>《八門鎖金刀》+1</li>
             <li>《破金策》+2</li>
-            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
+            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
         </td>
     </tr>
     <tr>
@@ -418,7 +418,7 @@ tags:
         <td>
             <li>《逍遙遊腿法》</li>
             <li>《流星劍譜》</li>
-            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
+            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
         </td>
     </tr>
     <tr>
@@ -428,7 +428,7 @@ tags:
         <td>
             <li>《備急千金要方》</li>
             <li>《傷寒雜病論》</li>
-            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
+            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
         </td>
     </tr>
     <tr>
@@ -437,7 +437,7 @@ tags:
         <td>依據戰術LV提升攻擊(每級+0.02增傷)</td>
         <td>
             <li>《楊家練兵操》</li>
-            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
+            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
         </td>
     </tr>
     <tr>
@@ -447,7 +447,7 @@ tags:
         <td>
             <li>《南宮心法》</li>
             <li>《南宮武備論》</li>
-            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
+            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
         </td>
     </tr>
     <tr>
@@ -458,7 +458,7 @@ tags:
             <li>《歷戰血書》</li>
             <li>《蛇兔鷹猿搏》</li>
             <li>《點蒼棒法》</li>
-            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
+            <li>若有秘笈<MarkdownWrapper>[《歷戰血書》](/system/books/book_4010)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
         </td>
     </tr>
     <tr>
@@ -485,7 +485,7 @@ tags:
         </td>
         <td>
             <li>秘笈《金鐘罩》</li>
-            <li>若有秘笈<MarkdownWrapper>[《金鐘罩》](/system/books/book_1030)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
+            <li>若有秘笈<MarkdownWrapper>[《金鐘罩》](/system/books/book_1030)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
         </td>
     </tr>
     <tr>
@@ -501,7 +501,7 @@ tags:
         <td>
             <li>《點蒼劍譜》</li>
             <li>《雲裳劍法》</li>
-            <li>若有秘笈<MarkdownWrapper>[《點蒼劍譜》](/system/books/book_2300)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
+            <li>若有秘笈<MarkdownWrapper>[《點蒼劍譜》](/system/books/book_2300)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
         </td>
     </tr>
     <tr>
@@ -514,7 +514,7 @@ tags:
         </td>
         <td>
             <li>《點蒼劍譜》</li>
-            <li>若有秘笈<MarkdownWrapper>[《點蒼劍譜》](/system/books/book_2300)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
+            <li>若有秘笈<MarkdownWrapper>[《點蒼劍譜》](/system/books/book_2300)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
         </td>
     </tr>
     <tr>
@@ -525,7 +525,7 @@ tags:
             捅人指令變化為「追擊」，依輕功增加傷害。<br>
         </td>
         <td>
-            <li>若有秘笈<MarkdownWrapper>[《點蒼劍譜》](/system/books/book_2300)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
+            <li>若有秘笈<MarkdownWrapper>[《點蒼劍譜》](/system/books/book_2300)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
         </td>
     </tr>
     <tr>
@@ -534,7 +534,7 @@ tags:
         <td>根據拳掌提升輕功、防禦(每級2%轉化率，最高10%)</td>
         <td>
             <li>《金剛腿》</li>
-            <li>若有秘笈<MarkdownWrapper>[《金鐘罩》](/system/books/book_1030)</MarkdownWrapper>，則🚩<MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
+            <li>若有秘笈<MarkdownWrapper>[《金鐘罩》](/system/books/book_1030)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
         </td>
     </tr>
     <tr>
