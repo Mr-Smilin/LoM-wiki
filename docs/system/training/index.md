@@ -4751,7 +4751,7 @@ text: '六大派好感',
 		<td>基礎: 30</td>
 		<td>
             • 🚩瑞笙介入<br>
-            • 🚩聽三師兄講古次數≥3<br>
+            • 🚩<MarkdownWrapper>[聽江湖掌故](/event/simple/0-0-0-三師兄閒聊)</MarkdownWrapper>≥3<br>
         </td>
 		<td></td>
 	</tr>
