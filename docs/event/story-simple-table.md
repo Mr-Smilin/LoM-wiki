@@ -862,7 +862,7 @@ tags:
   <td style="text-align: center">上</td>
   <td style="text-align: center">
       <MarkdownWrapper>
-          Demo失魂醒轉<br>
+          [Demo失魂醒轉](/event/simple/3-11-1-Demo失魂醒轉)<br>
           [Demo四師兄閒聊](/event/simple/3-11-1-Demo四師兄閒聊)<br>
           Demo禁止打雜<br>
           Demo懷念師妹<br>
@@ -896,13 +896,15 @@ tags:
   <td rowspan = 4 style="text-align: center">十二</td>
   <td rowspan = 2 style="text-align: center">上</td>
   <td rowspan = 2 style="text-align: center">
-      Demo唐門例會<br>
-      Demo決戰市場<br>
-      Demo反攻飛石<br>
-      Demo送禮飛石<br>
-      Demo投靠魔教<br>
-      Demo特訓段考<br>
-      Demo後山之約<br>
+      <MarkdownWrapper>
+          Demo唐門例會<br>
+          Demo決戰市場<br>
+          Demo反攻飛石<br>
+          Demo送禮飛石<br>
+          Demo投靠魔教<br>
+          Demo特訓段考<br>
+          Demo後山之約<br>
+      </MarkdownWrapper>
   </td>
   <td colspan = 4 style="text-align: center">
       <MarkdownWrapper>
