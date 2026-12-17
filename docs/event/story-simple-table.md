@@ -22,7 +22,7 @@ tags:
       <MarkdownWrapper>[變心夢](/event/simple/0-0-0-變心夢)</MarkdownWrapper>
   </td>
   <td style="text-align: center">
-      三師兄閒聊
+      <MarkdownWrapper>[三師兄閒聊](/event/simple/0-0-0-三師兄閒聊)</MarkdownWrapper>
   </td>
   <td style="text-align: center">
       <MarkdownWrapper>[四師兄閒聊](/event/simple/0-0-0-四師兄閒聊)</MarkdownWrapper>
