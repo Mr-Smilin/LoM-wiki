@@ -21,7 +21,7 @@ tags:
     <tr>
         <td id = "唐門醜俠">唐門醜俠</td>
         <td>
-            <li><MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉)</MarkdownWrapper></li>
+            <li><MarkdownWrapper>[無可救藥線起始](/event/simple/3-11-1-Demo失魂醒轉#參數設定)</MarkdownWrapper></li>
             <li>招親被金烏上人偷襲成功，昏迷數月後獲得</li>
         </td>
     </tr>
