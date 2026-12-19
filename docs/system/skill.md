@@ -143,10 +143,10 @@ tags:
         <td>《五毒秘錄》LV10</td>
     </tr>
     <tr>
-        <td id = "粹毒">粹毒</td>
+        <td id = "淬毒">淬毒</td>
         <td>-</td>
         <td>
-            備揍時獲得「粹毒」狀態，增加下回合暗器效果<br>
+            備揍時獲得「淬毒」狀態，增加下回合暗器效果<br>
         </td>
         <td>
             <li>若有秘笈<MarkdownWrapper>[《五毒秘錄》](/system/books/book_3020)</MarkdownWrapper>，則🚩<MarkdownWrapper>[「無可救藥線」起始](/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>時+1</li>
