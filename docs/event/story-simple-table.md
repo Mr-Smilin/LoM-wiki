@@ -897,7 +897,7 @@ tags:
   <td rowspan = 2 style="text-align: center">上</td>
   <td rowspan = 2 style="text-align: center">
       <MarkdownWrapper>
-          Demo唐門例會<br>
+          [Demo唐門例會](/event/simple/3-12-1-Demo唐門例會)<br>
           [Demo決戰市場](/event/simple/3-12-1-Demo決戰市場)<br>
           Demo反攻飛石<br>
           Demo送禮飛石<br>
