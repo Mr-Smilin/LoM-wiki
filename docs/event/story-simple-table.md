@@ -898,8 +898,11 @@ tags:
   <td rowspan = 2 style="text-align: center">
       <MarkdownWrapper>
           [Demo唐門例會](/event/simple/3-12-1-Demo唐門例會)<br>
+          [Demo投靠魔教](/event/simple/3-12-1-Demo投靠魔教)<br>
+          [Demo反攻飛石幫](/event/simple/3-12-1-Demo反攻飛石幫)<br>
+          [Demo送禮飛石幫](/event/simple/3-12-1-Demo送禮飛石幫)<br>
           Demo特訓段考<br>
-          [Demo決戰市場](/event/simple/3-12-1-Demo決戰市場)<br>          
+          [Demo決戰菜市場](/event/simple/3-12-1-Demo決戰菜市場)<br>          
           Demo後山之約<br>
       </MarkdownWrapper>
   </td>
@@ -962,8 +965,10 @@ tags:
   <td rowspan = 3 style="text-align: center">一</td>
   <td style="text-align: center">上</td>
   <td style="text-align: center">
-      Demo唐門例會<br>
-      Demo通緝雲舟<br>
+      <MarkdownwWrapper>
+          [Demo唐門例會](/event/simple/3-12-1-Demo唐門例會)<br>
+          Demo通緝葉雲舟<br>
+      </MarkdownwWrapper>      
   </td>
   <td style="text-align: center">-</td>
   <td style="text-align: center">
