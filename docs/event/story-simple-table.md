@@ -898,11 +898,8 @@ tags:
   <td rowspan = 2 style="text-align: center">
       <MarkdownWrapper>
           [Demo唐門例會](/event/simple/3-12-1-Demo唐門例會)<br>
-          [Demo決戰市場](/event/simple/3-12-1-Demo決戰市場)<br>
-          Demo反攻飛石<br>
-          Demo送禮飛石<br>
-          Demo投靠魔教<br>
           Demo特訓段考<br>
+          [Demo決戰市場](/event/simple/3-12-1-Demo決戰市場)<br>          
           Demo後山之約<br>
       </MarkdownWrapper>
   </td>
