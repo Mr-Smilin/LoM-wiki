@@ -27,7 +27,7 @@ tags:
     </tr>
     <tr>
         <td id = "下作俠">下作俠</td>
-        <td>無可救藥線，打贏與大義分舵的菜市場決戰</td>
+        <td>無可救藥線，打贏<MarkdownWrapper>[與大義分舵的菜市場決戰](/event/simple/3-12-1-Demo決戰市場)</MarkdownWrapper></td>
     </tr>
     <tr>
         <td id = "鬼面郎中">鬼面郎中</td>
