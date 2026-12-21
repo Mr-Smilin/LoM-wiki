@@ -86,34 +86,34 @@ export function parseRequires(requires, fail = defaultFail) {
 
 // 比較符號：書頁寫半形，顯示成全形；搜尋時把打進來的全形換回半形，跟書頁的寫法比對
 const FULL_OPS = { ">=": "≧", "<=": "≦", "==": "＝", ">": "＞", "<": "＜" };
+const HALF_OPS = { "≧": ">=", "＞＝": ">=", "≦": "<=", "＜＝": "<=", "＝＝": "==", "＝": "==", "＞": ">", "＜": "<" };
+// 全形的比較符號，兩個字的寫在前面（「＞＝」整個換成「>=」）。秘笈列表標亮搜到的字時也用它找出要換的地方
+export const FULL_OP = /≧|＞＝|≦|＜＝|＝＝|＝|＞|＜/g;
 export const fullOps = (text) => text.replace(/>=|<=|==|>|</g, (op) => FULL_OPS[op]);
-export const halfOps = (text) =>
-    text
-        .replace(/≧|＞＝/g, ">=")
-        .replace(/≦|＜＝/g, "<=")
-        .replace(/＝＝|＝/g, "==")
-        .replace(/＞/g, ">")
-        .replace(/＜/g, "<");
+export const halfOps = (text) => text.replace(FULL_OP, (op) => HALF_OPS[op]);
 
 // 一組條件變成顯示用的字：同一項裡的「或」用「 或 」接起來
 const partsOf = (items, or) => items.map((alts) => alts.map(fullOps).join(` ${or} `));
 
-// 把 parseRequires 的結果排成一行一行（items 之間是且、[甲, 乙] 是或）：
+// 一項條件（[甲, 乙] 是或）變成幾段 [字, 是不是條件本身]，見下面 reqLineParts
+const altParts = (alts, or) => alts.flatMap((alt, i) => (i ? [[` ${or} `, false]] : []).concat([[fullOps(alt), true]]));
+
+// 把 parseRequires 的結果排成一行一行（items 之間是且、[甲, 乙] 是或），秘笈列表用：
 //   只有一組「或」：分行、中間夾一行「或」；跟其他條件寫在一起：同一行寫「甲 或 乙」，才分得出哪幾個是或
 //   各級不同：一級一行「LV2～3：學問≧30」
-export function reqLines(requires, or = "或") {
+// 每行是幾段 [字, 是不是條件本身]：搜尋只比對條件本身，「或」「、」「LV2～3：」是排版的字，標亮搜到的字時跳過
+export function reqLineParts(requires, or = "或") {
     const lines = [];
     for (const { level, items } of requires) {
-        const parts = partsOf(items, or);
         if (level) {
-            lines.push(`${level}：${parts.join("、")}`);
+            lines.push([[`${level}：`, false], ...items.flatMap((alts, i) => (i ? [["、", false]] : []).concat(altParts(alts, or)))]);
         } else if (items.length === 1 && items[0].length > 1) {
             items[0].forEach((alt, i) => {
-                if (i) lines.push(or);
-                lines.push(fullOps(alt));
+                if (i) lines.push([[or, false]]);
+                lines.push([[fullOps(alt), true]]);
             });
         } else {
-            lines.push(...parts);
+            lines.push(...items.map((alts) => altParts(alts, or)));
         }
     }
     return lines;

@@ -15,11 +15,12 @@
   按了在書名右邊多一欄，開關記在瀏覽器裡（同〈人物列表〉的圖案／列表）；搜尋的字只在獲得方式裡對到時，這欄自動出現。
 
   搜尋：空格分隔的每個詞都要符合（比對書名、種類、素質、天賦、條件、獲得方式）。
+  搜到的字標亮黃底（同〈生死簿〉），只標上面這幾樣：武學點、價格、素質後面的數值、條件裡的「或」不比對，也不標。
   條件的比較符號：書頁寫半形（>= <= > < ==），表格上顯示成全形（≧ ≦ ＞ ＜ ＝）；搜尋打哪一種都找得到。
   表格自己一個捲動區（約一個畫面高）：表頭黏在上面、書名欄黏在左邊；比畫面寬時上方提示可以左右滑。
 -->
 <template>
-  <div class="bk-list">
+  <div ref="root" class="bk-list">
     <div class="bk-search">
       <input
         v-model="query"
@@ -118,13 +119,13 @@
               <td class="bk-namecol">
                 <a class="bk-name" :href="row.href">
                   <span class="bk-icon" :style="iconBack" aria-hidden="true"><img :src="row.icon" alt="" loading="lazy" decoding="async" /></span>
-                  <span>{{ row.title }}</span>
+                  <span class="bk-hl">{{ row.title }}</span>
                 </a>
               </td>
               <td v-if="sourceShown" class="bk-srccol">
-                <div class="bk-src"><slot :name="`src-${row.no}`" /></div>
+                <div class="bk-src bk-hl"><slot :name="`src-${row.no}`" /></div>
               </td>
-              <td>{{ row.kind }}</td>
+              <td class="bk-hl">{{ row.kind }}</td>
               <td>
                 <div class="bk-stack">
                   <span
@@ -132,7 +133,7 @@
                     :key="name"
                     class="bk-tag"
                     :class="{ 'bk-neg': typeof value === 'number' && value < 0, 'bk-on': name === stat }"
-                  >{{ name }}{{ signed(value) }}</span>
+                  ><span class="bk-hl">{{ name }}</span>{{ signed(value) }}</span>
                 </div>
               </td>
               <td>
@@ -140,13 +141,13 @@
                   <span
                     v-for="name in row.talents"
                     :key="name"
-                    class="bk-tag bk-talent"
+                    class="bk-tag bk-talent bk-hl"
                     :class="{ 'bk-on': talent && name.startsWith(talent) }"
                   >{{ name }}</span>
                 </div>
               </td>
               <td class="bk-req">
-                <span v-for="(line, i) in row.reqLines" :key="i" class="bk-reqline">{{ line }}</span>
+                <span v-for="(line, i) in row.reqLines" :key="i" class="bk-reqline"><span v-for="([text, cond], j) in line" :key="j" :class="{ 'bk-hl': cond }">{{ text }}</span></span>
               </td>
               <td class="bk-num">{{ row.points }}</td>
               <td class="bk-num">{{ row.price }}</td>
@@ -165,7 +166,7 @@ import { ref, computed, watch, nextTick, onMounted, onBeforeUnmount, useSlots } 
 import { useData, withBase } from 'vitepress'
 import { data as BOOKS } from '../../data/books.data.mjs'
 import { itemIconSrc, itemIconBack } from '../../script/itemIcon'
-import { halfOps, reqLines } from '../../script/bookRequires'
+import { FULL_OP, halfOps, reqLineParts } from '../../script/bookRequires'
 import BTableSortIcon from '../bootstrap-vue/table-child/BTableSortIcon.vue'
 
 const props = defineProps({
@@ -212,7 +213,7 @@ const rows = computed(() => (BOOKS[localeIndex.value] || BOOKS.root).map(book =>
   href: withBase(book.url),
   icon: itemIconSrc('book', book.no),
   priceNum: typeof book.price === 'number' ? book.price : parseInt(book.price, 10),
-  reqLines: reqLines(book.requires, t.value.or),
+  reqLines: reqLineParts(book.requires, t.value.or),
   // 搜尋只比對條件本身，不含顯示用的「或」和等級
   haystack: [book.title, book.kind, ...book.bonus.map(([name]) => name), ...book.talents, ...book.requires.flatMap(group => group.items.flat())].join(' ').toLowerCase(),
   // 獲得方式跟搜尋的字一樣把全形比較符號換成半形，打「≧」才對得到書頁寫的「≧」
@@ -320,6 +321,98 @@ onMounted(() => {
 onBeforeUnmount(() => observer?.disconnect())
 // 篩選後、獲得方式欄開關後欄寬會變，重算一次
 watch([shownRows, sourceShown], () => nextTick(updateScroll))
+//#endregion
+
+//#region 標亮搜到的字：同〈生死簿〉用瀏覽器的 CSS Custom Highlight API，只告訴瀏覽器哪幾段字要上色、不改表格內容
+// （獲得方式欄裡的連結、頭像、防雷是元件產生的，把字切開包 <mark> 會跟 Vue 打架）。
+// 不支援的舊瀏覽器只是沒顏色，篩選照常。顏色在最下面沒有 scoped 的 <style>
+const HIT = 'bk-hit'
+const root = ref(null)
+
+// 畫面上的字換成搜尋比對用的寫法（小寫、全形比較符號換半形），並記下換完的每個字來自原文的哪一段：
+// 「≧」一個字會換成「>=」兩個字，搜到的位置要對回畫面上的字才標得準
+function searchForm(text) {
+  let out = ''
+  const from = []
+  const to = []
+  const push = (s, start, end) => {
+    for (let k = 0; k < s.length; k++) {
+      out += s[k]
+      from.push(start)
+      to.push(end)
+    }
+  }
+  let i = 0
+  for (const m of text.matchAll(FULL_OP)) {
+    for (; i < m.index; i++) push(text[i].toLowerCase(), i, i + 1)
+    push(halfOps(m[0]), i, i + m[0].length)
+    i += m[0].length
+  }
+  for (; i < text.length; i++) push(text[i].toLowerCase(), i, i + 1)
+  return { out, from, to }
+}
+
+// 只在搜尋會比對的地方找（模板裡標了 bk-hl 的：書名、種類、素質名稱、天賦、條件本身、獲得方式），
+// 武學點、價格、素質的數值、條件的「或」不標，不然搜「30」連價格 300 也會亮，看起來像是符合的原因
+function markHits() {
+  if (!window.CSS?.highlights || typeof Highlight !== 'function') return
+  const keys = terms.value
+  if (!keys.length || !root.value) {
+    CSS.highlights.delete(HIT)
+    return
+  }
+  const hits = new Highlight()
+  for (const area of root.value.querySelectorAll('tbody .bk-hl')) {
+    // 一個地方裡的字串起來找（搜尋也是比對整段），再對回各段文字：獲得方式裡跨連結的詞也標得到
+    const walker = document.createTreeWalker(area, NodeFilter.SHOW_TEXT)
+    const parts = []
+    let text = ''
+    for (let node; (node = walker.nextNode()); ) {
+      parts.push([node, text.length])
+      text += node.data
+    }
+    const { out, from, to } = searchForm(text)
+    // 第 pos 個字落在哪段文字的第幾個字；結尾要找「pos 在這段之後」的那段，不然會落到下一段的開頭
+    const locate = (pos, isEnd) => {
+      for (let n = parts.length - 1; n >= 0; n--) {
+        const [node, start] = parts[n]
+        if (isEnd ? pos > start : pos >= start) return [node, Math.min(pos - start, node.data.length)]
+      }
+    }
+    for (const key of keys) {
+      for (let at = out.indexOf(key); at > -1; at = out.indexOf(key, at + key.length)) {
+        const range = new Range()
+        range.setStart(...locate(from[at], false))
+        range.setEnd(...locate(to[at + key.length - 1], true))
+        hits.add(range)
+      }
+    }
+  }
+  CSS.highlights.set(HIT, hits)
+}
+
+// 搜尋的字變了、表格重畫了（篩選、排序、開關獲得方式欄、防雷元件掛載後才產生字）都重標一次；
+// 同一個畫面更新裡的變動併成一次
+let frame = 0
+function scheduleMark() {
+  if (!frame) frame = requestAnimationFrame(() => {
+    frame = 0
+    markHits()
+  })
+}
+watch(terms, scheduleMark)
+
+let mutations = null
+onMounted(() => {
+  mutations = new MutationObserver(scheduleMark)
+  mutations.observe(root.value, { childList: true, subtree: true, characterData: true })
+})
+onBeforeUnmount(() => {
+  mutations?.disconnect()
+  cancelAnimationFrame(frame)
+  // 標亮的登記是整個網站共用的，換頁時要拿掉
+  if (window.CSS?.highlights) CSS.highlights.delete(HIT)
+})
 //#endregion
 </script>
 
@@ -708,5 +801,22 @@ th.bk-namecol {
   .bk-table td.bk-srccol {
     min-width: 11.5em;
   }
+}
+</style>
+
+<!--
+  搜到的字標亮（程式在 markHits）：同〈生死簿〉亮黃底，跟瀏覽器的頁內尋找一樣；深色主題也用黃底、字改深色。
+  不加 scoped：獲得方式欄的內容是列表頁傳進來的（slot），scoped 的選擇器套不到；選擇器限定在 .bk-list 裡。
+  防雷的遮罩疊在字上面，沒翻開前看不到標亮，不會漏雷
+-->
+<style>
+.bk-list ::highlight(bk-hit) {
+  background-color: #fde047;
+  color: #1f1f1f;
+}
+
+.dark .bk-list ::highlight(bk-hit) {
+  background-color: #facc15;
+  color: #1b1b1f;
 }
 </style>
