@@ -943,7 +943,9 @@ tags:
 <tr>
   <td style="text-align: center">下</td>
   <td style="text-align: center">
-      Demo小師妹回訪
+      <MarkdownWrapper>
+          [Demo小師妹回訪](/event/simple/3-12-3-Demo小師妹回訪)<br>
+      </MarkdownWrapper>      
   </td>
   <td style="text-align: center">-</td>
   <td style="text-align: center">
