@@ -167,6 +167,7 @@ import { useData, withBase } from 'vitepress'
 import { data as BOOKS } from '../../data/books.data.mjs'
 import { itemIconSrc, itemIconBack } from '../../script/itemIcon'
 import { FULL_OP, halfOps, reqLineParts } from '../../script/bookRequires'
+import { canHighlight, searchForm, findRanges, setHighlight, clearHighlight } from '../../script/textHighlight'
 import BTableSortIcon from '../bootstrap-vue/table-child/BTableSortIcon.vue'
 
 const props = defineProps({
@@ -323,72 +324,20 @@ onBeforeUnmount(() => observer?.disconnect())
 watch([shownRows, sourceShown], () => nextTick(updateScroll))
 //#endregion
 
-//#region 標亮搜到的字：同〈生死簿〉用瀏覽器的 CSS Custom Highlight API，只告訴瀏覽器哪幾段字要上色、不改表格內容
-// （獲得方式欄裡的連結、頭像、防雷是元件產生的，把字切開包 <mark> 會跟 Vue 打架）。
-// 不支援的舊瀏覽器只是沒顏色，篩選照常。顏色在最下面沒有 scoped 的 <style>
+//#region 標亮搜到的字：跟〈生死簿〉共用 script/textHighlight.js（做法、顏色的說明在那裡）
 const HIT = 'bk-hit'
 const root = ref(null)
 
-// 畫面上的字換成搜尋比對用的寫法（小寫、全形比較符號換半形），並記下換完的每個字來自原文的哪一段：
-// 「≧」一個字會換成「>=」兩個字，搜到的位置要對回畫面上的字才標得準
-function searchForm(text) {
-  let out = ''
-  const from = []
-  const to = []
-  const push = (s, start, end) => {
-    for (let k = 0; k < s.length; k++) {
-      out += s[k]
-      from.push(start)
-      to.push(end)
-    }
-  }
-  let i = 0
-  for (const m of text.matchAll(FULL_OP)) {
-    for (; i < m.index; i++) push(text[i].toLowerCase(), i, i + 1)
-    push(halfOps(m[0]), i, i + m[0].length)
-    i += m[0].length
-  }
-  for (; i < text.length; i++) push(text[i].toLowerCase(), i, i + 1)
-  return { out, from, to }
-}
+// 比對用的寫法跟搜尋一樣：小寫、全形比較符號換半形
+const toForm = (text) => searchForm(text, FULL_OP, halfOps)
 
 // 只在搜尋會比對的地方找（模板裡標了 bk-hl 的：書名、種類、素質名稱、天賦、條件本身、獲得方式），
 // 武學點、價格、素質的數值、條件的「或」不標，不然搜「30」連價格 300 也會亮，看起來像是符合的原因
 function markHits() {
-  if (!window.CSS?.highlights || typeof Highlight !== 'function') return
+  if (!canHighlight()) return
   const keys = terms.value
-  if (!keys.length || !root.value) {
-    CSS.highlights.delete(HIT)
-    return
-  }
-  const hits = new Highlight()
-  for (const area of root.value.querySelectorAll('tbody .bk-hl')) {
-    // 一個地方裡的字串起來找（搜尋也是比對整段），再對回各段文字：獲得方式裡跨連結的詞也標得到
-    const walker = document.createTreeWalker(area, NodeFilter.SHOW_TEXT)
-    const parts = []
-    let text = ''
-    for (let node; (node = walker.nextNode()); ) {
-      parts.push([node, text.length])
-      text += node.data
-    }
-    const { out, from, to } = searchForm(text)
-    // 第 pos 個字落在哪段文字的第幾個字；結尾要找「pos 在這段之後」的那段，不然會落到下一段的開頭
-    const locate = (pos, isEnd) => {
-      for (let n = parts.length - 1; n >= 0; n--) {
-        const [node, start] = parts[n]
-        if (isEnd ? pos > start : pos >= start) return [node, Math.min(pos - start, node.data.length)]
-      }
-    }
-    for (const key of keys) {
-      for (let at = out.indexOf(key); at > -1; at = out.indexOf(key, at + key.length)) {
-        const range = new Range()
-        range.setStart(...locate(from[at], false))
-        range.setEnd(...locate(to[at + key.length - 1], true))
-        hits.add(range)
-      }
-    }
-  }
-  CSS.highlights.set(HIT, hits)
+  if (!keys.length || !root.value) return clearHighlight(HIT)
+  setHighlight(HIT, [...root.value.querySelectorAll('tbody .bk-hl')].flatMap((area) => findRanges(area, keys, toForm)))
 }
 
 // 搜尋的字變了、表格重畫了（篩選、排序、開關獲得方式欄、防雷元件掛載後才產生字）都重標一次；
@@ -411,7 +360,7 @@ onBeforeUnmount(() => {
   mutations?.disconnect()
   cancelAnimationFrame(frame)
   // 標亮的登記是整個網站共用的，換頁時要拿掉
-  if (window.CSS?.highlights) CSS.highlights.delete(HIT)
+  clearHighlight(HIT)
 })
 //#endregion
 </script>
@@ -801,22 +750,5 @@ th.bk-namecol {
   .bk-table td.bk-srccol {
     min-width: 11.5em;
   }
-}
-</style>
-
-<!--
-  搜到的字標亮（程式在 markHits）：同〈生死簿〉亮黃底，跟瀏覽器的頁內尋找一樣；深色主題也用黃底、字改深色。
-  不加 scoped：獲得方式欄的內容是列表頁傳進來的（slot），scoped 的選擇器套不到；選擇器限定在 .bk-list 裡。
-  防雷的遮罩疊在字上面，沒翻開前看不到標亮，不會漏雷
--->
-<style>
-.bk-list ::highlight(bk-hit) {
-  background-color: #fde047;
-  color: #1f1f1f;
-}
-
-.dark .bk-list ::highlight(bk-hit) {
-  background-color: #facc15;
-  color: #1b1b1f;
 }
 </style>

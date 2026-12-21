@@ -2540,6 +2540,8 @@ tags:
 <script setup>
 // 生死簿列表的小功能，只在這頁用。
 import { onMounted, onUnmounted } from 'vue'
+// 標亮搜到的字跟〈秘笈列表〉共用。路徑要從網站根目錄寫（/.vitepress/…）：簡中頁會產生在 zh-hans/ 底下，相對路徑會差一層
+import { findRanges, setHighlight, clearHighlight } from '/.vitepress/theme/script/textHighlight.js'
 
 // 網址帶 #生死簿-No.N 時，把那一列放到固定的搜尋列下面。
 // 格子裡用 <MarkdownWrapper> 寫的字（事件連結、防雷、刪除線）要等瀏覽器掛載後才長出來，版面會跟著變，
@@ -2586,7 +2588,7 @@ onMounted(() => {
 onUnmounted(() => {
   window.removeEventListener('hashchange', onHashChange)
   // 標亮的登記是整個網站共用的，換頁時要拿掉
-  if (window.CSS?.highlights) CSS.highlights.delete('bd-hit')
+  clearHighlight('bd-hit')
 })
 
 // 「跳到」選單：點了一段就收起來（<details> 本身不會自己關）
@@ -2638,42 +2640,11 @@ function filterRows(list, query) {
   markKeys(list, keys)
 }
 
-// 標亮搜到的字：用瀏覽器的 CSS Custom Highlight API，只告訴瀏覽器哪幾段字要上色，不改頁面內容，
-// 格子裡的連結、角色圖示、防雷都是 Vue 元件產生的，把字切開包 <mark> 會跟 Vue 打架。
-// 不支援的舊瀏覽器只是沒顏色，篩選照常。顏色在下面 <style> 的 ::highlight(bd-hit)
+// 標亮搜到的字（做法、顏色的說明在 script/textHighlight.js）：每一列分開找，
+// 整列的字串起來找（篩選也是比整列），跨元件的詞（角色圖示裡的名字接著外面的字）也標得到
 function markKeys(list, keys) {
-  if (!window.CSS?.highlights || typeof Highlight !== 'function') return
-  const ranges = []
-  if (keys.length) {
-    for (const row of list.querySelectorAll('tbody tr:not([hidden])')) {
-      // 整列的字串起來找（篩選也是比整列），再對回各段文字：
-      // 跨元件的詞（角色圖示裡的名字接著外面的字）也標得到
-      const walker = document.createTreeWalker(row, NodeFilter.SHOW_TEXT)
-      const parts = []
-      let text = ''
-      for (let node; (node = walker.nextNode()); ) {
-        parts.push([node, text.length])
-        text += node.data
-      }
-      const lower = text.toLowerCase()
-      // 第 pos 個字落在哪段文字的第幾個字；結尾要找「pos 在這段之後」的那段，不然會落到下一段的開頭
-      const locate = (pos, isEnd) => {
-        for (let i = parts.length - 1; i >= 0; i--) {
-          const [node, start] = parts[i]
-          if (isEnd ? pos > start : pos >= start) return [node, Math.min(pos - start, node.data.length)]
-        }
-      }
-      for (const key of keys) {
-        for (let at = lower.indexOf(key); at > -1; at = lower.indexOf(key, at + key.length)) {
-          const range = new Range()
-          range.setStart(...locate(at, false))
-          range.setEnd(...locate(at + key.length, true))
-          ranges.push(range)
-        }
-      }
-    }
-  }
-  CSS.highlights.set('bd-hit', new Highlight(...ranges))
+  const rows = keys.length ? [...list.querySelectorAll('tbody tr:not([hidden])')] : []
+  setHighlight('bd-hit', rows.flatMap((row) => findRanges(row, keys)))
 }
 </script>
 
@@ -2714,10 +2685,6 @@ function markKeys(list, keys) {
 }
 /* 被搜尋篩掉的列：卡片、表格列都有自己的 display，要蓋過去 */
 .vp-doc .badend-list tbody tr[hidden] { display: none !important; }
-/* 搜到的字標亮（程式在 markKeys）：亮黃底，跟瀏覽器的頁內尋找一樣；深色主題也用黃底、字改深色。
-   防雷的灰色遮罩疊在字上面，沒翻開前看不到標亮，不會漏雷 */
-.vp-doc .badend-list ::highlight(bd-hit) { background-color: #fde047; color: #1f1f1f; }
-.dark .vp-doc .badend-list ::highlight(bd-hit) { background-color: #facc15; color: #1b1b1f; }
 /* 格子裡直接寫的 <li> 沒有 <ul> 包著，項目符號會壓到表格的格線、跑到卡片外面 */
 .vp-doc .badend-list td > li { margin-left: 1.1em; }
 /* 搜尋框有字時（placeholder 不顯示）「跳到」換成「清除」：搜尋中要跳的列多半被藏起來了，跳了也沒用 */

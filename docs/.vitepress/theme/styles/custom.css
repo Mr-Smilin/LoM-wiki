@@ -9,6 +9,20 @@
     padding: .25rem;
 }
 
+/* 搜尋時標亮搜到的字（程式在 script/textHighlight.js）：亮黃底，跟瀏覽器的頁內尋找一樣；深色主題也用黃底、字改深色。
+   bk-hit 是〈秘笈列表〉、bd-hit 是〈生死簿〉；名稱各頁自己取，這裡加上才有顏色 */
+::highlight(bk-hit),
+::highlight(bd-hit) {
+    background-color: #fde047;
+    color: #1f1f1f;
+}
+
+.dark ::highlight(bk-hit),
+.dark ::highlight(bd-hit) {
+    background-color: #facc15;
+    color: #1b1b1f;
+}
+
 @media screen and (min-width: 960px) {
     .guide-page .has-sidebar,
     .guide-page .VPSidebar{
