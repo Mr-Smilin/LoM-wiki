@@ -627,7 +627,7 @@ docs/public/images/items/${type}s/item_${type}_${no}.webp
 
 ## BookList 秘笈列表
 
-[秘笈列表](/system/books/)的比較表：可以搜尋、照種類／素質／天賦篩選、照武學點與價格排序。
+[秘笈列表](/system/books/)的比較表：可以搜尋（搜到的字會標亮黃底）、照種類／素質／天賦篩選、照武學點與價格排序。
 
 資料不寫在列表頁，建置時從每本書頁（`docs/system/books/book_代號.md`）開頭的 `book:` 收集。  
 **改秘笈資料改那本書頁開頭就好；新增秘笈只要新增書頁、開頭寫 `book:`，列表會自動多一列。**
