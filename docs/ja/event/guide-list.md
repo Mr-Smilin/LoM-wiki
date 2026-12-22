@@ -28,6 +28,12 @@ tags:
 - [1年目10月](/ja/event/guide/1-10)
 - [1年目11月](/ja/event/guide/1-11)
 - [1年目12月](/ja/event/guide/1-12)
+- [2年目1月](/ja/event/guide/2-01)
+- [2年目2月](/ja/event/guide/2-02)
+- [2年目3月](/ja/event/guide/2-03)
+- [2年目4月](/ja/event/guide/2-04)
+- [2年目5月](/ja/event/guide/2-05)
+- [2年目6月](/ja/event/guide/2-06)
 
 ## 重要イベント攻略
 - [飛侠の帰還](/ja/event/detailed_description/4-02-2-飛俠歸來): 3年目1月の臥雲崗イベントで大師兄の命を救う手順、および4年目に帰還させる方法。

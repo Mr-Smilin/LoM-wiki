@@ -103,6 +103,30 @@ tags:
         <td>夏侯蘭ルートで内功伝授を受け入れる</td>
     </tr>
     <tr>
+        <td id = "石灰粉">石灰粉</td>
+        <td>-</td>
+        <td>
+            気20以上のとき、防御コマンドが「石灰粉」に変わる。<br>
+            気を10消費し、敵を「盲目」状態にして命中率を下げる。
+        </td>
+        <td>
+            <li>秘笈<MarkdownWrapper>[《江湖鬼蜮録》](/ja/system/books/book_8005)</MarkdownWrapper></li>
+            <li>秘笈<MarkdownWrapper>[《五毒秘録》](/ja/system/books/book_3020)</MarkdownWrapper>を持っていれば、🚩<MarkdownWrapper>[救いようのないルートの開始時](/ja/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>に+1</li>
+        </td>
+    </tr>
+    <tr>
+        <td id = "核棗釘">棗種矢</td>
+        <td>-</td>
+        <td>
+            気20以上のとき、口功コマンドが「棗種矢」に変わる。<br>
+            気を10消費し、敵を「棗種矢」状態にして、1ターン後に暗器ダメージを与える。
+        </td>
+        <td>
+            <li>秘笈<MarkdownWrapper>[《江湖鬼蜮録・続》](/ja/system/books/book_8006)</MarkdownWrapper></li>
+            <li>秘笈<MarkdownWrapper>[《五毒秘録》](/ja/system/books/book_3020)</MarkdownWrapper>を持っていれば、🚩<MarkdownWrapper>[救いようのないルートの開始時](/ja/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>に+1</li>
+        </td>
+    </tr>
+    <tr>
         <td id = "額外暗器">追加暗器</td>
         <td>-</td>
         <td>攻撃・暗器に追加暗器を追加（カウントダウン3T）</td>
@@ -113,6 +137,16 @@ tags:
         <td>-</td>
         <td>攻撃時に毒・麻蓄積値を50%附帯</td>
         <td><MarkdownWrapper>[《五毒秘録》](/ja/system/books/book_3020)</MarkdownWrapper>LV10</td>
+    </tr>
+    <tr>
+        <td id = "淬毒">淬毒</td>
+        <td>-</td>
+        <td>
+            防御すると「淬毒」状態になり、次のターンの暗器の効果が上がる。
+        </td>
+        <td>
+            <li>秘笈<MarkdownWrapper>[《五毒秘録》](/ja/system/books/book_3020)</MarkdownWrapper>を持っていれば、🚩<MarkdownWrapper>[救いようのないルートの開始時](/ja/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>に+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "無影爪">無影爪</td>
@@ -142,7 +176,10 @@ tags:
         <td id = "苦悩拳">苦悩拳</td>
         <td>-</td>
         <td>現在の心相が平静未満の時、1ポイントごとに攻撃力を1%上昇（最大33%）</td>
-        <td><MarkdownWrapper>[《苦悩拳》](/ja/system/books/book_3000)</MarkdownWrapper>LV5</td>
+        <td>
+            <li><MarkdownWrapper>[《苦悩拳》](/ja/system/books/book_3000)</MarkdownWrapper>LV5</li>
+            <li>秘笈<MarkdownWrapper>[《金鐘罩》](/ja/system/books/book_1030)</MarkdownWrapper>を持っていれば、🚩<MarkdownWrapper>[救いようのないルートの開始時](/ja/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>に+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "如意境">如意境</td>
@@ -216,7 +253,7 @@ tags:
 <br>シナリオ分岐に影響</td>
         <td>▲秘笈<MarkdownWrapper>[《五毒秘録》](/ja/system/books/book_3020)</MarkdownWrapper><MarkdownWrapper>[《温陽活血符》](/ja/system/books/book_8100)</MarkdownWrapper><MarkdownWrapper>[《備急千金要方》](/ja/system/books/book_8101)</MarkdownWrapper><MarkdownWrapper>[《傷寒雑病論》](/ja/system/books/book_8102)</MarkdownWrapper><MarkdownWrapper>[《太平聖恵方》](/ja/system/books/book_8106)</MarkdownWrapper><MarkdownWrapper>[《南宮武備論》](/ja/system/books/book_8010)</MarkdownWrapper><MarkdownWrapper>[《唐門薬典》](/ja/system/books/book_8104)</MarkdownWrapper><MarkdownWrapper>[《八仙指》](/ja/system/books/book_6012)</MarkdownWrapper><MarkdownWrapper>[《難経》](/ja/system/books/book_8107)</MarkdownWrapper>
 <br>▲1年南宮寿宴ギフト選択で唐布衣の提議を選択。<MarkdownWrapper>[唐錚](/ja/people/characters/brother2)</MarkdownWrapper>好感度3星以上・医術なし、千金方で働く
-<br>▲2年不留学千面人イベント（医術Lv1またはLv2が必要）</td>
+<br>▲2年不留学千面人イベント（医術LV1またはLV2が必要）</td>
     </tr>
     <tr>
         <td id = "暗箭傷人">暗矢傷人</td>
@@ -334,7 +371,7 @@ tags:
     <tr>
         <td id = "焚心火印">焚心火印</td>
         <td>1~3</td>
-        <td>lv3:属性が陽の時、毎ターン自分の毒蓄積+80、追加気+20(老陽時は効果強化、テストで+30)</td>
+        <td>LV3:属性が陽の時、毎ターン自分の毒蓄積+80、追加気+20(老陽時は効果強化、テストで+30)</td>
         <td><MarkdownWrapper>[《焚心火印》](/ja/system/books/book_7009)</MarkdownWrapper></td>
     </tr>
     <tr>
@@ -344,37 +381,68 @@ tags:
             <li>レベルに応じて、戦術系技能の効果が上がる。</li>
             <li>シナリオに影響する: 戦術5未満だと西武林盟を自分で組めない、など。</li>
         </td>
-        <td><MarkdownWrapper>[《孫子兵法》](/ja/system/books/book_8001)</MarkdownWrapper>+5<br><MarkdownWrapper>[《楊家練兵操》](/ja/system/books/book_7004)</MarkdownWrapper>+1<br><MarkdownWrapper>[《歴戦血書》](/ja/system/books/book_4010)</MarkdownWrapper>+1<br><MarkdownWrapper>[《南宮武備論》](/ja/system/books/book_8010)</MarkdownWrapper>+1<br><MarkdownWrapper>[《蛇兎鷹猿搏》](/ja/system/books/book_4003)</MarkdownWrapper>+1<br><MarkdownWrapper>[《雪球教戦守則》](/ja/system/books/book_8003)</MarkdownWrapper>+1<br><MarkdownWrapper>[《点蒼棒法》](/ja/system/books/book_2303)</MarkdownWrapper>+1<br><MarkdownWrapper>[《八門鎖金刀》](/ja/system/books/book_2008)</MarkdownWrapper>+1<br><MarkdownWrapper>[《破金策》](/ja/system/books/book_8002)</MarkdownWrapper>+2</td>
+        <td>
+            <li><MarkdownWrapper>[《孫子兵法》](/ja/system/books/book_8001)</MarkdownWrapper>+5</li>
+            <li><MarkdownWrapper>[《楊家練兵操》](/ja/system/books/book_7004)</MarkdownWrapper>+1</li>
+            <li><MarkdownWrapper>[《歴戦血書》](/ja/system/books/book_4010)</MarkdownWrapper>+1</li>
+            <li><MarkdownWrapper>[《南宮武備論》](/ja/system/books/book_8010)</MarkdownWrapper>+1</li>
+            <li><MarkdownWrapper>[《蛇兎鷹猿搏》](/ja/system/books/book_4003)</MarkdownWrapper>+1</li>
+            <li><MarkdownWrapper>[《雪球教戦守則》](/ja/system/books/book_8003)</MarkdownWrapper>+1</li>
+            <li><MarkdownWrapper>[《点蒼棒法》](/ja/system/books/book_2303)</MarkdownWrapper>+1</li>
+            <li><MarkdownWrapper>[《八門鎖金刀》](/ja/system/books/book_2008)</MarkdownWrapper>+1</li>
+            <li><MarkdownWrapper>[《破金策》](/ja/system/books/book_8002)</MarkdownWrapper>+2</li>
+            <li>秘笈<MarkdownWrapper>[《歴戦血書》](/ja/system/books/book_4010)</MarkdownWrapper>を持っていれば、🚩<MarkdownWrapper>[救いようのないルートの開始時](/ja/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>に+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "疾如風">疾如風</td>
         <td>-</td>
         <td>戦術LVに基づいて軽功を上昇（毎級+2 or 2%）</td>
-        <td><MarkdownWrapper>[《逍遥遊腿法》](/ja/system/books/book_4020)</MarkdownWrapper><br><MarkdownWrapper>[《流星剣譜》](/ja/system/books/book_2001)</MarkdownWrapper></td>
+        <td>
+            <li><MarkdownWrapper>[《逍遥遊腿法》](/ja/system/books/book_4020)</MarkdownWrapper></li>
+            <li><MarkdownWrapper>[《流星剣譜》](/ja/system/books/book_2001)</MarkdownWrapper></li>
+            <li>秘笈<MarkdownWrapper>[《歴戦血書》](/ja/system/books/book_4010)</MarkdownWrapper>を持っていれば、🚩<MarkdownWrapper>[救いようのないルートの開始時](/ja/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>に+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "徐如林">徐如林</td>
         <td>-</td>
         <td>戦術LVに基づいて回気量を上昇（毎級+1）</td>
-        <td><MarkdownWrapper>[《備急千金要方》](/ja/system/books/book_8101)</MarkdownWrapper><br><MarkdownWrapper>[《傷寒雑病論》](/ja/system/books/book_8102)</MarkdownWrapper></td>
+        <td>
+            <li><MarkdownWrapper>[《備急千金要方》](/ja/system/books/book_8101)</MarkdownWrapper></li>
+            <li><MarkdownWrapper>[《傷寒雑病論》](/ja/system/books/book_8102)</MarkdownWrapper></li>
+            <li>秘笈<MarkdownWrapper>[《歴戦血書》](/ja/system/books/book_4010)</MarkdownWrapper>を持っていれば、🚩<MarkdownWrapper>[救いようのないルートの開始時](/ja/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>に+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "侵掠如火">侵掠如火</td>
         <td>-</td>
         <td>戦術LVに応じて攻撃力を上昇（1レベルごとに与ダメージ+2%）</td>
-        <td><MarkdownWrapper>[《楊家練兵操》](/ja/system/books/book_7004)</MarkdownWrapper></td>
+        <td>
+            <li><MarkdownWrapper>[《楊家練兵操》](/ja/system/books/book_7004)</MarkdownWrapper></li>
+            <li>秘笈<MarkdownWrapper>[《歴戦血書》](/ja/system/books/book_4010)</MarkdownWrapper>を持っていれば、🚩<MarkdownWrapper>[救いようのないルートの開始時](/ja/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>に+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "不動如山">不動如山</td>
         <td>-</td>
         <td>戦術LVに基づいて防御を上昇（毎級+2%）</td>
-        <td><MarkdownWrapper>[《南宮心法》](/ja/system/books/book_7012)</MarkdownWrapper><br><MarkdownWrapper>[《南宮武備論》](/ja/system/books/book_8010)</MarkdownWrapper></td>
+        <td>
+            <li><MarkdownWrapper>[《南宮心法》](/ja/system/books/book_7012)</MarkdownWrapper></li>
+            <li><MarkdownWrapper>[《南宮武備論》](/ja/system/books/book_8010)</MarkdownWrapper></li>
+            <li>秘笈<MarkdownWrapper>[《歴戦血書》](/ja/system/books/book_4010)</MarkdownWrapper>を持っていれば、🚩<MarkdownWrapper>[救いようのないルートの開始時](/ja/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>に+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "難知如陰">難知如陰</td>
         <td>-</td>
         <td>戦術LVに基づいて弁舌を上昇（毎級+2%）</td>
-        <td><MarkdownWrapper>[《歴戦血書》](/ja/system/books/book_4010)</MarkdownWrapper><br><MarkdownWrapper>[《蛇兎鷹猿搏》](/ja/system/books/book_4003)</MarkdownWrapper><br><MarkdownWrapper>[《点蒼棒法》](/ja/system/books/book_2303)</MarkdownWrapper></td>
+        <td>
+            <li><MarkdownWrapper>[《歴戦血書》](/ja/system/books/book_4010)</MarkdownWrapper></li>
+            <li><MarkdownWrapper>[《蛇兎鷹猿搏》](/ja/system/books/book_4003)</MarkdownWrapper></li>
+            <li><MarkdownWrapper>[《点蒼棒法》](/ja/system/books/book_2303)</MarkdownWrapper></li>
+            <li>秘笈<MarkdownWrapper>[《歴戦血書》](/ja/system/books/book_4010)</MarkdownWrapper>を持っていれば、🚩<MarkdownWrapper>[救いようのないルートの開始時](/ja/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>に+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "戰術誘導">戦術誘導</td>
@@ -392,6 +460,18 @@ tags:
         <td><MarkdownWrapper>[《全真剣法》](/ja/system/books/book_7002)</MarkdownWrapper><br><MarkdownWrapper>[《手写しの全真剣法》](/ja/system/books/book_7019)</MarkdownWrapper></td>
     </tr>
     <tr>
+        <td id = "金鐘罩">金鐘罩</td>
+        <td>1~5</td>
+        <td>
+            気20以上のとき、防御コマンドが「金鐘罩」に変わる。<br>
+            気を10消費して「護体気罩」を獲得し、レベルに応じた割合で敵の攻撃ダメージを反射する。
+        </td>
+        <td>
+            <li>秘笈<MarkdownWrapper>[《金鐘罩》](/ja/system/books/book_1030)</MarkdownWrapper></li>
+            <li>秘笈<MarkdownWrapper>[《金鐘罩》](/ja/system/books/book_1030)</MarkdownWrapper>を持っていれば、🚩<MarkdownWrapper>[救いようのないルートの開始時](/ja/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>に+1</li>
+        </td>
+    </tr>
+    <tr>
         <td id = "鉄布衫">鉄布衫</td>
         <td>1~5</td>
         <td>体力に基づいて防御を上昇</td>
@@ -401,13 +481,44 @@ tags:
         <td id = "點蒼快劍">点蒼瞬剣</td>
         <td>1~4</td>
         <td>軽功に基づいて刀剣を上昇（毎級2%転化率、最高8%）</td>
-        <td><MarkdownWrapper>[《点蒼剣譜》](/ja/system/books/book_2300)</MarkdownWrapper><br><MarkdownWrapper>[《雲裳剣法》](/ja/system/books/book_2302)</MarkdownWrapper></td>
+        <td>
+            <li><MarkdownWrapper>[《点蒼剣譜》](/ja/system/books/book_2300)</MarkdownWrapper></li>
+            <li><MarkdownWrapper>[《雲裳剣法》](/ja/system/books/book_2302)</MarkdownWrapper></li>
+            <li>秘笈<MarkdownWrapper>[《点蒼剣譜》](/ja/system/books/book_2300)</MarkdownWrapper>を持っていれば、🚩<MarkdownWrapper>[救いようのないルートの開始時](/ja/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>に+1</li>
+        </td>
+    </tr>
+    <tr>
+        <td id = "點破雲關">点破雲関</td>
+        <td>-</td>
+        <td>
+            連撃数≥2のとき、絶招が「点破雲関」に変わる。<br>
+            気を12消費し、ダメージは連撃数で決まる。<br>
+            8連撃以上のとき、連撃数がリセットされる。
+        </td>
+        <td>
+            <li>秘笈<MarkdownWrapper>[《点蒼剣譜》](/ja/system/books/book_2300)</MarkdownWrapper></li>
+            <li>秘笈<MarkdownWrapper>[《点蒼剣譜》](/ja/system/books/book_2300)</MarkdownWrapper>を持っていれば、🚩<MarkdownWrapper>[救いようのないルートの開始時](/ja/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>に+1</li>
+        </td>
+    </tr>
+    <tr>
+        <td id = "行雲流水">行雲流水</td>
+        <td>-</td>
+        <td>
+            攻撃が命中すると「行雲流水」状態になる。<br>
+            次の攻撃コマンドが「追撃」に変わり、軽功に応じてダメージが増える。
+        </td>
+        <td>
+            <li>秘笈<MarkdownWrapper>[《点蒼剣譜》](/ja/system/books/book_2300)</MarkdownWrapper>を持っていれば、🚩<MarkdownWrapper>[救いようのないルートの開始時](/ja/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>に+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "金剛腿">金剛腿</td>
         <td>1~5</td>
         <td>拳掌に基づいて軽功・防御を上昇（毎級2%転化率、最高10%）</td>
-        <td><MarkdownWrapper>[《金剛腿》](/ja/system/books/book_4001)</MarkdownWrapper></td>
+        <td>
+            <li><MarkdownWrapper>[《金剛腿》](/ja/system/books/book_4001)</MarkdownWrapper></li>
+            <li>秘笈<MarkdownWrapper>[《金鐘罩》](/ja/system/books/book_1030)</MarkdownWrapper>を持っていれば、🚩<MarkdownWrapper>[救いようのないルートの開始時](/ja/event/simple/3-11-1-Demo失魂醒轉#三師兄過招)</MarkdownWrapper>に+1</li>
+        </td>
     </tr>
     <tr>
         <td id = "孟子曰">孟子曰</td>

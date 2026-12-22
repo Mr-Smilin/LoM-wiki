@@ -4733,7 +4733,7 @@ text: '葉雲裳好感+',
 		<td>基礎: 30</td>
 		<td>
             • 🚩「瑞笙の介入」<br>
-            • 🚩「三師兄の昔話を聞いた回数」≥3<br>
+            • 🚩江湖の故事を聞いた回数(<MarkdownWrapper>[三師兄との雑談](/ja/event/simple/0-0-0-三師兄閒聊)</MarkdownWrapper>参照)≥3<br>
         </td>
 		<td></td>
 	</tr>

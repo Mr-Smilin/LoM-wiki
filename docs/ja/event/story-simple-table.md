@@ -22,7 +22,7 @@ tags:
       <MarkdownWrapper>[心変わりの夢](/ja/event/simple/0-0-0-變心夢)</MarkdownWrapper>
   </td>
   <td style="text-align: center">
-      三師兄との雑談
+      <MarkdownWrapper>[三師兄との雑談](/ja/event/simple/0-0-0-三師兄閒聊)</MarkdownWrapper>
   </td>
   <td style="text-align: center">
       <MarkdownWrapper>[四師兄との雑談](/ja/event/simple/0-0-0-四師兄閒聊)</MarkdownWrapper>
@@ -872,10 +872,10 @@ tags:
   <td style="text-align: center">上</td>
   <td style="text-align: center">
       <MarkdownWrapper>
-          Demo目覚めと記憶喪失<br>
+          [失魂からの目覚め・Demo版](/ja/event/simple/3-11-1-Demo失魂醒轉)<br>
           [四師兄との雑談・Demo版](/ja/event/simple/3-11-1-Demo四師兄閒聊)<br>
-          Demo雑用の禁止<br>
-          Demo師妹を懐かしむ<br>
+          [雑用の禁止・Demo版](/ja/event/simple/3-11-1-Demo禁止打雜)<br>
+          [小師妹を懐かしむ・Demo版](/ja/event/simple/3-11-1-Demo懷念小師妹)<br>
       </MarkdownWrapper>
   </td>
   <td colspan = 4 style="text-align: center">
@@ -906,13 +906,15 @@ tags:
   <td rowspan = 4 style="text-align: center">十二</td>
   <td rowspan = 2 style="text-align: center">上</td>
   <td rowspan = 2 style="text-align: center">
-    Demo唐門会議<br>
-    Demo市場での決戦<br>
-    Demo飛石幇への反攻<br>
-    Demo飛石幇への贈り物<br>
-    Demo魔教への身寄せ<br>
-    Demo特訓の段階試験<br>
-    Demo裏山の約束<br>
+    <MarkdownWrapper>
+    [唐門会議・Demo版](/ja/event/simple/3-12-1-Demo唐門例會)<br>
+    [魔教への寝返り・Demo版](/ja/event/simple/3-12-1-Demo投靠魔教)<br>
+    [飛石幇への反撃・Demo版](/ja/event/simple/3-12-1-Demo反攻飛石幫)<br>
+    [飛石幇への贈り物・Demo版](/ja/event/simple/3-12-1-Demo送禮飛石幫)<br>
+    [特訓の定期試験・Demo版](/ja/event/simple/3-12-1-Demo特訓段考)<br>
+    [市場にて決戦・Demo版](/ja/event/simple/3-12-1-Demo決戰菜市場)<br>
+    [裏山の約束・Demo版](/ja/event/simple/3-12-1-Demo後山之約)<br>
+    </MarkdownWrapper>
   </td>
   <td colspan = 4 style="text-align: center">
     <MarkdownWrapper>
@@ -951,7 +953,7 @@ tags:
 <tr>
   <td style="text-align: center">下</td>
   <td style="text-align: center">
-    Demo小師妹の再訪<br>
+    <MarkdownWrapper>[小師妹の再訪・Demo版](/ja/event/simple/3-12-3-Demo小師妹回訪)</MarkdownWrapper><br>
   </td>
   <td style="text-align: center">-</td>
   <td style="text-align: center">
@@ -973,8 +975,8 @@ tags:
   <td rowspan = 3 style="text-align: center">一</td>
   <td style="text-align: center">上</td>
   <td style="text-align: center">
-    Demo唐門会議<br>
-    Demo雲舟の指名手配<br>
+    <MarkdownWrapper>[唐門会議・Demo版](/ja/event/simple/3-12-1-Demo唐門例會)</MarkdownWrapper><br>
+    葉雲舟の指名手配・Demo版<br>
   </td>
   <td style="text-align: center">-</td>
   <td style="text-align: center">
