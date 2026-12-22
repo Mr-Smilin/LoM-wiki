@@ -41,4 +41,5 @@ tags:
 [後續劇情](/event/simple/3-10-2-圍攻錦香)可觸發戰南宮深或戰上官隼，任一戰鬥落敗即可。
 
 ## 捏它
-<Girl0Icon>小師妹</Girl0Icon>的標誌性武功為「天地無聲勢」。
+- [「天地無聲」](https://www.youtube.com/watch?v=TMU4Qguc4M0)為霹靂布袋戲《末世錄》之片頭曲。<br>
+    - <Girl0Icon>小師妹</Girl0Icon>的標誌性武功為「天地無聲勢」。
