@@ -1086,7 +1086,9 @@ tags:
   <td style="text-align: center">-</td>
   <td style="text-align: center">-</td>
   <td style="text-align: center">
-    眉山決戰<br>
+      <MarkdownWrapper>
+          [眉山決戰](/event/simple/4-03-1-眉山決戰)<br>
+      </MarkdownWrapper>   
   </td>
 </tr>
 </tbody>
