@@ -178,4 +178,14 @@ tags:
             </li>
         </td>
     </tr>
+    <tr>
+        <td id = "崆峒掌派人">崆峒掌派人</td>
+        <td>
+            <li>
+                <MarkdownWrapper>[「眉山決戰」](/event/simple/4-03-1-眉山決戰)</MarkdownWrapper>子事件
+                <MarkdownWrapper>[「巔峰之戰」](/event/simple/4-03-1-巔峰之戰)</MarkdownWrapper>，
+                報上自己名號時選擇👉「崆峒掌派人」
+            </li>
+        </td>
+    </tr>
 </table>
