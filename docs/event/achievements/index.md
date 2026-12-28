@@ -105,7 +105,8 @@ tags:
         <td id="風雲史-No.06">06</td>
         <td><AchievementIcon :size="`medium`" :no="`06`"><br>一心一意</AchievementIcon></td>
         <td>你挨過需要藉口的年紀，認定了心上人，就至死不渝。</td>
-        <td>變心次數≤1。<br>
+        <td>
+            達成退隱/滅門/西武林結局時，<MarkdownWrapper>[變心次數](/system/hidden-params#變心次數)</MarkdownWrapper>≤1。<br>
             (變心夢中有更換心上人才計入次數。)
         </td>
         <td></td>
