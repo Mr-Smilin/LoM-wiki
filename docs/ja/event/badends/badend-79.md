@@ -41,4 +41,5 @@ tags:
 後続の[錦香宮包囲](/ja/event/simple/3-10-2-圍攻錦香)で南宮深戦または上官隼戦が発生し、どちらかに敗北すればよい。
 
 ## 豆知識
-<Girl0Icon>唐黙鈴</Girl0Icon>の代表的な武功は「天地無音勢」である。
+- [「天地無聲」](https://www.youtube.com/watch?v=TMU4Qguc4M0)は霹靂布袋戯『末世録』のオープニング曲である。<br>
+    - <Girl0Icon>唐黙鈴</Girl0Icon>の代表的な武功は「天地無音勢」である。

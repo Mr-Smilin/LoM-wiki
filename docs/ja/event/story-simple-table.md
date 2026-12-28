@@ -976,7 +976,7 @@ tags:
   <td style="text-align: center">上</td>
   <td style="text-align: center">
     <MarkdownWrapper>[唐門会議・Demo版](/ja/event/simple/3-12-1-Demo唐門例會)</MarkdownWrapper><br>
-    葉雲舟の指名手配・Demo版<br>
+    <MarkdownWrapper>[葉雲舟の指名手配・Demo版](/ja/event/simple/4-01-1-Demo通緝葉雲舟)</MarkdownWrapper><br>
   </td>
   <td style="text-align: center">-</td>
   <td style="text-align: center">
@@ -995,7 +995,7 @@ tags:
 <tr>
   <td style="text-align: center">中</td>
   <td style="text-align: center">
-      Demo唐門の滅亡
+    <MarkdownWrapper>[唐門の滅亡・Demo版](/ja/event/simple/4-01-2-Demo唐門覆滅)</MarkdownWrapper><br>
   </td>
   <td style="text-align: center">-</td>
   <td style="text-align: center">
@@ -1077,9 +1077,9 @@ tags:
   <td style="text-align: center">-</td>
   <td style="text-align: center">
       <MarkdownWrapper>
-          裏山での切磋<br>
           [剣聖の伝承](/ja/event/simple/4-02-3-劍聖傳承)<br>
-          戦友を訪ねる<br>
+          [戦友を訪ねる](/ja/event/simple/4-02-3-探望戰友)<br>
+          [裏山での切磋](/ja/event/simple/4-02-3-後山切磋)<br>
       </MarkdownWrapper>
   </td>
 </tr>
@@ -1094,6 +1094,7 @@ tags:
   <td style="text-align: center">
     <MarkdownWrapper>
     [眉山決戦](/ja/event/detailed_description/4-03-1-眉山決戰)<br>
+    [眉山へ向かう](/ja/event/simple/4-03-1-前往眉山)<br>
     </MarkdownWrapper>
   </td>
 </tr>
