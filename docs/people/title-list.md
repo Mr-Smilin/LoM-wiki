@@ -181,6 +181,7 @@ tags:
     <tr>
         <td id = "崆峒掌派人">崆峒掌派人</td>
         <td>
+            <li>🚩<MarkdownWrapper>[成為崆峒掌派人](/event/simple/3-05-1-辭別崆峒#魏菊的用意)</MarkdownWrapper></li>
             <li>
                 <MarkdownWrapper>[「眉山決戰」](/event/simple/4-03-1-眉山決戰)</MarkdownWrapper>子事件
                 <MarkdownWrapper>[「巔峰之戰」](/event/simple/4-03-1-巔峰之戰)</MarkdownWrapper>，
