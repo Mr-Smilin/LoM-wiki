@@ -52,6 +52,29 @@
     background-color: var(--vp-code-block-bg);
   }
 
+  /* 事件頁選項、事件底下的數值：左邊一條線、淡色，跟流程的文字區隔。
+     寫法：<ul class="event-values"><li>…</li></ul>，一個條件一個 <li>；
+     太長要收起來：<details class="event-values"><summary>數值（N條）</summary><ul>…</ul></details> */
+  .vp-doc .event-values {
+    margin: 2px 0 4px 4px;
+    padding-left: 10px;
+    border-left: 3px solid var(--vp-c-text-3);
+    color: var(--vp-c-text-2);
+    list-style: none;
+  }
+  .vp-doc .event-values ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .vp-doc .event-values li {
+    margin: 0;
+  }
+  .vp-doc .event-values summary {
+    margin: 0;
+    cursor: pointer;
+  }
+
   .main .vp-doc table {
     /* display: table; */
     width: 100%;
