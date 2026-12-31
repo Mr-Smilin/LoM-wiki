@@ -167,7 +167,7 @@ tags:
         <td id="風雲史-No.12">12</td>
         <td><AchievementIcon :size="`medium`" :no="`12`"><br>雪山派大弟子</AchievementIcon></td>
         <td>兼，<Girl5Icon>掌門</Girl5Icon>伴侶。</td>
-        <td>武林傳奇通關時與<Girl5Icon>夏侯蘭</Girl5Icon>結緣，步驟請見<MarkdownWrapper>[〈夏侯蘭結緣攻略〉](/event/pursuit/girl5)</MarkdownWrapper>。
+        <td><MarkdownWrapper>[武林傳奇](/event/simple/4-03-1-武林傳奇)</MarkdownWrapper>通關時與<Girl5Icon>夏侯蘭</Girl5Icon>結緣，步驟請見<MarkdownWrapper>[〈夏侯蘭結緣攻略〉](/event/pursuit/girl5)</MarkdownWrapper>。
         </td>
         <td></td>
         <td></td>
@@ -176,7 +176,7 @@ tags:
         <td id="風雲史-No.13">13</td>
         <td><AchievementIcon :size="`medium`" :no="`13`"><br>唐門女婿</AchievementIcon></td>
         <td>千防萬防，家賊難防，想不到是你！</td>
-        <td>武林傳奇通關時與<Girl0Icon>小師妹</Girl0Icon>結緣，步驟請見<MarkdownWrapper>[〈唐默鈴結緣攻略〉](/event/pursuit/girl0)</MarkdownWrapper>。
+        <td><MarkdownWrapper>[武林傳奇](/event/simple/4-03-1-武林傳奇)</MarkdownWrapper>通關時與<Girl0Icon>小師妹</Girl0Icon>結緣，步驟請見<MarkdownWrapper>[〈唐默鈴結緣攻略〉](/event/pursuit/girl0)</MarkdownWrapper>。
         </td>
         <td></td>
         <td>~~教你監守自盜、監守自盜~~</td>
@@ -185,7 +185,7 @@ tags:
         <td id="風雲史-No.14">14</td>
         <td><AchievementIcon :size="`medium`" :no="`14`"><br>忘憂俠侶</AchievementIcon></td>
         <td>走遍四方，行俠仗義，<Girl8Icon>她</Girl8Icon>愛煞了你的英雄氣概。</td>
-        <td>武林傳奇通關時與<Girl8Icon>龍湘</Girl8Icon>結緣，步驟請見<MarkdownWrapper>[〈龍湘結緣攻略〉](/event/pursuit/girl8)</MarkdownWrapper>。
+        <td><MarkdownWrapper>[武林傳奇](/event/simple/4-03-1-武林傳奇)</MarkdownWrapper>通關時與<Girl8Icon>龍湘</Girl8Icon>結緣，步驟請見<MarkdownWrapper>[〈龍湘結緣攻略〉](/event/pursuit/girl8)</MarkdownWrapper>。
         </td>
         <td></td>
         <td>~~說好了你要為我殺盡天下的雞，餐餐有雞腿~~</td>
@@ -221,7 +221,7 @@ tags:
         <td id="風雲史-No.18">18</td>
         <td><AchievementIcon :size="`medium`" :no="`18`"><br>魔王的爪牙</AchievementIcon></td>
         <td>你是<Girl2Icon>她</Girl2Icon>的心腹，她是你心肝。</td>
-        <td>武林傳奇通關時與<Girl2Icon>葉雲裳</Girl2Icon>結緣，步驟請見<MarkdownWrapper>[〈葉雲裳結緣攻略〉](/event/pursuit/girl2)</MarkdownWrapper>。</td>
+        <td><MarkdownWrapper>[武林傳奇](/event/simple/4-03-1-武林傳奇)</MarkdownWrapper>通關時與<Girl2Icon>葉雲裳</Girl2Icon>結緣，步驟請見<MarkdownWrapper>[〈葉雲裳結緣攻略〉](/event/pursuit/girl2)</MarkdownWrapper>。</td>
         <td></td>
         <td>v1.0.5000.0版本後新增</td>
     </tr>
@@ -237,7 +237,7 @@ tags:
         <td id="風雲史-No.20">20</td>
         <td><AchievementIcon :size="`medium`" :no="`20`"><br>折梅手</AchievementIcon></td>
         <td>曾經凌寒獨放，而又甘心為你摧折。</td>
-        <td>武林傳奇通關時與<Girl3Icon>虞小梅</Girl3Icon>結緣，步驟請見<MarkdownWrapper>[〈虞小梅結緣攻略〉](/event/pursuit/girl3)</MarkdownWrapper>。</td>
+        <td><MarkdownWrapper>[武林傳奇](/event/simple/4-03-1-武林傳奇)</MarkdownWrapper>通關時與<Girl3Icon>虞小梅</Girl3Icon>結緣，步驟請見<MarkdownWrapper>[〈虞小梅結緣攻略〉](/event/pursuit/girl3)</MarkdownWrapper>。</td>
         <td></td>
         <td>v1.0.6000.0版本後新增<br><br>「折梅手」名稱，<br>致敬金庸的武俠小說《天龍八部》的絕學<br>「「天山折梅手」<br>（亦稱六路折梅手）。</td>
     </tr>
@@ -245,7 +245,7 @@ tags:
         <td id="風雲史-No.21">21</td>
         <td><AchievementIcon :size="`medium`" :no="`21`"><br>一家之主</AchievementIcon></td>
         <td>唐門外姓弟子，崆峒掌派人，竹城之主，<Girl6Icon>她</Girl6Icon>的歸宿。</td>
-        <td>武林傳奇通關時與<Girl6Icon>郁竹</Girl6Icon>結緣，步驟請見<MarkdownWrapper>[〈郁竹結緣攻略〉](/event/pursuit/girl6)</MarkdownWrapper>。</td>
+        <td><MarkdownWrapper>[武林傳奇](/event/simple/4-03-1-武林傳奇)</MarkdownWrapper>通關時與<Girl6Icon>郁竹</Girl6Icon>結緣，步驟請見<MarkdownWrapper>[〈郁竹結緣攻略〉](/event/pursuit/girl6)</MarkdownWrapper>。</td>
         <td></td>
         <td>v1.0.6000.0版本後新增<br><br>「竹城之主」指<MarkdownWrapper><EndIcon no="9">竹之城</EndIcon></MarkdownWrapper></td>
     </tr>
