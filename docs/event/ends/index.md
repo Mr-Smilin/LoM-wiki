@@ -656,7 +656,7 @@ tags:
 </td>
 <td>
 <span style="color: Yellow;">【西武林盟】</span><br>
-西武林盟成立後，在眉山決戰輸給武林盟主。
+西武林盟成立後，在<MarkdownWrapper>[眉山決戰](/event/simple/4-03-1-眉山決戰)</MarkdownWrapper>輸給武林盟主。
 </td>
 </tr>
 <tr>
@@ -668,7 +668,7 @@ tags:
 </td>
 <td>
 <span style="color: Yellow;">【西武林盟】</span><br>
-西武林盟成立後，在眉山決戰擊敗武林盟主。
+西武林盟成立後，在<MarkdownWrapper>[眉山決戰](/event/simple/4-03-1-眉山決戰)</MarkdownWrapper>擊敗武林盟主。
 </td>
 </tr>
 <tr>
